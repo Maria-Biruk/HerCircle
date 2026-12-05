@@ -1,0 +1,14 @@
+.app-status {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.app-status h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.4rem;
+}
+
+.app-status p {
+  color: var(--color-slate);
+}

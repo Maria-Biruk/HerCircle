@@ -1,0 +1,275 @@
+{
+  "_meta": {
+    "rules": [
+      "Text is written by the team. The agent does not paraphrase or add advice.",
+      "Cards marked draft show a draft label.",
+      "No legal rights cards yet: add only with verified legal text."
+    ]
+  },
+  "cards": [
+    {
+      "id": "what-is-a-one-stop-center",
+      "pillar": "understand_your_options",
+      "title": {
+        "en": "What is a One-Stop Center?",
+        "am": ""
+      },
+      "body": {
+        "en": "A One-Stop Center is a service point, usually inside a hospital, that brings help for survivors of gender-based violence together in one place. It may offer medical care, emotional support and help with legal steps. Services can differ from center to center, so check the details for the center you choose.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "medical"
+      ],
+      "sources": [
+        {
+          "name": "UK Government guide for survivors in Ethiopia",
+          "url": "https://www.gov.uk/government/publications/ethiopia-information-for-survivors-of-rape-and-sexual-assault/ethiopia-information-for-survivors-of-rape-and-sexual-assault"
+        },
+        {
+          "name": "UNFPA Ethiopia, Bule Hora one-stop centre story",
+          "url": "https://www.unfpa.org/news/supporting-survivors-sexual-assault-ethiopia-and-working-stop-violence-it-starts"
+        }
+      ],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Centers should confirm the wording."
+      ]
+    },
+    {
+      "id": "you-can-go-directly",
+      "pillar": "understand_your_options",
+      "title": {
+        "en": "You can go to a One-Stop Center directly",
+        "am": ""
+      },
+      "body": {
+        "en": "Staff at the One-Stop Center our team visited in Hawassa told us that anyone who has faced gender-based violence can go there directly, and that its services are free. Check with the center you choose.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "medical"
+      ],
+      "sources": [
+        {
+          "name": "Team interview, Hawassa (see docs/FIELD_NOTES.md)",
+          "url": null
+        }
+      ],
+      "status": "draft",
+      "publish": false,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Written confirmation from the centers.",
+        "Whether a police report is required first.",
+        "Wording must not claim this is true for every center."
+      ]
+    },
+    {
+      "id": "time-sensitive-medical-care",
+      "pillar": "understand_your_options",
+      "title": {
+        "en": "Some medical care is time-sensitive",
+        "am": ""
+      },
+      "body": {
+        "en": "Seek medical care as soon as possible after a possible sexual exposure. HIV PEP may need to be started within 72 hours when indicated. A healthcare professional can assess other health needs. Do not delay seeking medical attention just because 72 hours have passed.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "medical"
+      ],
+      "sources": [
+        {
+          "name": "WHO, July 2024: updated guidelines on HIV post-exposure prophylaxis",
+          "url": "https://www.who.int/news/item/22-07-2024-who-updates-guidelines-to-enhance-access-to-hiv-post-exposure-prophylaxis"
+        }
+      ],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Health-professional review before launch.",
+        "The 72 hours is about HIV PEP only. It is not a deadline for all care."
+      ]
+    },
+    {
+      "id": "what-is-legal-support",
+      "pillar": "understand_your_options",
+      "title": {
+        "en": "What is legal support?",
+        "am": ""
+      },
+      "body": {
+        "en": "Legal support can help you understand your rights and your options. In Ethiopia, the Ethiopian Women Lawyers Association (EWLA) offers free legal advice and representation to women and girls, and runs a toll-free hotline. See the directory for the number.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "legal"
+      ],
+      "sources": [
+        {
+          "name": "EWLA website",
+          "url": "https://ewla-et.org/"
+        },
+        {
+          "name": "UNFPA Ethiopia, hotline 7711",
+          "url": "https://ethiopia.unfpa.org/en/node/136391"
+        }
+      ],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Someone with legal knowledge should review."
+      ]
+    },
+    {
+      "id": "what-is-gbv",
+      "pillar": "know_your_rights",
+      "title": {
+        "en": "What is gender-based violence?",
+        "am": ""
+      },
+      "body": {
+        "en": "Gender-based violence (GBV) is violence directed at a person because of their gender. It includes physical, sexual, emotional, and economic abuse. GBV disproportionately affects women and girls, but can impact people of all genders.",
+        "am": ""
+      },
+      "links_to_categories": [],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "gbv-services-intro",
+      "pillar": "understand_your_options",
+      "title": {
+        "en": "What support is available?",
+        "am": ""
+      },
+      "body": {
+        "en": "Support services for GBV survivors can include medical care, counseling, legal assistance, safe shelter, and help reporting to authorities. Different organizations provide different services. This app can help you learn what's available and how to access it.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "medical",
+        "legal",
+        "protection"
+      ],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "healthy-relationships",
+      "pillar": "know_your_rights",
+      "title": {
+        "en": "Healthy relationships",
+        "am": ""
+      },
+      "body": {
+        "en": "Everyone deserves relationships free from violence and control. Signs of an unhealthy relationship can include jealousy, insults, pressure around sex, and attempts to control your activities or isolate you from friends and family. You are not alone and support is available.",
+        "am": ""
+      },
+      "links_to_categories": [],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "sexual-consent",
+      "pillar": "know_your_rights",
+      "title": {
+        "en": "Understanding consent",
+        "am": ""
+      },
+      "body": {
+        "en": "Sexual activity should only happen with your clear and voluntary agreement. If you are pressured, tricked, or forced into sex, that is sexual violence. Consent cannot be given by someone who is intoxicated, underage, or frightened. You have the right to say no, and to change your mind at any time.",
+        "am": ""
+      },
+      "links_to_categories": [
+        "legal"
+      ],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Legal review for Ethiopian legal definitions."
+      ]
+    },
+    {
+      "id": "report-card-issue",
+      "pillar": "safety",
+      "title": {
+        "en": "Report incorrect information",
+        "am": ""
+      },
+      "body": {
+        "en": "If you think any information on this card is inaccurate or out-of-date, please let us know so we can review it. Your feedback helps keep this resource accurate for everyone.",
+        "am": ""
+      },
+      "links_to_categories": [],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "TBC: feedback channel (email, form, etc.)"
+      ]
+    }
+  ]
+}

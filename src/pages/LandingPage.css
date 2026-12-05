@@ -1,0 +1,60 @@
+.landing__welcome {
+  margin-bottom: 1.75rem;
+}
+
+.landing__eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.01em;
+}
+
+.landing__tagline {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.45rem, 5vw, 1.85rem);
+  line-height: 1.25;
+  color: var(--color-charcoal);
+  font-weight: 700;
+}
+
+.landing__intro {
+  margin: 0 0 0.85rem;
+  color: var(--color-slate);
+  font-size: 1.02rem;
+}
+
+.landing__disclaimer {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  color: var(--color-slate);
+  font-size: 0.95rem;
+}
+
+.landing__section-title {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  color: var(--color-charcoal);
+}
+
+.landing__pillar-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 640px) {
+  .landing__pillar-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.landing__privacy {
+  margin: 1.25rem 0 0;
+  color: var(--color-slate);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}

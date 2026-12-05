@@ -1,0 +1,155 @@
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.1rem 1.05rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-card-border);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(31, 31, 31, 0.06);
+}
+
+.service-card__concept {
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  border-radius: 12px;
+  background: var(--color-draft-bg);
+  color: var(--color-draft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.service-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.service-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.service-card__badge--verified {
+  background: var(--color-verified-bg);
+  color: var(--color-verified);
+}
+
+.service-card__badge--pending {
+  background: var(--color-draft-bg);
+  color: var(--color-draft);
+}
+
+.service-card__badge--demo {
+  background: var(--color-draft-bg);
+  color: var(--color-draft);
+}
+
+.service-card__type {
+  color: var(--color-slate);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.service-card__name {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  color: var(--color-charcoal);
+}
+
+.service-card__location,
+.service-card__description,
+.service-card__shelter-note,
+.service-card__pending,
+.service-card__call-note {
+  margin: 0;
+  color: var(--color-slate);
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.service-card__shelter-note {
+  font-size: 0.88rem;
+}
+
+.service-card__meta {
+  margin: 0.35rem 0 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.service-card__meta div {
+  margin: 0;
+}
+
+.service-card__meta dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.service-card__meta dd {
+  margin: 0.15rem 0 0;
+  color: var(--color-slate);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.service-card__sources {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.service-card__sources a {
+  color: var(--color-accent);
+  font-size: 0.85rem;
+}
+
+.service-card__call {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.service-card__call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-min);
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  background: var(--color-verified);
+  color: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.service-card__pending {
+  margin-top: 0.25rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 12px;
+  background: var(--color-peach);
+  border: 1px solid var(--color-card-border);
+  font-weight: 600;
+}
+
+.service-card__report {
+  margin-top: 0.35rem;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.service-card__report--text {
+  text-decoration: none;
+  color: var(--color-slate);
+}

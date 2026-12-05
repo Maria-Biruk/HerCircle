@@ -1,0 +1,113 @@
+.empower-page__boundary {
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-card);
+  background: var(--color-peach);
+  border: 1px solid var(--color-card-border);
+  color: var(--color-slate);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.empower-page__section {
+  margin-bottom: 1.75rem;
+}
+
+.empower-page__section-title {
+  margin: 0 0 0.55rem;
+  font-size: 1.15rem;
+  color: var(--color-charcoal);
+}
+
+.empower-page__hint,
+.empower-page__synced {
+  margin: 0 0 0.85rem;
+  color: var(--color-slate);
+  font-size: 0.95rem;
+}
+
+.empower-page__synced {
+  font-size: 0.88rem;
+}
+
+.empower-page__interests {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.empower-page__interest {
+  width: 100%;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  text-align: left;
+  appearance: none;
+  border: 1px solid var(--color-card-border);
+  background: var(--color-white);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(31, 31, 31, 0.06);
+  padding: 1rem 1.05rem;
+  font: inherit;
+  cursor: pointer;
+  min-height: var(--tap-min);
+  color: inherit;
+}
+
+.empower-page__interest--selected {
+  border-color: var(--color-accent);
+  background: #fff8f3;
+  box-shadow: 0 10px 24px rgba(232, 93, 4, 0.12);
+}
+
+.empower-page__interest-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+  background: var(--color-peach);
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+.empower-page__interest-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.empower-page__interest-name {
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.empower-page__interest-desc {
+  color: var(--color-slate);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.empower-page__results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .empower-page__interests {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .empower-page__interests li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}

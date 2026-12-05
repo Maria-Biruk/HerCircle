@@ -1,0 +1,27 @@
+.quick-exit {
+  display: inline-flex;
+}
+
+.quick-exit__button {
+  appearance: none;
+  border: 2px solid var(--color-exit);
+  background: var(--color-exit);
+  color: var(--color-white);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+}
+
+.quick-exit__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quick-exit__button:hover:not(:disabled) {
+  filter: brightness(0.95);
+}

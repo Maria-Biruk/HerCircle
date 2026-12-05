@@ -1,0 +1,44 @@
+.pillar-list-page__header {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.pillar-list-page__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 14px;
+  background: var(--color-peach);
+  font-size: 1.4rem;
+}
+
+.pillar-list-page__title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.35rem, 5vw, 1.65rem);
+  line-height: 1.25;
+  color: var(--color-charcoal);
+}
+
+.pillar-list-page__intro {
+  margin: 0;
+  color: var(--color-slate);
+  line-height: 1.5;
+}
+
+.pillar-list-page__status {
+  color: var(--color-slate);
+}
+
+.pillar-list-page__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}

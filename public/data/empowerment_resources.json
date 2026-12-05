@@ -1,0 +1,152 @@
+{
+  "_meta": {
+    "purpose": "Build Your Future resources. Programs that already exist. The app does not deliver training.",
+    "rules": [
+      "Only the team sets status to verified and fills verification dates.",
+      "Unknown values are null.",
+      "Never invent programs, availability, enrollment details or partnerships.",
+      "Never promise a program has space, is currently running, or will accept the user.",
+      "No enrollment or sign-up through the app."
+    ],
+    "last_edited": "2026-12-05"
+  },
+  "categories": [
+    {
+      "id": "vocational",
+      "name": {
+        "en": "Vocational & Trade Skills",
+        "am": ""
+      },
+      "description": {
+        "en": "Hands-on training in practical skills such as tailoring, food preparation, hairdressing and other trades.",
+        "am": ""
+      },
+      "icon": "tools"
+    },
+    {
+      "id": "financial_literacy",
+      "name": {
+        "en": "Financial Literacy",
+        "am": ""
+      },
+      "description": {
+        "en": "Learning about saving, budgeting, mobile banking and accessing microfinance.",
+        "am": ""
+      },
+      "icon": "wallet"
+    },
+    {
+      "id": "digital_skills",
+      "name": {
+        "en": "Digital Skills",
+        "am": ""
+      },
+      "description": {
+        "en": "Basic computer use, phone skills and opportunities for online work.",
+        "am": ""
+      },
+      "icon": "laptop"
+    }
+  ],
+  "resources": [
+    {
+      "id": "mock-vocational-001",
+      "name": {
+        "en": "DEMO: Example Vocational Training Center (not a real program)",
+        "am": ""
+      },
+      "category": "vocational",
+      "provider": "DEMO Provider",
+      "description": {
+        "en": "DEMO record. Placeholder for a real vocational training program the team researches and verifies.",
+        "am": ""
+      },
+      "skills_offered": ["Tailoring", "Food preparation"],
+      "eligibility": null,
+      "cost": null,
+      "coverage": "regional",
+      "region": "Sidama",
+      "city": "Hawassa",
+      "phone": null,
+      "website": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Placeholder. Team to research real programs."
+      },
+      "is_published": false,
+      "team_todo": "Research real vocational training programs in Hawassa and nationally. Verify before publishing."
+    },
+    {
+      "id": "mock-financial-001",
+      "name": {
+        "en": "DEMO: Example Financial Literacy Program (not a real program)",
+        "am": ""
+      },
+      "category": "financial_literacy",
+      "provider": "DEMO Provider",
+      "description": {
+        "en": "DEMO record. Placeholder for a real financial literacy or microfinance program the team researches and verifies.",
+        "am": ""
+      },
+      "skills_offered": ["Budgeting", "Saving", "Mobile banking basics"],
+      "eligibility": null,
+      "cost": null,
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "phone": null,
+      "website": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Placeholder. Team to research real programs."
+      },
+      "is_published": false,
+      "team_todo": "Research real financial literacy programs. Enat Bank (hackathon sponsor) focuses on women's banking — check if they have public programs to list."
+    },
+    {
+      "id": "mock-digital-001",
+      "name": {
+        "en": "DEMO: Example Digital Skills Program (not a real program)",
+        "am": ""
+      },
+      "category": "digital_skills",
+      "provider": "DEMO Provider",
+      "description": {
+        "en": "DEMO record. Placeholder for a real digital skills program the team researches and verifies.",
+        "am": ""
+      },
+      "skills_offered": ["Basic computer use", "Internet basics"],
+      "eligibility": null,
+      "cost": null,
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "phone": null,
+      "website": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Placeholder. Team to research real programs."
+      },
+      "is_published": false,
+      "team_todo": "Research real digital skills programs accessible to women in Ethiopia."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.offline-banner {
+  padding: 0.55rem 1rem;
+  background: var(--color-peach);
+  border-bottom: 1px solid var(--color-card-border);
+  color: var(--color-slate);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+}

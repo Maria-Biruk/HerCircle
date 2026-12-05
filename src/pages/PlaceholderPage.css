@@ -1,0 +1,23 @@
+.placeholder-page h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.45rem;
+}
+
+.placeholder-page p {
+  margin: 0 0 1.25rem;
+  color: var(--color-slate);
+}
+
+.placeholder-page__back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-min);
+  padding: 0.55rem 1rem;
+  border-radius: 12px;
+  background: var(--color-peach);
+  border: 1px solid var(--color-card-border);
+  color: var(--color-charcoal);
+  font-weight: 700;
+  text-decoration: none;
+}

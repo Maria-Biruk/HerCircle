@@ -1,0 +1,76 @@
+.concept-admin__banner {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: var(--color-draft-bg);
+  color: var(--color-draft);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.concept-admin h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.4rem;
+}
+
+.concept-admin__intro {
+  margin: 0 0 1.25rem;
+  color: var(--color-slate);
+}
+
+.concept-admin__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.concept-admin__card {
+  padding: 1rem 1.05rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-card-border);
+  border-radius: 16px;
+}
+
+.concept-admin__card h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.concept-admin__card p,
+.concept-admin__card li {
+  color: var(--color-slate);
+}
+
+.concept-admin__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.concept-admin__actions button {
+  appearance: none;
+  border: none;
+  border-radius: 10px;
+  background: var(--color-verified);
+  color: var(--color-white);
+  font: inherit;
+  font-weight: 700;
+  padding: 0.55rem 0.9rem;
+  min-height: var(--tap-min);
+  cursor: pointer;
+}
+
+.concept-admin__reject {
+  background: var(--color-exit) !important;
+}
+
+.concept-admin__done {
+  margin-top: 0.75rem;
+  font-weight: 700;
+  color: var(--color-charcoal) !important;
+}

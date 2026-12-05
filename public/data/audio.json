@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "rules": [
+      "Play on tap only.",
+      "Every clip has a transcript.",
+      "Recorded by the team. Script reviewed by a fluent speaker."
+    ]
+  },
+  "clips": [
+    {
+      "id": "audio_what_is_osc_en",
+      "card_id": "what-is-a-one-stop-center",
+      "language": "en",
+      "file": null,
+      "transcript": null,
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_what_is_osc_am",
+      "card_id": "what-is-a-one-stop-center",
+      "language": "am",
+      "file": null,
+      "transcript": null,
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_time_sensitive_en",
+      "card_id": "time-sensitive-medical-care",
+      "language": "en",
+      "file": null,
+      "transcript": "If you have experienced sexual assault, try to seek medical care within 72 hours if possible. Emergency contraception and HIV prevention medication are most effective in this time window. But even if more time has passed, medical care is still important and available.",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_time_sensitive_am",
+      "card_id": "time-sensitive-medical-care",
+      "language": "am",
+      "file": null,
+      "transcript": "ወሲባዊ ጥቃት ከደረሰብዎ፣ ከተቻለ በ72 ሰዓታት ውስጥ የሕክምና እርዳታ ለማግኘት ይሞክሩ። የአስቸኳይ የእርግዝና መከላከያ እና ኤችአይቪን (HIV) ለመከላከል የሚሰጡ መድኃኒቶች በዚህ የጊዜ ክልል ውስጥ የበለጠ ውጤታማ ናቸው። ከዚህ በላይ ጊዜ ቢያልፍም፣ የሕክምና እርዳታ ማግኘት አሁንም አስፈላጊ ነው፤ እርዳታም ይገኛል።",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_gbv_intro_en",
+      "card_id": "what-is-gbv",
+      "language": "en",
+      "file": null,
+      "transcript": "Gender-based violence, or GBV, is a serious problem affecting many women and girls. It includes physical, sexual, emotional, and economic abuse. If you or someone you know is experiencing GBV, you are not alone and help is available.",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_gbv_intro_am",
+      "card_id": "what-is-gbv",
+      "language": "am",
+      "file": null,
+      "transcript": "በጾታ ላይ የተመሠረተ ጥቃት (GBV) ብዙ ሴቶችንና ልጃገረዶችን የሚጎዳ ከባድ ችግር ነው። ይህም አካላዊ፣ ወሲባዊ፣ ስሜታዊ እና ኢኮኖሚያዊ ጥቃትን ያካትታል። እርስዎ ወይም የሚያውቁት ሰው በዚህ ዓይነት ጥቃት እየተጎዳ ከሆነ፣ ብቻዎን አይደሉም፤ እርዳታም ይገኛል።",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_police_report_en",
+      "card_id": "you-can-go-directly",
+      "language": "en",
+      "file": null,
+      "transcript": "You do not need a police report to get medical care or other support services after GBV. You can go directly to a hospital, clinic, or support organization. The choice to involve police is yours.",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_police_report_am",
+      "card_id": "you-can-go-directly",
+      "language": "am",
+      "file": null,
+      "transcript": "በጾታ ላይ የተመሠረተ ጥቃት ከደረሰብዎ በኋላ የሕክምና እርዳታ ወይም ሌሎች የድጋፍ አገልግሎቶችን ለማግኘት የፖሊስ ሪፖርት ማቅረብ አያስፈልግዎትም። በቀጥታ ወደ ሆስፒታል፣ ክሊኒክ ወይም የድጋፍ ድርጅት መሄድ ይችላሉ። ፖሊስን ለማሳተፍ ወይም ላለማሳተፍ የሚወስኑት እርስዎ ነዎት።",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_free_services_en",
+      "card_id": "gbv-services-intro",
+      "language": "en",
+      "file": null,
+      "transcript": "Many organizations offer free support services for GBV survivors. You should not be asked to pay for medical exams, counseling, legal advice, or shelter related to GBV.",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    },
+    {
+      "id": "audio_free_services_am",
+      "card_id": "gbv-services-intro",
+      "language": "am",
+      "file": null,
+      "transcript": "ብዙ ድርጅቶች በጾታ ላይ የተመሠረተ ጥቃት ለደረሰባቸው ሰዎች ነፃ የድጋፍ አገልግሎቶችን ይሰጣሉ። ከዚህ ዓይነት ጥቃት ጋር በተያያዘ ለሕክምና ምርመራ፣ ለምክር አገልግሎት፣ ለሕግ ምክር ወይም ለመጠለያ ክፍያ እንዲከፍሉ መጠየቅ የለበትም።",
+      "duration_seconds": null,
+      "recorded_by": null,
+      "script_reviewed": false
+    }
+  ]
+}

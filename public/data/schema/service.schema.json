@@ -1,0 +1,156 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Service record",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "type",
+    "category",
+    "coverage",
+    "status",
+    "verification",
+    "is_published"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "am": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "en"
+      ]
+    },
+    "type": {
+      "enum": [
+        "one_stop_center",
+        "legal_hotline",
+        "legal_aid",
+        "psychosocial",
+        "shelter",
+        "hospital",
+        "police",
+        "womens_affairs_office",
+        "other"
+      ]
+    },
+    "category": {
+      "enum": [
+        "medical",
+        "legal",
+        "psychosocial",
+        "protection"
+      ]
+    },
+    "coverage": {
+      "enum": [
+        "national",
+        "regional"
+      ]
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "city": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hours": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "free_of_charge": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "direct_access_allowed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "verified",
+        "unverified",
+        "demo"
+      ]
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "existence_verified",
+        "contact_verified",
+        "verification_method",
+        "documents_checked_on",
+        "contact_confirmed_on"
+      ],
+      "properties": {
+        "existence_verified": {
+          "type": "boolean"
+        },
+        "contact_verified": {
+          "type": "boolean"
+        },
+        "verification_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "documents_checked_on": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contact_confirmed_on": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_urls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "is_published": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}
