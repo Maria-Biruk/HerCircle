@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Battery, ExternalLink, Shield, Signal, Wifi, X } from 'lucide-react'
+import { BottomNav } from './BottomNav.jsx'
 import { ConceptDemoBanner } from './ConceptDemoBanner.jsx'
 import { DemoModeToggle } from './DemoModeToggle.jsx'
 import { HerCircleLogo } from './HerCircleLogo.jsx'
@@ -11,8 +12,8 @@ import { useLanguage } from '../context/LanguageContext.jsx'
 const OFFLINE_NEUTRAL_PATH = '/neutral.html'
 
 /**
- * Persistent chrome: brand, language, Quick Exit honesty sheet.
- * Page-based navigation only — no bottom tab bar.
+ * Persistent chrome: brand, language, Quick Exit honesty sheet,
+ * and bottom tabs (Home · Rights · Find · More — no Guide).
  */
 export function AppShell({ children, neutralUrl }) {
   const { t, language } = useLanguage()
@@ -33,7 +34,6 @@ export function AppShell({ children, neutralUrl }) {
 
   return (
     <>
-      {/* Simulated status bar — desktop/tablet frame only */}
       <div className="hidden sm:flex items-center justify-between px-7 pt-2.5 pb-1 bg-[#FDF7F2] text-[11px] font-bold text-[#1F1F1F] select-none shrink-0">
         <span>9:41</span>
         <div className="w-24 h-5 bg-[#141110] rounded-full flex items-center justify-end pr-2">
@@ -49,26 +49,26 @@ export function AppShell({ children, neutralUrl }) {
       <ConceptDemoBanner />
       <OfflineBanner />
 
-      <header className="bg-[#FDF7F2]/95 backdrop-blur-md border-b border-[#F3DFD1] px-3 min-[380px]:px-4 py-2 flex items-center justify-between gap-1.5 shrink-0 z-30 min-w-0 pt-[max(0.5rem,env(safe-area-inset-top))]">
+      <header className="bg-[#FDF7F2]/95 backdrop-blur-md border-b border-[#F3DFD1] px-2.5 min-[380px]:px-4 py-2 flex items-center justify-between gap-1 shrink-0 z-30 min-w-0 w-full pt-[max(0.5rem,env(safe-area-inset-top))]">
         <Link
           to="/"
-          className="flex items-center gap-1.5 min-[380px]:gap-2 text-left min-w-0 min-h-11 max-w-[42%] min-[400px]:max-w-none"
+          className="flex items-center gap-1.5 text-left min-w-0 min-h-11 flex-1 max-w-[45%] sm:max-w-none"
           aria-label={appTitle}
         >
           <span className="shrink-0">
-            <HerCircleLogo size={32} />
+            <HerCircleLogo size={36} />
           </span>
           <span className="min-w-0 hidden min-[340px]:block">
-            <span className="block font-black text-xs min-[400px]:text-sm tracking-tight text-[#E85D04] leading-none">
+            <span className="block font-black text-[11px] min-[400px]:text-sm tracking-tight text-[#E85D04] leading-none truncate">
               HER CIRCLE
             </span>
-            <span className="hidden min-[420px]:block text-[10px] font-semibold text-[#5C524B] mt-0.5 truncate">
+            <span className="hidden sm:block text-[10px] font-semibold text-[#5C524B] mt-0.5 truncate">
               {tagline}
             </span>
           </span>
         </Link>
 
-        <div className="flex items-center gap-1 min-[380px]:gap-1.5 shrink-0">
+        <div className="flex items-center gap-0.5 min-[380px]:gap-1.5 shrink-0">
           <LanguageToggle />
 
           <button
@@ -76,7 +76,7 @@ export function AppShell({ children, neutralUrl }) {
             onClick={() => setShowExitSheet(true)}
             aria-label={t('quick_exit_how').text}
             title={exitNote}
-            className="h-11 w-11 min-h-11 rounded-full bg-white border border-[#F3DFD1] flex items-center justify-center active:scale-95"
+            className="h-11 w-11 min-h-11 min-w-11 rounded-full bg-white border border-[#F3DFD1] flex items-center justify-center active:scale-95"
           >
             <Shield className="w-4 h-4 text-[#E85D04]" aria-hidden="true" />
           </button>
@@ -93,10 +93,14 @@ export function AppShell({ children, neutralUrl }) {
         </div>
       </header>
 
-      <div className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden no-scrollbar px-4 pt-4 pb-8 overscroll-y-contain">
-        {children}
-        <DemoModeToggle />
-      </div>
+      <main className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden no-scrollbar px-4 pt-4 pb-6 overscroll-y-contain w-full max-w-full">
+        <div className="mx-auto w-full max-w-lg sm:max-w-none">
+          {children}
+          <DemoModeToggle />
+        </div>
+      </main>
+
+      <BottomNav />
 
       {showExitSheet ? (
         <div className="absolute inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex items-end">

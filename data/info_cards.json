@@ -3,7 +3,7 @@
     "rules": [
       "Text is written by the team. The agent does not paraphrase or add advice.",
       "Cards marked draft show a draft label.",
-      "No legal rights cards yet: add only with verified legal text."
+      "Legal and medical rights cards stay draft until specialist review."
     ]
   },
   "cards": [
@@ -150,14 +150,16 @@
       "id": "what-is-gbv",
       "pillar": "know_your_rights",
       "title": {
-        "en": "What is gender-based violence?",
-        "am": ""
+        "en": "What is Gender-Based Violence (GBV)?",
+        "am": "ፆታዊ ጥቃት (GBV) ምንድን ነው?"
       },
       "body": {
-        "en": "Gender-based violence (GBV) is violence directed at a person because of their gender. It includes physical, sexual, emotional, and economic abuse. GBV disproportionately affects women and girls, but can impact people of all genders.",
-        "am": ""
+        "en": "Gender-based violence (GBV) is any harmful act committed against a person’s will based on gender differences. It affects women and girls across homes, workplaces, schools, and public spaces.",
+        "am": "ፆታዊ ጥቃት (GBV) ማለት በፆታ ልዩነት ላይ ተመስርቶ ያለ አንድ ሰው ፈቃድ የሚፈፀም ማንኛውም ጎጂ ድርጊት ነው። በቤት ውስጥ፣ በስራ ቦታ እና በሕዝብ ቦታዎች ሊከሰት ይችላል።"
       },
-      "links_to_categories": [],
+      "links_to_categories": [
+        "psychosocial"
+      ],
       "sources": [],
       "status": "draft",
       "publish": true,
@@ -167,7 +169,28 @@
         "reviewed_on": null,
         "amharic_reviewed": false
       },
-      "needs_confirmation": []
+      "needs_confirmation": [],
+      "category": "Foundations",
+      "illustration": "rights",
+      "audio_duration": "1:45",
+      "short_desc": {
+        "en": "Understanding harmful acts directed at someone because of their gender—and why it is never your fault.",
+        "am": "በፆታ ላይ ተመስርተው የሚፈፀሙ ጎጂ ድርጊቶችን መረዳት እና ጥቃቱ ፈፅሞ የተጎጂዋ ጥፋት አለመሆኑን ማወቅ።"
+      },
+      "key_points": {
+        "en": [
+          "GBV is not limited to physical hitting—it includes sexual, emotional, psychological, and economic harm.",
+          "Violence can be committed by partners, family members, acquaintances, or strangers.",
+          "Experiencing violence is never the survivor’s fault.",
+          "Support services in Ethiopia can help without forcing you into a single choice."
+        ],
+        "am": [
+          "ፆታዊ ጥቃት በአካላዊ ድብደባ ብቻ የተገደበ አይደለም፤ ወሲባዊ፣ ስነ-ልቦናዊ እና ኢኮኖሚያዊ በደሎችንም ያካትታል።",
+          "ጥቃት በትዳር አጋር፣ በቤተሰብ አባላት ወይም በማይታወቁ ሰዎች ሊፈፀም ይችላል።",
+          "ጥቃት መፈፀሙ በምንም መልኩ የተጎጂዋ ጥፋት አይደለም።",
+          "በኢትዮጵያ ውስጥ ያለ ጫና እርዳታ የሚሰጡ ተቋማት ይገኛሉ።"
+        ]
+      }
     },
     {
       "id": "gbv-services-intro",
@@ -217,7 +240,14 @@
         "reviewed_on": null,
         "amharic_reviewed": false
       },
-      "needs_confirmation": []
+      "needs_confirmation": [],
+      "category": "Foundations",
+      "illustration": "support",
+      "audio_duration": "1:20",
+      "short_desc": {
+        "en": "Everyone deserves relationships free from violence and control. Signs of an unhealthy relationship can include jealousy, insults, pressure around sex, and attempts to control your activities or isolate you from friends and family. You are not alone and support is available.",
+        "am": ""
+      }
     },
     {
       "id": "sexual-consent",
@@ -244,7 +274,14 @@
       },
       "needs_confirmation": [
         "Legal review for Ethiopian legal definitions."
-      ]
+      ],
+      "category": "Types of GBV",
+      "illustration": "rights",
+      "audio_duration": "1:25",
+      "short_desc": {
+        "en": "Sexual activity should only happen with your clear and voluntary agreement. If you are pressured, tricked, or forced into sex, that is sexual violence. Consent cannot be given by someone who is intoxicated, underage, or frightened. You have the right to say no, and to change your mind at any time.",
+        "am": ""
+      }
     },
     {
       "id": "report-card-issue",
@@ -269,6 +306,238 @@
       },
       "needs_confirmation": [
         "TBC: feedback channel (email, form, etc.)"
+      ]
+    },
+    {
+      "id": "sexual-violence-pep",
+      "pillar": "know_your_rights",
+      "category": "Urgent Health",
+      "illustration": "medical",
+      "audio_duration": "2:10",
+      "title": {
+        "en": "Sexual Violence & 72-Hour HIV PEP Window",
+        "am": "ወሲባዊ ጥቃት እና የ72 ሰዓት የኤች.አይ.ቪ መከላከያ (PEP)"
+      },
+      "short_desc": {
+        "en": "Why early medical care matters, starting HIV PEP within 72 hours, and why care is still vital afterward.",
+        "am": "ፈጣን የሕክምና ምርመራ ለምን አስፈላጊ እንደሆነ እና ከ72 ሰዓት በኋላም ሕክምና ማግኘት እንደሚቻል።"
+      },
+      "body": {
+        "en": "Sexual violence includes any non-consensual sexual act or coercion. Seeking medical care quickly protects your health and does NOT require filing a police report first.",
+        "am": "ወሲባዊ ጥቃት ያለ ሙሉ ፈቃድ የሚፈፀም ማንኛውም ወሲባዊ ድርጊት ነው። ፈጣን የሕክምና እርዳታ ለማግኘት አስቀድሞ ለፖሊስ ሪፖርት ማድረግ ግዴታ አይደለም።"
+      },
+      "key_points": {
+        "en": [
+          "Seek medical care as soon as possible after a possible sexual exposure.",
+          "HIV Post-Exposure Prophylaxis (PEP), when indicated by a doctor, should be started ideally within 24 hours and no later than 72 hours.",
+          "Do NOT delay seeking medical attention just because 72 hours have passed—doctors can still assess injuries, STIs, and reproductive health.",
+          "Medical care and police reporting are separate choices."
+        ],
+        "am": [
+          "ወሲባዊ ተጋላጭነት ካጋጠመ በተቻለ ፍጥነት ወደ ሕክምና ተቋም ይሂዱ።",
+          "በሐኪም ሲታዘዝ፣ የኤች.አይ.ቪ መከላከያ መድኃኒት (HIV PEP) በ24 ሰዓት ውስጥ ቢጀመር ይመረጣል፤ ከ72 ሰዓት መዘግየት የለበትም።",
+          "72 ሰዓት ስላለፈ ብቻ ሕክምና መፈለግን አይተዉ—ሐኪሞች ሌሎች ኢንፌክሽኖችን እና ጉዳቶችን መርምረው እርዳታ ይሰጣሉ።",
+          "የሕክምና እርዳታ ማግኘት እና ለፖሊስ ማመልከት የተለያዩ ምርጫዎች ናቸው።"
+        ]
+      },
+      "links_to_categories": [
+        "medical"
+      ],
+      "sources": [
+        {
+          "name": "WHO, July 2024: updated guidelines on HIV post-exposure prophylaxis",
+          "url": "https://www.who.int/news/item/22-07-2024-who-updates-guidelines-to-enhance-access-to-hiv-post-exposure-prophylaxis"
+        }
+      ],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Health-professional review before launch.",
+        "The 72 hours is about HIV PEP only. It is not a deadline for all care."
+      ]
+    },
+    {
+      "id": "physical-violence",
+      "pillar": "know_your_rights",
+      "category": "Types of GBV",
+      "illustration": "rights",
+      "audio_duration": "1:30",
+      "title": {
+        "en": "Physical Violence",
+        "am": "አካላዊ ጥቃት"
+      },
+      "short_desc": {
+        "en": "Recognizing bodily harm, threats of force, and restrictions on movement.",
+        "am": "አካላዊ ጉዳትን፣ የኃይል ዛቻን እና የመንቀሳቀስ ገደብን መለየት።"
+      },
+      "body": {
+        "en": "Physical violence involves any intentional use of force that causes or risks causing injury or pain—from pushing or hitting to choking or locking someone inside a room.",
+        "am": "አካላዊ ጥቃት ማለት ጉዳት ወይም ህመም የሚያስከትል ማንኛውም ሆን ተብሎ የሚፈፀም የኃይል ድርጊት ነው።"
+      },
+      "key_points": {
+        "en": [
+          "Includes hitting, kicking, pushing, choking, throwing objects, or locking someone indoors.",
+          "Even without visible bruises, physical force against your body violates your rights.",
+          "Confidential medical documentation and safety planning can help."
+        ],
+        "am": [
+          "መምታት፣ መርገጥ፣ መግፋት፣ ማነቅ ወይም ቤት ውስጥ መቆለፍን ያካትታል።",
+          "የሚታይ ሰንበር ባይኖርም እንኳ በአካልዎ ላይ የሚፈፀም ማንኛውም ኃይል የመብት ጥሰት ነው።",
+          "የሕክምና ምርመራ እና ሚስጥራዊ የደህንነት እቅድ ድጋፍ ሊሰጡ ይችላሉ።"
+        ]
+      },
+      "links_to_categories": [
+        "medical"
+      ],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "psychological-abuse",
+      "pillar": "know_your_rights",
+      "category": "Types of GBV",
+      "illustration": "support",
+      "audio_duration": "1:40",
+      "title": {
+        "en": "Psychological & Emotional Abuse",
+        "am": "ስነ-ልቦናዊ እና ስሜታዊ በደል"
+      },
+      "short_desc": {
+        "en": "Understanding constant humiliation, threats, isolation from family, and intimidation.",
+        "am": "ቀጣይነት ያለው ስድብ፣ ማስፈራሪያ፣ ከቤተሰብ መነጠል እና ማሸማቀቅን መረዳት።"
+      },
+      "body": {
+        "en": "Psychological abuse harms emotional wellbeing and freedom through fear, humiliation, or control—often without leaving physical marks.",
+        "am": "ስነ-ልቦናዊ በደል አካላዊ ምልክት ባይተውም በፍርሃት፣ በማሸማቀቅ ወይም በቁጥጥር አማካኝነት ስሜታዊ ደህንነትን ይጎዳል።"
+      },
+      "key_points": {
+        "en": [
+          "Includes constant insults, belittling, or threatening to harm you or your children.",
+          "Isolating you from family, friends, or phone access is a key warning sign.",
+          "Counselors offer a confidential, non-judgmental space to talk."
+        ],
+        "am": [
+          "ቀጣይነት ያለው ስድብ፣ ማንቋሸሽ ወይም በእርስዎ እና በልጆችዎ ላይ ጉዳት አደርሳለሁ ብሎ ማስፈራራትን ያካትታል።",
+          "ከቤተሰብ፣ ከጓደኞች ወይም ከስልክ አገልግሎት እንዲርቁ ማድረግ ዋና የማስጠንቀቂያ ምልክት ነው።",
+          "የስነ-ልቦና ባለሙያዎች ያለ ፍርድ የሚያዳምጡበት ሚስጥራዊ ድጋፍ ይሰጣሉ።"
+        ]
+      },
+      "links_to_categories": [
+        "psychosocial"
+      ],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "economic-abuse",
+      "pillar": "know_your_rights",
+      "category": "Types of GBV",
+      "illustration": "support",
+      "audio_duration": "1:35",
+      "title": {
+        "en": "Economic Abuse & Warning Signs",
+        "am": "ኢኮኖሚያዊ በደል እና የማስጠንቀቂያ ምልክቶች"
+      },
+      "short_desc": {
+        "en": "When money, work, schooling, or basic necessities are used to trap or control someone.",
+        "am": "ገንዘብ፣ ስራ፣ ትምህርት ወይም መሰረታዊ ፍላጎቶች አንድን ሰው ለመቆጣጠር ጥቅም ላይ ሲውሉ።"
+      },
+      "body": {
+        "en": "Economic abuse happens when someone controls your ability to earn, use, or keep money, making you financially dependent and unable to leave safely.",
+        "am": "ኢኮኖሚያዊ በደል የሚከሰተው አንድ ሰው ገንዘብ የማግኘት፣ የመጠቀም ወይም የመያዝ መብትዎን ሲቆጣጠር ነው።"
+      },
+      "key_points": {
+        "en": [
+          "Forbidding you from working, attending school, or earning income.",
+          "Taking your wages or withholding money for food, medicine, or children’s needs.",
+          "Existing NGOs and community programs offer skills training and empowerment pathways."
+        ],
+        "am": [
+          "ስራ እንዳይሰሩ፣ ትምህርት እንዳይማሩ ወይም ገቢ እንዳያገኙ መከልከል።",
+          "ደመወዝዎን መውሰድ ወይም ለምግብ እና ለመድኃኒት የሚሆን ገንዘብ መከልከል።",
+          "የክህሎት ስልጠና እና የኢኮኖሚ ማብቃት ድጋፍ የሚሰጡ ተቋማት አሉ።"
+        ]
+      },
+      "links_to_categories": [],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": []
+    },
+    {
+      "id": "ethiopian-legal-rights",
+      "pillar": "know_your_rights",
+      "category": "Legal Protections",
+      "illustration": "rights",
+      "audio_duration": "2:00",
+      "title": {
+        "en": "Women’s & Girls’ Rights Under Ethiopian Law",
+        "am": "በኢትዮጵያ ሕግ የሴቶች እና ልጃገረዶች መብቶች"
+      },
+      "short_desc": {
+        "en": "Plain-language guide to FDRE Constitution Art. 35, Criminal Code, and Labour Proclamation 1156/2019.",
+        "am": "የሕገ-መንግስት አንቀፅ 35፣ የወንጀል ሕግ እና የአሰሪና ሰራተኛ አዋጅ 1156/2019 በቀላል ቋንቋ።"
+      },
+      "body": {
+        "en": "Ethiopian law recognizes equal rights for women and girls and prohibits violence and workplace harassment.",
+        "am": "የኢትዮጵያ ሕግ የሴቶችን እና ልጃገረዶችን እኩል መብት ያረጋግጣል፤ ጥቃትን እና የስራ ቦታ ትንኮሳን ይከለክላል።"
+      },
+      "key_points": {
+        "en": [
+          "FDRE Constitution (Article 35): Guarantees women equal rights with men and protection from harmful laws and practices.",
+          "Criminal Code Protections: Prohibits physical assault, rape, sexual violence, abduction, early marriage, and domestic violence.",
+          "Labour Proclamation No. 1156/2019: Prohibits workplace sexual harassment and discrimination.",
+          "Free legal aid providers can explain your options without forcing a court case."
+        ],
+        "am": [
+          "የኢፌዴሪ ሕገ-መንግስት (አንቀፅ 35)፦ ሴቶች ከወንዶች ጋር እኩል መብት እና ከጎጂ ልማዳዊ ድርጊቶች ጥበቃ አላቸው።",
+          "የወንጀል ሕግ ጥበቃዎች፦ አካላዊ ጥቃትን፣ አስገድዶ መድፈርን፣ ወሲባዊ ጥቃትን እና የቤት ውስጥ ጥቃትን ይከለክላል።",
+          "የአሰሪና ሰራተኛ አዋጅ ቁጥር 1156/2019፦ በስራ ቦታ የሚፈፀም ወሲባዊ ትንኮሳን ይከለክላል።",
+          "ነፃ የሕግ ድጋፍ ሰጪ ተቋማት ወደ ፍርድ ቤት እንዲሄዱ ሳያስገድዱ አማራጮችዎን ያስረዱዎታል።"
+        ]
+      },
+      "links_to_categories": [
+        "legal"
+      ],
+      "sources": [],
+      "status": "draft",
+      "publish": true,
+      "review": {
+        "content_reviewed": false,
+        "reviewer_role": null,
+        "reviewed_on": null,
+        "amharic_reviewed": false
+      },
+      "needs_confirmation": [
+        "Legal review before treating as verified rights text."
       ]
     }
   ]

@@ -1,64 +1,88 @@
-import { HeartHandshake } from 'lucide-react'
-import { BackLink } from '../components/BackLink.jsx'
-import { InfoCardListItem } from '../components/InfoCardListItem.jsx'
+import { Link } from 'react-router-dom'
+import {
+  Briefcase,
+  ChevronRight,
+  HeartHandshake,
+  Home,
+  Scale,
+  Stethoscope,
+} from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext.jsx'
-import { useInfoCards } from '../hooks/useAppData.js'
-import { getPublishedCardsForPillar } from '../utils/infoCards.js'
+import { useSupportPathways } from '../hooks/useAppData.js'
+import { getPathways, localizePathway } from '../utils/supportPathways.js'
 
-const PILLAR_ID = 'understand_your_options'
+const ICONS = {
+  stethoscope: Stethoscope,
+  heart: HeartHandshake,
+  scale: Scale,
+  home: Home,
+  briefcase: Briefcase,
+}
 
+/**
+ * Understand Your Options — five support pathway cards.
+ */
 export function OptionsPage() {
   const { language, t } = useLanguage()
-  const { data, loading, error } = useInfoCards()
-
-  const cards = getPublishedCardsForPillar(data, PILLAR_ID)
+  const { data, loading, error } = useSupportPathways()
+  const pathways = getPathways(data).map((p) => localizePathway(p, language))
 
   return (
     <div className="space-y-4">
-      <BackLink to="/" label={t('back_home').text} />
-
       <header className="space-y-1">
-        <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04]">
-          {t('pillar_label_02').text}
-        </span>
-        <div className="flex items-start gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-[#FDECE0] text-[#E85D04] flex items-center justify-center shrink-0">
-            <HeartHandshake className="w-5 h-5" aria-hidden="true" />
-          </div>
-          <div className="min-w-0">
-            <h1
-              className="text-xl font-black text-[#1F1F1F]"
-              lang={language === 'am' ? 'am' : undefined}
-            >
-              {t('pillar_options').text}
-            </h1>
-            <p className="text-xs text-[#5C524B] leading-relaxed mt-1">
-              {t('options_intro').text}
-            </p>
-          </div>
-        </div>
+        <h1
+          className="text-xl font-black text-[#1F1F1F]"
+          lang={language === 'am' ? 'am' : undefined}
+        >
+          {t('pillar_options').text}
+        </h1>
+        <p className="text-xs text-[#5C524B] leading-relaxed">
+          {t('options_intro').text}
+        </p>
       </header>
 
-      {loading ? <p className="text-xs text-[#5C524B]">{t('loading').text}</p> : null}
+      {loading ? (
+        <p className="text-xs text-[#5C524B]">{t('loading').text}</p>
+      ) : null}
       {error ? (
         <p className="text-xs text-[#5C524B]">{t('data_load_error').text}</p>
       ) : null}
 
-      {!loading && !error && cards.length === 0 ? (
-        <p className="text-xs text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
-          {t('no_cards_yet').text}
-        </p>
-      ) : null}
-
-      {!loading && !error && cards.length > 0 ? (
+      {!loading && !error ? (
         <ul className="space-y-2.5 list-none p-0 m-0">
-          {cards.map((card) => (
-            <li key={card.id}>
-              <InfoCardListItem card={card} detailBasePath="/options" />
-            </li>
-          ))}
+          {pathways.map((pathway) => {
+            const Icon = ICONS[pathway.icon] || HeartHandshake
+            return (
+              <li key={pathway.id}>
+                <Link
+                  to={`/options/${pathway.id}`}
+                  className="flex items-center gap-3 p-4 rounded-2xl bg-white border border-[#F3DFD1] shadow-2xs active:scale-[0.99]"
+                  lang={language === 'am' ? 'am' : undefined}
+                >
+                  <div className="w-12 h-12 rounded-2xl bg-[#FDECE0] text-[#E85D04] flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5" aria-hidden="true" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <span className="block font-bold text-sm text-[#1F1F1F]">
+                      {pathway.title}
+                    </span>
+                    {pathway.tagline ? (
+                      <span className="block text-xs text-[#5C524B] line-clamp-2 mt-0.5">
+                        {pathway.tagline}
+                      </span>
+                    ) : null}
+                  </div>
+                  <ChevronRight className="w-5 h-5 text-stone-400 shrink-0" />
+                </Link>
+              </li>
+            )
+          })}
         </ul>
       ) : null}
+
+      <p className="text-[11px] text-[#5C524B] leading-relaxed bg-white border border-[#F3DFD1] rounded-2xl p-3">
+        {t('options_scope_note').text}
+      </p>
     </div>
   )
 }

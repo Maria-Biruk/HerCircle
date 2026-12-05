@@ -12,7 +12,7 @@ export function VerificationBadge({ status }) {
     return (
       <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#E6F4EF] text-[#1F7A5A] border border-[#1F7A5A]/20">
         <CheckCircle2 className="w-3 h-3" aria-hidden="true" />
-        {t('status_verified').text}
+          {t('status_field_verified').text}
       </span>
     )
   }

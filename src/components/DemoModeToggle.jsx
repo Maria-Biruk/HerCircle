@@ -1,10 +1,7 @@
 import { useDemoMode } from '../context/DemoModeContext.jsx'
 import { useLanguage } from '../context/LanguageContext.jsx'
 
-/**
- * Discreet footer control for judges/presentation.
- * Demo mode swaps directory JSON only — no admin portal.
- */
+/** Discreet footer control — demo mode only (no admin portal). */
 export function DemoModeToggle() {
   const { demoMode, enableDemoMode, disableDemoMode } = useDemoMode()
   const { t } = useLanguage()

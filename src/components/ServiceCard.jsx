@@ -1,4 +1,9 @@
-import { CheckCircle2, MapPin, PhoneCall, PhoneOff } from 'lucide-react'
+import {
+  CheckCircle2,
+  MapPin,
+  PhoneCall,
+  PhoneOff,
+} from 'lucide-react'
 import { canShowCallButton } from '../utils/canShowCallButton.js'
 import { useLanguage } from '../context/LanguageContext.jsx'
 import { localize } from '../utils/localize.js'
@@ -21,6 +26,9 @@ function formatDate(value) {
   return value
 }
 
+/**
+ * Organization / place profile (One-Stop Center, shelter, hotline, etc.).
+ */
 export function ServiceCard({ service, feedbackMailto }) {
   const { language, t } = useLanguage()
   const name = localize(service.name, language)
@@ -32,20 +40,21 @@ export function ServiceCard({ service, feedbackMailto }) {
   const typeLabel = typeKey ? t(typeKey).text : service.type
   const docsDate = formatDate(service.verification?.documents_checked_on)
   const contactDate = formatDate(service.verification?.contact_confirmed_on)
-  const sourceNote =
-    typeof service.verification?.source_note === 'string'
-      ? service.verification.source_note
-      : null
-  const sourceUrls = Array.isArray(service.verification?.source_urls)
-    ? service.verification.source_urls.filter(Boolean)
+  const verifiedDate = contactDate || docsDate
+  const offered = Array.isArray(service.services)
+    ? service.services.filter((s) => typeof s === 'string' && s.trim())
     : []
+  const languages = Array.isArray(service.languages)
+    ? service.languages.filter((s) => typeof s === 'string' && s.trim())
+    : []
+  const hours =
+    typeof service.hours === 'string' && service.hours.trim()
+      ? service.hours
+      : null
   const isDemo = service.status === 'demo'
   const isVerified = service.status === 'verified'
   const shelter = isShelterLike(service)
-  const servicesList = Array.isArray(service.services) ? service.services : []
-
   const badgeStatus = isDemo ? 'demo' : isVerified ? 'verified' : 'pending'
-  const verifiedDate = contactDate || docsDate
 
   const reportLabel = t('report_incorrect').text
   const reportHref = feedbackMailto
@@ -54,142 +63,144 @@ export function ServiceCard({ service, feedbackMailto }) {
       )}`
     : null
 
+  let approachNote = t('contact_pending').text
+  if (showCall) {
+    approachNote = t('call_note').text
+  } else if (shelter) {
+    approachNote = t('shelter_approach_note').text
+  } else if (service.direct_access_allowed === true) {
+    approachNote = t('direct_access_yes_note').text
+  }
+
   return (
     <article
-      className="bg-white rounded-2xl p-4 border border-[#F3DFD1] shadow-2xs space-y-2.5 min-w-0"
+      className="bg-white rounded-3xl p-5 border border-[#F3DFD1] shadow-2xs space-y-4 min-w-0"
       lang={language === 'am' ? 'am' : undefined}
       aria-label={name.text}
     >
       {isDemo ? (
         <p
-          className="text-[10px] font-bold text-amber-900 bg-amber-50 border border-amber-200 rounded-xl px-2.5 py-1.5"
+          className="text-[10px] font-bold uppercase tracking-wide text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2"
           role="status"
         >
           {t('concept_demo_banner').text}
         </p>
       ) : null}
 
-      <div className="flex items-center justify-between gap-2 min-w-0">
-        {location ? (
-          <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#9A3412] bg-[#FDECE0] px-2 py-0.5 rounded-md max-w-[60%] min-w-0">
-            <MapPin className="w-3 h-3 text-[#E85D04] shrink-0" aria-hidden="true" />
-            <span className="truncate">
-              {shelter ? t('region_label').text : t('location_label').text}:{' '}
-              {location}
-            </span>
-          </span>
-        ) : (
-          <span />
-        )}
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <VerificationBadge status={badgeStatus} />
+        {verifiedDate ? (
+          <span className="text-[10px] text-stone-500">
+            {t('status_verified').text}: {verifiedDate}
+          </span>
+        ) : null}
       </div>
 
       {typeLabel ? (
-        <span className="inline-flex text-[10px] font-bold text-[#5C524B] bg-[#FDF7F2] px-2 py-0.5 rounded-full">
+        <span className="inline-flex px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FDECE0] text-[#9A3412]">
           {typeLabel}
         </span>
       ) : null}
 
-      <h3 className="font-bold text-sm text-[#1F1F1F] break-words">{name.text}</h3>
+      <h1 className="text-lg font-black text-[#1F1F1F] leading-snug break-words">
+        {name.text}
+      </h1>
 
-      {shelter ? (
-        <p className="text-[11px] text-[#5C524B] leading-relaxed">
-          {t('shelter_address_withheld').text}
+      {location || shelter ? (
+        <p className="text-xs text-[#5C524B] flex items-start gap-1.5">
+          <MapPin className="w-4 h-4 text-[#E85D04] shrink-0" aria-hidden="true" />
+          <span>
+            {shelter ? t('shelter_address_withheld').text : location}
+          </span>
         </p>
       ) : null}
 
       {description.text ? (
-        <p className="text-xs text-[#5C524B] leading-relaxed break-words">
+        <p className="text-xs text-[#1F1F1F] leading-relaxed break-words">
           {description.text}
         </p>
       ) : null}
 
-      {servicesList.length > 0 ? (
-        <ul className="space-y-1.5">
-          {servicesList.map((item) => (
-            <li
-              key={item}
-              className="flex items-start gap-2 p-2.5 rounded-xl bg-[#FDF7F2] text-xs text-[#1F1F1F]"
-            >
-              <CheckCircle2 className="w-3.5 h-3.5 text-[#E85D04] shrink-0 mt-0.5" />
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
+      {offered.length > 0 ? (
+        <div className="space-y-2">
+          <div className="text-xs font-extrabold text-[#1F1F1F]">
+            {t('services_offered').text}
+          </div>
+          <ul className="space-y-1.5 list-none p-0 m-0">
+            {offered.map((srv) => (
+              <li
+                key={srv}
+                className="p-2.5 rounded-xl bg-[#FDF7F2] text-xs text-[#1F1F1F] flex items-start gap-2"
+              >
+                <CheckCircle2
+                  className="w-3.5 h-3.5 text-[#E85D04] shrink-0 mt-0.5"
+                  aria-hidden="true"
+                />
+                <span className="break-words">{srv}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       ) : null}
 
-      <dl className="space-y-1.5 text-[11px] text-[#5C524B]">
+      <div className="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 text-xs space-y-1.5 text-[#5C524B]">
         <div>
-          <dt className="font-bold text-[#1F1F1F]">{t('source_label').text}</dt>
-          <dd>
-            {sourceNote || t('not_confirmed').text}
-            {sourceUrls.length > 0 ? (
-              <ul className="mt-1 space-y-0.5 break-all">
-                {sourceUrls.map((url) => (
-                  <li key={url}>
-                    <a href={url} target="_blank" rel="noreferrer" className="text-[#E85D04] font-semibold">
-                      {url}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-          </dd>
+          <strong className="text-[#1F1F1F]">{t('intake_hours').text}:</strong>{' '}
+          {hours || t('not_confirmed').text}
         </div>
-        <div className="flex flex-wrap gap-x-4 gap-y-1">
-          <div>
-            <dt className="font-bold text-[#1F1F1F]">{t('documents_checked').text}</dt>
-            <dd>{docsDate || t('not_confirmed').text}</dd>
-          </div>
-          <div>
-            <dt className="font-bold text-[#1F1F1F]">{t('contact_confirmed').text}</dt>
-            <dd>{contactDate || t('not_confirmed').text}</dd>
-          </div>
+        <div>
+          <strong className="text-[#1F1F1F]">{t('languages_label').text}:</strong>{' '}
+          {languages.length > 0 ? languages.join(', ') : t('not_confirmed').text}
         </div>
-      </dl>
+        <div>
+          <strong className="text-[#1F1F1F]">{t('documents_checked').text}:</strong>{' '}
+          {docsDate || t('not_confirmed').text}
+        </div>
+        <div>
+          <strong className="text-[#1F1F1F]">{t('contact_confirmed').text}:</strong>{' '}
+          {contactDate || t('not_confirmed').text}
+        </div>
+      </div>
 
-      {verifiedDate ? (
-        <p className="text-[10px] text-stone-500">
-          {t('status_verified').text}: {verifiedDate}
-        </p>
-      ) : null}
+      <div className="p-4 rounded-2xl bg-[#FDECE0]/80 border border-[#E85D04]/25 space-y-2.5">
+        <div className="text-xs font-extrabold text-[#1F1F1F]">
+          {t('how_to_approach').text}
+        </div>
+        <p className="text-xs text-[#5C524B] leading-relaxed">{approachNote}</p>
 
-      <div className="p-3 rounded-2xl bg-[#FDECE0]/80 space-y-2">
-        <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#9A3412]">
-          {t('contact_section').text}
-        </p>
         {showCall ? (
-          <div className="space-y-1.5">
-            <a
-              href={`tel:${service.phone}`}
-              className="flex items-center justify-center gap-2 p-3 rounded-xl bg-[#1F1F1F] text-white text-xs font-bold"
-              aria-label={`${t('call_button').text} ${service.phone}`}
-            >
-              <PhoneCall className="w-4 h-4 text-[#E85D04]" />
-              <span>
-                {t('call_button').text} {service.phone}
-              </span>
-            </a>
-            <p className="text-[10px] text-[#5C524B]">{t('call_note').text}</p>
-          </div>
+          <a
+            className="flex items-center justify-center gap-2 min-h-12 p-3 rounded-xl bg-[#1F1F1F] text-white text-xs font-bold"
+            href={`tel:${service.phone}`}
+            aria-label={`${t('call_button').text} ${service.phone}`}
+          >
+            <PhoneCall className="w-4 h-4 text-[#E85D04]" aria-hidden="true" />
+            <span>
+              {t('call_button').text} {service.phone}
+            </span>
+          </a>
         ) : (
           <div className="p-2.5 rounded-xl bg-white border border-[#F3DFD1] text-[11px] font-semibold text-[#5C524B] flex items-center gap-2">
-            <PhoneOff className="w-4 h-4 text-[#E85D04] shrink-0" />
-            <span>{t('contact_pending').text}</span>
+            <PhoneOff className="w-4 h-4 text-[#E85D04] shrink-0" aria-hidden="true" />
+            <span>{t('no_unverified_phone').text}</span>
           </div>
         )}
       </div>
 
+      <p className="text-[10px] text-[#5C524B] leading-relaxed">
+        {t('availability_disclaimer').text}
+      </p>
+
       {reportHref ? (
         <a
-          className="inline-block text-[11px] font-bold text-[#E85D04]"
+          className="block text-center text-xs font-bold text-[#E85D04] underline min-h-11 py-3"
           href={reportHref}
           aria-label={reportLabel}
         >
           {reportLabel}
         </a>
       ) : (
-        <p className="text-[11px] text-[#5C524B]">{reportLabel}</p>
+        <p className="text-center text-xs text-[#5C524B] py-2">{reportLabel}</p>
       )}
     </article>
   )

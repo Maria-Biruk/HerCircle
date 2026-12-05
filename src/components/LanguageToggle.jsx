@@ -12,6 +12,7 @@ export function LanguageToggle() {
       <button
         type="button"
         onClick={() => setLanguage('en')}
+        aria-pressed={language === 'en'}
         className={`h-10 min-h-10 min-w-9 px-1.5 rounded-full text-[10px] font-extrabold transition-all ${
           language === 'en' ? 'bg-[#1F1F1F] text-white' : 'text-[#5C524B]'
         }`}
@@ -21,6 +22,8 @@ export function LanguageToggle() {
       <button
         type="button"
         onClick={() => setLanguage('am')}
+        aria-pressed={language === 'am'}
+        lang="am"
         className={`h-10 min-h-10 min-w-9 px-1.5 rounded-full text-[10px] font-extrabold transition-all ${
           language === 'am' ? 'bg-[#1F1F1F] text-white' : 'text-[#5C524B]'
         }`}

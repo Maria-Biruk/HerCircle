@@ -20,6 +20,22 @@ export function getCardById(data, cardId) {
 }
 
 /**
+ * Localized key-point lines from card data (no paraphrase).
+ * @param {{ en?: string[], am?: string[] } | string[] | null | undefined} value
+ * @param {'en' | 'am'} lang
+ */
+export function localizeKeyPoints(value, lang) {
+  if (!value) return []
+  if (Array.isArray(value)) {
+    return value.filter((item) => typeof item === 'string' && item.trim())
+  }
+  const en = Array.isArray(value.en) ? value.en : []
+  const am = Array.isArray(value.am) ? value.am : []
+  const list = lang === 'am' && am.length > 0 ? am : en
+  return list.filter((item) => typeof item === 'string' && item.trim())
+}
+
+/**
  * Short preview taken from the body text as written (no paraphrase).
  * Cuts at a word boundary when possible.
  */

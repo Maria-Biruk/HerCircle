@@ -1,0 +1,213 @@
+{
+  "_meta": {
+    "purpose": "Understand Your Options — plain-language support pathway pages.",
+    "rules": [
+      "Text is written by the team. Do not paraphrase.",
+      "Pathways explain existing services; HER CIRCLE does not deliver them.",
+      "Medical and legal claims stay draft until specialist review."
+    ]
+  },
+  "pathways": [
+    {
+      "id": "medical",
+      "icon": "stethoscope",
+      "directory_category": "medical",
+      "status": "draft",
+      "title": {
+        "en": "Medical & Healthcare Support",
+        "am": "የሕክምና እና የጤና ድጋፍ"
+      },
+      "tagline": {
+        "en": "Injury care, STI testing, and time-sensitive HIV PEP within 72 hours.",
+        "am": "የጉዳት ህክምና፣ የአባላዘር ምርመራ እና በ72 ሰዓት ውስጥ የሚጀመር HIV PEP።"
+      },
+      "what_it_means": {
+        "en": "Healthcare providers and hospital One-Stop Centers offer confidential medical exam, injury treatment, and preventive medications.",
+        "am": "የጤና ተቋማት እና በሆስፒታሎች ውስጥ የሚገኙ የአንድ ማዕከላት (One-Stop Centers) ሚስጥራዊ የሕክምና ምርመራ እና መከላከያ መድኃኒቶችን ይሰጣሉ።"
+      },
+      "what_they_help_with": {
+        "en": [
+          "Treatment for physical injuries and pain.",
+          "Assessment and starter packs for HIV PEP within 72 hours when indicated.",
+          "STI testing, treatment, and emergency contraception.",
+          "Confidential medical records if you ever choose to use them later."
+        ],
+        "am": [
+          "ለአካላዊ ጉዳቶች ህክምና።",
+          "በ72 ሰዓት ውስጥ የሚጀመር የኤች.አይ.ቪ መከላከያ (HIV PEP) ምርመራ እና መድኃኒት።",
+          "የአባላዘር በሽታዎች ምርመራ እና ድንገተኛ የእርግዝና መከላከያ።",
+          "ወደፊት ቢፈልጉ ሊጠቀሙበት የሚችሉት ሚስጥራዊ የሕክምና መዝገብ።"
+        ]
+      },
+      "what_to_expect": {
+        "en": "A doctor or nurse checks your health needs. You do NOT have to file a police report to receive medical treatment. HER CIRCLE does not provide diagnosis or treatment.",
+        "am": "ሐኪም ወይም ነርስ የጤና ፍላጎትዎን ይመረምራል። ሕክምና ለማግኘት ለፖሊስ ማመልከት ግዴታ አይደለም።"
+      },
+      "who_provides": {
+        "en": "Public referral hospitals, health centers, and hospital-based One-Stop Centers.",
+        "am": "የመንግስት ሪፈራል ሆስፒታሎች፣ ጤና ጣቢያዎች እና የአንድ ማዕከላት።"
+      },
+      "pep_callout": {
+        "en": "Seek medical care as soon as possible after a possible sexual exposure. HIV PEP may need to be started within 72 hours when indicated. Do not delay seeking medical attention just because 72 hours have passed.",
+        "am": "ወሲባዊ ተጋላጭነት ካጋጠመ በተቻለ ፍጥነት የሕክምና እርዳታ ይፈልጉ። HIV PEP በ72 ሰዓት ውስጥ መጀመር ቢኖርበትም 72 ሰዓት ስላለፈ ብቻ ሕክምና መፈለግን አይተዉ።"
+      }
+    },
+    {
+      "id": "psychosocial",
+      "icon": "heart",
+      "directory_category": "psychosocial",
+      "status": "draft",
+      "title": {
+        "en": "Psychological & Psychosocial Support",
+        "am": "የስነ-ልቦና እና ማህበራዊ ድጋፍ"
+      },
+      "tagline": {
+        "en": "Compassionate, confidential counseling to process trauma, fear, and stress.",
+        "am": "ጭንቀትን እና ፍርሃትን ለማሸነፍ የሚረዳ ሚስጥራዊ የምክር አገልግሎት።"
+      },
+      "what_it_means": {
+        "en": "Trained counselors and social workers listen without judgment and support your emotional healing and personal choices.",
+        "am": "የሰለጠኑ የስነ-ልቦና ባለሙያዎች ያለ ፍርድ ያዳምጡዎታል፤ ስሜታዊ ማገገምዎን እና የራስዎን ውሳኔ ይደግፋሉ።"
+      },
+      "what_they_help_with": {
+        "en": [
+          "One-on-one confidential emotional support.",
+          "Support groups where women share strength safely.",
+          "Coping strategies for anxiety, sleep trouble, or family pressure."
+        ],
+        "am": [
+          "የግል ሚስጥራዊ የስነ-ልቦና ምክር።",
+          "ሴቶች በደህንነት የሚደጋገፉበት የድጋፍ ቡድኖች።",
+          "ጭንቀትን እና የቤተሰብ ጫናን መቋቋሚያ መንገዶች።"
+        ]
+      },
+      "what_to_expect": {
+        "en": "You share only what feels comfortable. Counselors will not pressure you to report to police. HER CIRCLE is not a therapy service.",
+        "am": "ምቾት የሚሰማዎትን ብቻ ይናገራሉ። ባለሙያዎች ለፖሊስ እንዲያመለክቱ አያስገድዱዎትም።"
+      },
+      "who_provides": {
+        "en": "One-Stop Centers, women’s support NGOs, and hospital counseling units.",
+        "am": "የአንድ ማዕከላት (One-Stop Centers) እና የሴቶች ድጋፍ ሰጪ ድርጅቶች።"
+      },
+      "pep_callout": null
+    },
+    {
+      "id": "legal",
+      "icon": "scale",
+      "directory_category": "legal",
+      "status": "draft",
+      "title": {
+        "en": "Legal Assistance & Protection",
+        "am": "የሕግ ድጋፍ እና ጥበቃ"
+      },
+      "tagline": {
+        "en": "Understand your rights, protection orders, and justice options.",
+        "am": "መብቶችዎን፣ የጥበቃ ትዕዛዞችን እና የፍትህ አማራጮችን ይረዱ።"
+      },
+      "what_it_means": {
+        "en": "Legal aid lawyers explain how Ethiopian law applies to your situation and guide you if you choose legal action.",
+        "am": "የሕግ ድጋፍ ሰጪ ጠበቆች የኢትዮጵያ ሕግ ለእርስዎ ሁኔታ እንዴት እንደሚሰራ ያስረዱዎታል።"
+      },
+      "what_they_help_with": {
+        "en": [
+          "Free legal consultation on marriage, divorce, custody, property, or criminal cases.",
+          "Help navigating police women & children protection desks and courts.",
+          "Explaining legal documents in plain language."
+        ],
+        "am": [
+          "ስለ ጋብቻ፣ ፍቺ፣ የልጆች አስተዳደግ ወይም የወንጀል ክስ ነፃ የሕግ ምክር።",
+          "የፖሊስ የሴቶች እና ህፃናት ጥበቃ ክፍሎችን ሂደት ለመረዳት እገዛ።",
+          "የሕግ ሰነዶችን በቀላል ቋንቋ ማብራራት።"
+        ]
+      },
+      "what_to_expect": {
+        "en": "Asking a legal aid clinic for information does NOT automatically open a court case. HER CIRCLE does not provide legal advice.",
+        "am": "የሕግ ምክር መጠየቅ ወዲያውኑ የፍርድ ቤት ክስ አይጀምርም።"
+      },
+      "who_provides": {
+        "en": "Women lawyers’ associations, legal aid clinics, and One-Stop Center legal desks.",
+        "am": "የሴት ጠበቆች ማህበራት፣ ነፃ የሕግ ድጋፍ ክሊኒኮች እና የአንድ ማዕከላት።"
+      },
+      "pep_callout": null
+    },
+    {
+      "id": "shelter",
+      "icon": "home",
+      "directory_category": "protection",
+      "status": "draft",
+      "title": {
+        "en": "Shelter & Safe Accommodation",
+        "am": "መጠለያ እና ደህንነቱ የተጠበቀ ማረፊያ"
+      },
+      "tagline": {
+        "en": "Temporary safe housing through authorized referral pathways.",
+        "am": "በተፈቀደላቸው አካላት በኩል የሚገኝ ጊዜያዊ የደህንነት መጠለያ።"
+      },
+      "what_it_means": {
+        "en": "Specialized shelters offer temporary safe accommodation, meals, counseling, and security for women and girls facing serious danger.",
+        "am": "ልዩ መጠለያዎች ከፍተኛ አደጋ ለገጠማቸው ሴቶች እና ልጃገረዶች ጊዜያዊ ማረፊያ፣ ምግብ እና የስነ-ልቦና ድጋፍ ይሰጣሉ።"
+      },
+      "what_they_help_with": {
+        "en": [
+          "Safe housing away from someone causing harm.",
+          "On-site counseling, daily necessities, and reintegration planning.",
+          "Coordinated medical and legal referrals."
+        ],
+        "am": [
+          "ጉዳት ከሚያደርስ ሰው ርቆ የሚገኝ ደህንነቱ የተጠበቀ መኖሪያ።",
+          "የምክር አገልግሎት፣ መሰረታዊ ፍላጎቶች እና ወደ ማህበረሰቡ የመመለስ እቅድ።",
+          "ከሕክምና እና የሕግ አገልግሎቶች ጋር የተቀናጀ ቅብብሎሽ።"
+        ]
+      },
+      "what_to_expect": {
+        "en": "Exact shelter street addresses are kept confidential and NEVER published online. Entry happens through an authorized One-Stop Center or social worker.",
+        "am": "ትክክለኛ የመጠለያ አድራሻዎች በሚስጥር ይያዛሉ፤ በኢንተርኔት አይለጠፉም። መግባት የሚቻለው በአንድ ማዕከል ወይም በማህበራዊ ሰራተኛ ቅብብሎሽ ነው።"
+      },
+      "who_provides": {
+        "en": "Authorized women’s shelters (such as Talitha Hawassa) via vetted referral.",
+        "am": "በቅብብሎሽ የሚሰሩ የተፈቀደላቸው መጠለያዎች (ለምሳሌ ታሊታ ሀዋሳ)።"
+      },
+      "pep_callout": null
+    },
+    {
+      "id": "empowerment",
+      "icon": "briefcase",
+      "directory_category": null,
+      "directory_path": "/empower",
+      "status": "draft",
+      "title": {
+        "en": "Recovery & Economic Empowerment",
+        "am": "ማገገሚያ እና የኢኮኖሚ ማብቃት"
+      },
+      "tagline": {
+        "en": "Vocational skills and livelihood programs run by external organizations.",
+        "am": "በውጭ ድርጅቶች የሚሰጡ የሙያ ስልጠና እና የገቢ ማስገኛ ፕሮግራሞች።"
+      },
+      "what_it_means": {
+        "en": "Longer-term recovery programs help women build practical skills, financial literacy, and sustainable livelihoods.",
+        "am": "የማገገሚያ ፕሮግራሞች ሴቶች ተግባራዊ ክህሎቶችን እና ዘላቂ መተዳደሪያን እንዲገነቡ ይረዳሉ።"
+      },
+      "what_they_help_with": {
+        "en": [
+          "Vocational training (tailoring, business, digital skills, hospitality).",
+          "Savings groups and small-business guidance.",
+          "Peer recovery networks."
+        ],
+        "am": [
+          "የሙያ ስልጠናዎች (ስፌት፣ ንግድ፣ ዲጂታል ክህሎት)።",
+          "የቁጠባ ቡድኖች እና የአነስተኛ ንግድ ምክር።",
+          "የማህበረሰብ ድጋፍ መረቦች።"
+        ]
+      },
+      "what_to_expect": {
+        "en": "Cohorts and eligibility vary by organization. HER CIRCLE does not provide jobs, cash, or guaranteed income—we guide you to external programs.",
+        "am": "መስፈርቶች እንደየድርጅቱ ይለያያሉ። HER CIRCLE ስራ ወይም ገንዘብ አይሰጥም፤ ወደ ውጭ ፕሮግራሞች ይመራዎታል።"
+      },
+      "who_provides": {
+        "en": "Women-focused NGOs and shelter reintegration programs.",
+        "am": "በሴቶች ላይ የሚሰሩ መንግስታዊ ያልሆኑ ድርጅቶች።"
+      },
+      "pep_callout": null
+    }
+  ]
+}

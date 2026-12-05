@@ -1,8 +1,10 @@
 import { useLanguage } from '../context/LanguageContext.jsx'
 import { useDemoMode } from '../context/DemoModeContext.jsx'
+import './ConceptDemoBanner.css'
 
 /**
  * Global CONCEPT banner while demo mode is on.
+ * Amber, non-alarming — distinct from Quick Exit crimson.
  */
 export function ConceptDemoBanner() {
   const { demoMode } = useDemoMode()
@@ -11,11 +13,7 @@ export function ConceptDemoBanner() {
   if (!demoMode) return null
 
   return (
-    <div
-      className="shrink-0 px-4 py-2 bg-amber-50 border-b border-amber-200 text-[11px] font-bold text-amber-900 text-center"
-      role="status"
-      aria-live="polite"
-    >
+    <div className="concept-demo-banner" role="status" aria-live="polite">
       {t('concept_demo_banner').text}
     </div>
   )

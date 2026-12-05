@@ -27,6 +27,11 @@ export function useInfoCards() {
   return useJsonData('/data/info_cards.json')
 }
 
+/** Understand Your Options pathway pages. */
+export function useSupportPathways() {
+  return useJsonData('/data/support_pathways.json')
+}
+
 /** Build Your Future resources (no demo file — unpublished rows used in demo mode). */
 export function useEmpowermentResources() {
   return useJsonData('/data/empowerment_resources.json')

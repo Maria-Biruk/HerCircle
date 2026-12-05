@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Briefcase, Check } from 'lucide-react'
 import { BackLink } from '../components/BackLink.jsx'
 import { InfoCardListItem } from '../components/InfoCardListItem.jsx'
 import { ResourceCard } from '../components/ResourceCard.jsx'
@@ -15,6 +14,8 @@ import {
 } from '../utils/empowerment.js'
 import { getPublishedCardsForPillar } from '../utils/infoCards.js'
 import { localize } from '../utils/localize.js'
+import './EmpowerPage.css'
+import './PillarListPage.css'
 
 const PILLAR_ID = 'build_your_future'
 
@@ -79,54 +80,41 @@ export function EmpowerPage() {
   }
 
   return (
-    <div className="space-y-4">
+    <div className="empower-page">
       <BackLink to="/" label={t('back_home').text} />
 
-      <header className="space-y-1">
-        <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04]">
-          {t('pillar_label_04').text}
-        </span>
-        <div className="flex items-start gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-[#FDECE0] text-[#E85D04] flex items-center justify-center shrink-0">
-            <Briefcase className="w-5 h-5" aria-hidden="true" />
-          </div>
-          <div className="min-w-0">
-            <h1
-              className="text-xl font-black text-[#1F1F1F]"
-              lang={language === 'am' ? 'am' : undefined}
-            >
-              {t('pillar_future').text}
-            </h1>
-            <p className="text-xs text-[#5C524B] leading-relaxed mt-1">
-              {t('future_intro').text}
-            </p>
-          </div>
-        </div>
+      <header className="space-y-1 mb-4">
+        <h1
+          className="text-xl font-black text-[#1F1F1F]"
+          lang={language === 'am' ? 'am' : undefined}
+        >
+          {t('pillar_future').text}
+        </h1>
+        <p className="text-xs text-[#5C524B] leading-relaxed">
+          {t('future_intro').text}
+        </p>
       </header>
 
-      <p
-        className="text-[11px] text-[#5C524B] bg-[#FDF7F2] border border-[#F3DFD1] rounded-2xl p-3"
-        role="note"
-      >
+      <p className="empower-page__boundary" role="note">
         {t('future_not_enrollment').text}
       </p>
 
       {infoCards.length > 0 ? (
-        <section className="space-y-2.5" aria-labelledby="future-learn-heading">
-          <h2
-            id="future-learn-heading"
-            className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04]"
-          >
+        <section
+          className="empower-page__section"
+          aria-labelledby="future-learn-heading"
+        >
+          <h2 id="future-learn-heading" className="empower-page__section-title">
             {t('future_learn_heading').text}
           </h2>
           {cardsLoading ? (
-            <p className="text-xs text-[#5C524B]">{t('loading').text}</p>
+            <p className="pillar-list-page__status">{t('loading').text}</p>
           ) : null}
           {cardsError ? (
-            <p className="text-xs text-[#5C524B]">{t('data_load_error').text}</p>
+            <p className="pillar-list-page__status">{t('data_load_error').text}</p>
           ) : null}
           {!cardsLoading && !cardsError ? (
-            <ul className="space-y-2.5 list-none p-0 m-0">
+            <ul className="pillar-list-page__list">
               {infoCards.map((card) => (
                 <li key={card.id}>
                   <InfoCardListItem card={card} detailBasePath="/empower" />
@@ -137,51 +125,56 @@ export function EmpowerPage() {
         </section>
       ) : null}
 
-      <section className="space-y-2.5" aria-labelledby="future-interests-heading">
-        <h2
-          id="future-interests-heading"
-          className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04]"
-        >
+      <section
+        className="empower-page__section"
+        aria-labelledby="future-interests-heading"
+      >
+        <h2 id="future-interests-heading" className="empower-page__section-title">
           {t('future_choose_interest').text}
         </h2>
-        <p className="text-xs text-[#5C524B]">{t('future_interest_hint').text}</p>
+        <p className="empower-page__hint">{t('future_interest_hint').text}</p>
 
         {empowermentLoading ? (
-          <p className="text-xs text-[#5C524B]">{t('loading').text}</p>
+          <p className="pillar-list-page__status">{t('loading').text}</p>
         ) : null}
         {empowermentError ? (
-          <p className="text-xs text-[#5C524B]">{t('data_load_error').text}</p>
+          <p className="pillar-list-page__status">{t('data_load_error').text}</p>
         ) : null}
 
         {!empowermentLoading && !empowermentError && categories.length === 0 ? (
-          <p className="text-xs text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
-            {t('future_no_categories').text}
-          </p>
+          <p className="pillar-list-page__status">{t('future_no_categories').text}</p>
         ) : null}
 
         {!empowermentLoading && !empowermentError && categories.length > 0 ? (
-          <ul className="flex flex-wrap gap-2 list-none p-0 m-0" role="list">
+          <ul className="empower-page__interests" role="list">
             {categories.map((category) => {
               const selected = selectedInterests.includes(category.id)
               const name = localize(category.name, language)
+              const description = localize(category.description, language)
 
               return (
                 <li key={category.id}>
                   <button
                     type="button"
-                    className={`min-h-11 px-3.5 py-2 rounded-full text-xs font-bold border inline-flex items-center gap-1.5 ${
+                    className={
                       selected
-                        ? 'bg-[#FDECE0] border-[#E85D04] text-[#1F1F1F]'
-                        : 'bg-[#FDF7F2] border-[#F3DFD1] text-[#5C524B]'
-                    }`}
+                        ? 'empower-page__interest empower-page__interest--selected'
+                        : 'empower-page__interest'
+                    }
                     aria-pressed={selected}
                     onClick={() => toggleInterest(category.id)}
                     lang={language === 'am' ? 'am' : undefined}
                   >
-                    {selected ? (
-                      <Check className="w-3.5 h-3.5 text-[#E85D04]" aria-hidden="true" />
-                    ) : null}
-                    <span>{name.text}</span>
+                    <span className="empower-page__interest-copy">
+                      <span className="empower-page__interest-name">
+                        {name.text}
+                      </span>
+                      {description.text ? (
+                        <span className="empower-page__interest-desc">
+                          {description.text}
+                        </span>
+                      ) : null}
+                    </span>
                   </button>
                 </li>
               )
@@ -190,28 +183,28 @@ export function EmpowerPage() {
         ) : null}
       </section>
 
-      <section className="space-y-3" aria-labelledby="future-results-heading">
-        <h2
-          id="future-results-heading"
-          className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04]"
-        >
+      <section
+        className="empower-page__section"
+        aria-labelledby="future-results-heading"
+      >
+        <h2 id="future-results-heading" className="empower-page__section-title">
           {t('future_results_title').text}
         </h2>
 
         {lastSynced ? (
-          <p className="text-[10px] text-stone-500">
+          <p className="empower-page__synced">
             {t('last_synced').text}: {lastSynced.toISOString().slice(0, 10)}
           </p>
         ) : null}
 
         {selectedInterests.length === 0 ? (
-          <p className="text-xs text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
+          <p className="pillar-list-page__status">
             {t('future_select_to_see').text}
           </p>
         ) : null}
 
         {selectedInterests.length > 0 && matchedResources.length === 0 ? (
-          <p className="text-xs text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
+          <p className="pillar-list-page__status">
             {!demoMode && publishedResources.length === 0
               ? t('future_no_published').text
               : t('future_no_matching').text}
@@ -219,7 +212,7 @@ export function EmpowerPage() {
         ) : null}
 
         {matchedResources.length > 0 ? (
-          <ul className="space-y-3 list-none p-0 m-0">
+          <ul className="empower-page__results">
             {matchedResources.map((resource) => (
               <li key={resource.id}>
                 <ResourceCard

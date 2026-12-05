@@ -3,8 +3,8 @@ import { useLanguage } from '../context/LanguageContext.jsx'
 
 /**
  * Calm emergency notice. Numbers come from app_config only.
- * tel: links only for entries in emergency_numbers (verified).
- * Pending numbers stay text-only.
+ * tel: links only for verified emergency_numbers.
+ * Pending numbers stay text-only (no tel:).
  */
 export function EmergencyBanner({ config }) {
   const { language, t } = useLanguage()
@@ -24,10 +24,10 @@ export function EmergencyBanner({ config }) {
   if (!entry?.phone) {
     return (
       <aside
-        className="rounded-2xl bg-white border border-[#F3DFD1] p-3.5"
+        className="rounded-2xl bg-[#FDECE0] p-4 space-y-1"
         role="note"
       >
-        <p className="text-xs text-[#5C524B] leading-relaxed">
+        <p className="m-0 text-sm font-bold text-[#1F1F1F] leading-snug">
           {t('emergency_notice').text}
         </p>
       </aside>
@@ -38,29 +38,25 @@ export function EmergencyBanner({ config }) {
   const note = isVerified
     ? t('emergency_line_note_verified').text
     : t('emergency_line_note').text
-
   const bannerParts = t('emergency_banner').text.split('{phone}')
 
   return (
-    <aside
-      className="rounded-2xl bg-white border border-[#F3DFD1] p-3.5 space-y-1"
-      role="note"
-    >
-      <p className="text-xs text-[#5C524B] leading-relaxed">
+    <aside className="rounded-2xl bg-[#FDECE0] p-4 space-y-1.5" role="note">
+      <p className="m-0 text-sm font-bold text-[#1F1F1F] leading-snug">
         {bannerParts[0]}
         {isVerified ? (
           <a
-            className="font-bold text-[#E85D04] underline-offset-2"
+            className="underline underline-offset-2 font-extrabold text-[#1F1F1F]"
             href={`tel:${entry.phone}`}
           >
             {entry.phone}
           </a>
         ) : (
-          <span className="font-bold text-[#1F1F1F]">{entry.phone}</span>
+          <span className="font-extrabold">{entry.phone}</span>
         )}
         {bannerParts[1] ?? ''}
       </p>
-      <p className="text-[11px] text-[#5C524B] leading-relaxed">
+      <p className="m-0 text-xs text-[#5C524B] leading-relaxed">
         {label ? `${label}. ` : ''}
         {note}
       </p>

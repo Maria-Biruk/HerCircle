@@ -13,9 +13,9 @@ function formatTime(seconds) {
 
 /**
  * Tap-to-play audio only. Never autoplays.
- * Hidden when clip has no file. App still works if playback fails (transcript).
+ * Shows transcript even when the audio file is missing so content still works.
  */
-export function AudioPlayer({ clip }) {
+export function AudioPlayer({ clip, durationLabel = null }) {
   const { t, language } = useLanguage()
   const audioRef = useRef(null)
   const progressId = useId()
@@ -27,6 +27,10 @@ export function AudioPlayer({ clip }) {
   const [failed, setFailed] = useState(false)
 
   const playable = isPlayableClip(clip)
+  const transcript =
+    typeof clip?.transcript === 'string' && clip.transcript.trim() !== ''
+      ? clip.transcript
+      : null
 
   useEffect(() => {
     setPlaying(false)
@@ -42,18 +46,13 @@ export function AudioPlayer({ clip }) {
     }
   }, [clip?.id, clip?.file, clip?.duration_seconds])
 
-  if (!playable) {
+  if (!clip || (!playable && !transcript)) {
     return null
   }
 
-  const transcript =
-    typeof clip.transcript === 'string' && clip.transcript.trim() !== ''
-      ? clip.transcript
-      : null
-
   async function togglePlay() {
     const audio = audioRef.current
-    if (!audio || failed) return
+    if (!audio || failed || !playable) return
 
     try {
       if (audio.paused) {
@@ -79,96 +78,105 @@ export function AudioPlayer({ clip }) {
 
   const playLabel = t('play_audio').text
   const pauseLabel = t('pause_audio').text
-  const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0
+  const displayDuration =
+    durationLabel ||
+    (duration > 0 ? formatTime(duration) : null)
+
+  const progressPct =
+    duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0
 
   return (
     <section
-      className="bg-[#FDF7F2] rounded-2xl border border-[#E85D04]/25 p-4 space-y-3"
-      aria-label={playLabel}
+      className="bg-[#FDF7F2] rounded-2xl p-4 border border-[#E85D04]/25 space-y-3"
+      aria-label={t('listen_audio').text}
     >
-      <audio
-        ref={audioRef}
-        src={clip.file}
-        preload="metadata"
-        onLoadedMetadata={(event) => {
-          if (Number.isFinite(event.currentTarget.duration)) {
-            setDuration(event.currentTarget.duration)
-          }
-        }}
-        onTimeUpdate={(event) => {
-          setCurrentTime(event.currentTarget.currentTime)
-        }}
-        onEnded={() => {
-          setPlaying(false)
-          setCurrentTime(0)
-        }}
-        onError={() => {
-          setFailed(true)
-          setPlaying(false)
-        }}
-      />
+      {playable ? (
+        <audio
+          ref={audioRef}
+          src={clip.file}
+          preload="metadata"
+          onLoadedMetadata={(event) => {
+            if (Number.isFinite(event.currentTarget.duration)) {
+              setDuration(event.currentTarget.duration)
+            }
+          }}
+          onTimeUpdate={(event) => {
+            setCurrentTime(event.currentTarget.currentTime)
+          }}
+          onEnded={() => {
+            setPlaying(false)
+            setCurrentTime(0)
+          }}
+          onError={() => {
+            setFailed(true)
+            setPlaying(false)
+          }}
+        />
+      ) : null}
 
-      <p className="text-[11px] text-[#5C524B]">{t('audio_note').text}</p>
-
-      {failed ? (
-        <p className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-xl p-2.5" role="status">
-          {t('audio_unavailable').text}
-        </p>
-      ) : (
-        <div className="flex items-center gap-3">
-          <button
-            type="button"
-            className="w-12 h-12 min-h-12 min-w-12 rounded-2xl bg-[#E85D04] text-white flex items-center justify-center shrink-0 shadow-xs active:scale-95"
-            onClick={togglePlay}
-            aria-label={playing ? pauseLabel : playLabel}
-          >
-            {playing ? (
-              <Pause className="w-5 h-5" />
-            ) : (
-              <Play className="w-5 h-5 ml-0.5" />
-            )}
-          </button>
-
-          <div className="flex-1 min-w-0 space-y-1.5">
-            <label className="sr-only" htmlFor={progressId}>
-              {t('audio_progress').text}
-            </label>
-            <div className="w-full h-1.5 bg-stone-200 rounded-full overflow-hidden">
-              <div
-                className="h-full bg-[#E85D04] rounded-full transition-[width]"
-                style={{ width: `${progressPct}%` }}
-              />
-            </div>
-            <input
-              id={progressId}
-              className="w-full accent-[#E85D04]"
-              type="range"
-              min={0}
-              max={duration || 0}
-              step={0.1}
-              value={Math.min(currentTime, duration || 0)}
-              onChange={handleSeek}
-              disabled={!duration}
-            />
-            <div className="flex justify-between text-[10px] text-stone-500 font-semibold" aria-hidden="true">
-              <span>{formatTime(currentTime)}</span>
-              <span>{formatTime(duration)}</span>
-            </div>
+      <div className="flex items-center gap-3">
+        <button
+          type="button"
+          onClick={togglePlay}
+          disabled={!playable || failed}
+          aria-label={playing ? pauseLabel : playLabel}
+          className="w-12 h-12 rounded-2xl bg-[#E85D04] text-white flex items-center justify-center shrink-0 shadow-xs active:scale-95 disabled:opacity-50"
+        >
+          {playing ? (
+            <Pause className="w-5 h-5" aria-hidden="true" />
+          ) : (
+            <Play className="w-5 h-5 ml-0.5" aria-hidden="true" />
+          )}
+        </button>
+        <div className="flex-1 min-w-0">
+          <div className="text-xs font-extrabold text-[#1F1F1F]">
+            {t('listen_audio').text}
+          </div>
+          <div className="text-[11px] text-[#5C524B]">
+            {!playable || failed
+              ? t('audio_unavailable').text
+              : displayDuration
+                ? t('audio_tap_play').text.replace('{duration}', displayDuration)
+                : t('audio_note').text}
           </div>
         </div>
-      )}
+      </div>
+
+      {playable && !failed ? (
+        <div className="space-y-1.5">
+          <div className="w-full h-1.5 bg-stone-200 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-[#E85D04] transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+          <label className="sr-only" htmlFor={progressId}>
+            {t('audio_progress').text}
+          </label>
+          <input
+            id={progressId}
+            className="w-full accent-[#E85D04]"
+            type="range"
+            min={0}
+            max={duration || 0}
+            step={0.1}
+            value={Math.min(currentTime, duration || 0)}
+            onChange={handleSeek}
+            disabled={!duration}
+          />
+          <div className="flex justify-between text-[10px] text-[#5C524B]" aria-hidden="true">
+            <span>{formatTime(currentTime)}</span>
+            <span>{formatTime(duration)}</span>
+          </div>
+        </div>
+      ) : null}
 
       {transcript ? (
-        <div className="bg-white rounded-xl p-3 border border-[#F3DFD1]">
-          <h3 className="text-[10px] font-extrabold uppercase tracking-wider text-[#E85D04] mb-1.5">
+        <div className="bg-white rounded-xl p-3 border border-[#F3DFD1] text-xs text-[#5C524B] leading-relaxed">
+          <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#9A3412] mb-1">
             {t('transcript').text}
-          </h3>
-          <p
-            className="text-xs text-[#5C524B] leading-relaxed whitespace-pre-wrap"
-            lang={language === 'am' ? 'am' : undefined}
-          >
-            {transcript}
-          </p>
+          </div>
+          <p lang={language === 'am' ? 'am' : undefined}>{transcript}</p>
         </div>
       ) : null}
     </section>
