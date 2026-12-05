@@ -1,0 +1,11 @@
+# Originals and large files the agent does not need to search
+raw_materials/
+*.pptx
+*.pdf
+*.docx
+*.mp3
+*.wav
+node_modules/
+dist/
+build/
+.DS_Store

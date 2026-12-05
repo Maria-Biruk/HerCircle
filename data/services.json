@@ -1,0 +1,265 @@
+{
+  "_meta": {
+    "purpose": "Public directory. Real organizations only. Fictional records live in data/demo/.",
+    "rules": [
+      "Only the team sets status verified and verification dates.",
+      "Unknown values are null.",
+      "Shelters have no address field.",
+      "A call button needs status verified + contact_verified + phone + is_published."
+    ],
+    "last_edited": "2026-12-05"
+  },
+  "services": [
+    {
+      "id": "ewla-hotline-7711",
+      "name": {
+        "en": "Ethiopian Women Lawyers Association (EWLA): free legal aid hotline",
+        "am": ""
+      },
+      "type": "legal_hotline",
+      "category": "legal",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Free legal advice by phone for women and girls, in Amharic, Afaan Oromo and Tigrigna.",
+        "am": ""
+      },
+      "description_status": "draft_from_sources",
+      "services": [
+        "Legal advice by phone"
+      ],
+      "languages": [
+        "Amharic",
+        "Afaan Oromo",
+        "Tigrigna"
+      ],
+      "phone": "7711",
+      "phone_type": "toll_free_short_code",
+      "hours": null,
+      "free_of_charge": true,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://ethiopia.unfpa.org/en/node/136391",
+          "https://ethiopia.unfpa.org/en/node/57553",
+          "https://ewla-et.org/author/ewlait2020gmail-com/page/9/"
+        ],
+        "source_note": "Sources found 2026-12-04 by research. Not verified by the team."
+      },
+      "team_todo": "Test-call 7711, confirm who answers and the languages, then the team sets status verified and fills the dates.",
+      "is_published": true
+    },
+    {
+      "id": "hawassa-one-stop-center",
+      "name": {
+        "en": "One-Stop Center, Hawassa University Comprehensive Specialized Hospital",
+        "am": ""
+      },
+      "type": "one_stop_center",
+      "category": "medical",
+      "coverage": "regional",
+      "region": "Sidama",
+      "city": "Hawassa",
+      "description": {
+        "en": "Integrated medical, psychosocial and legal support for GBV survivors at Hawassa University hospital.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Medical examination",
+        "Psychosocial counseling",
+        "Legal support",
+        "Referral"
+      ],
+      "languages": [
+        "Amharic",
+        "Sidaamu Afoo"
+      ],
+      "phone": "+251942306345",
+      "phone_type": "direct_line",
+      "hours": null,
+      "free_of_charge": true,
+      "direct_access_allowed": true,
+      "team_reported": {
+        "free_of_charge": true,
+        "direct_access_allowed": true,
+        "confirmed_in_writing": false,
+        "police_report_required_first": false,
+        "source": "Team interview and field visit, Hawassa. See docs/FIELD_NOTES.md"
+      },
+      "status": "verified",
+      "verification": {
+        "existence_verified": true,
+        "contact_verified": true,
+        "verification_method": "test_call",
+        "documents_checked_on": null,
+        "contact_confirmed_on": "2026-12-01",
+        "verified_by": "EA",
+        "source_urls": [],
+        "source_note": "Team field visit. Signage photographed by the team reads 'H/Y/K/S/ Hospital One Stop Center' with the Hawassa University logo, in Sidaamu Afoo, Amharic and English. Phone verified by test call 2026-12-01."
+      },
+      "team_todo": "Confirm hours of operation. Get Amharic name.",
+      "is_published": true
+    },
+    {
+      "id": "talita-rise-up-safe-house",
+      "name": {
+        "en": "Talita Rise Up Safe House",
+        "am": "ጣሊታ የሴቶች ማረፊያ"
+      },
+      "type": "shelter",
+      "category": "protection",
+      "coverage": "regional",
+      "region": "Sidama",
+      "city": "Hawassa",
+      "description": {
+        "en": "Safe shelter for women and girls escaping violence, with counseling and life skills training.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Temporary shelter",
+        "Counseling",
+        "Life skills training"
+      ],
+      "languages": [
+        "Amharic"
+      ],
+      "phone": "+251925415409",
+      "phone_type": "direct_line",
+      "hours": null,
+      "free_of_charge": true,
+      "direct_access_allowed": null,
+      "status": "verified",
+      "verification": {
+        "existence_verified": true,
+        "contact_verified": true,
+        "verification_method": "test_call",
+        "documents_checked_on": null,
+        "contact_confirmed_on": "2026-12-03",
+        "verified_by": "MB",
+        "source_urls": [],
+        "source_note": "Team field visit. Name from the organization's own signage (Talita Rise Up; Amharic ጣሊታ የሴቶች ማረፊያ). Phone verified by test call 2026-12-03."
+      },
+      "listing_authorization": {
+        "obtained": true,
+        "obtained_on": "2026-12-03",
+        "authorized_by_role": "staff",
+        "in_writing": false
+      },
+      "safety_review": {
+        "completed": true,
+        "reviewed_by": "MB",
+        "reviewed_on": "2026-12-03",
+        "approved_public_contact_route": "phone"
+      },
+      "team_todo": "Get written authorization. Never add an address.",
+      "is_published": true
+    },
+    {
+      "id": "msf-family-health-clinic",
+      "name": {
+        "en": "MSF Family Health Clinic",
+        "am": ""
+      },
+      "type": "hospital",
+      "category": "medical",
+      "coverage": "regional",
+      "region": "Oromia",
+      "city": "Adama",
+      "description": {
+        "en": null,
+        "am": null
+      },
+      "description_status": "needs_organization_text",
+      "services": [
+        "Emergency contraception",
+        "STI testing and treatment",
+        "Counseling"
+      ],
+      "languages": [
+        "Amharic",
+        "Afaan Oromo"
+      ],
+      "phone": null,
+      "phone_type": null,
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://www.msf.org/ethiopia"
+        ],
+        "source_note": "Listed on MSF Ethiopia page. Not verified by the team."
+      },
+      "team_todo": "Confirm if this clinic handles GBV cases, get phone number and hours, then verify.",
+      "is_published": false
+    },
+    {
+      "id": "emmanuel-homeless-shelter",
+      "name": {
+        "en": "Emmanuel Homeless Shelter",
+        "am": ""
+      },
+      "type": "shelter",
+      "category": "protection",
+      "coverage": "regional",
+      "region": null,
+      "city": "Addis Ababa",
+      "description": {
+        "en": null,
+        "am": null
+      },
+      "description_status": "needs_organization_text",
+      "services": [
+        "Temporary shelter",
+        "Food"
+      ],
+      "languages": [],
+      "phone": null,
+      "phone_type": null,
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "http://www.eda-ethiopia.org/"
+        ],
+        "source_note": "Listed on Emmanuel Development Association website. Not verified by the team."
+      },
+      "listing_authorization": {
+        "obtained": false,
+        "obtained_on": null,
+        "authorized_by_role": null,
+        "in_writing": false
+      },
+      "safety_review": {
+        "completed": false,
+        "reviewed_by": null,
+        "reviewed_on": null,
+        "approved_public_contact_route": null
+      },
+      "team_todo": "Confirm if this shelter accepts GBV survivors. Do not publish until authorization and safety review. Never add an address.",
+      "is_published": false
+    }
+  ]
+}

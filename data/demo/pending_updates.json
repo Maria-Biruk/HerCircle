@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "purpose": "Fictional pending updates for the CONCEPT demo. Approve/Reject changes live in browser memory only."
+  },
+  "updates": [
+    {
+      "update_id": "upd_demo_001",
+      "service_id": "demo_001",
+      "submitted_by_role": "provider (demo)",
+      "submitted_on": null,
+      "status": "pending",
+      "changes": {
+        "hours": {
+          "old": null,
+          "new": "DEMO: weekdays, daytime"
+        }
+      },
+      "review": {
+        "reviewed_by_role": null,
+        "decision": null,
+        "reviewed_on": null,
+        "reason": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "_note": "Configuration only. Not facts about services.",
+  "app_name": "Her Circle",
+  "languages": [
+    "en",
+    "am"
+  ],
+  "default_language": "en",
+  "quick_exit": {
+    "neutral_url": "https://www.google.com",
+    "method": "location.replace",
+    "_note": "Team may choose another neutral site. Never describe Quick Exit as deleting history."
+  },
+  "emergency_numbers": [],
+  "emergency_numbers_pending": [
+    {
+      "label": {
+        "en": "National Emergency Toll-Free Number",
+        "am": "ብሔራዊ የአደጋ ጊዜ ነፃ ቁጥር"
+      },
+      "phone": "991",
+      "source": "UK government guide and hackathon site",
+      "_note": "Team to verify from official Ethiopian source, then move to emergency_numbers with verified_on date."
+    },
+    {
+      "label": {
+        "en": "National Mental Health Helpline",
+        "am": "ብሔራዊ የአእምሮ ጤና እርዳታ መስመር"
+      },
+      "phone": "7117",
+      "source": "Team research",
+      "_note": "Team to verify from official source, then move to emergency_numbers with verified_on date."
+    }
+  ],
+  "emergency_numbers_note": "Move a number from pending to emergency_numbers only after verification. Do not add 7711 here: it is a legal aid hotline in services.json.",
+  "default_location": {
+    "region": "Addis Ababa",
+    "latitude": 9.005401,
+    "longitude": 38.763611
+  },
+  "report_incorrect_info": {
+    "enabled": true,
+    "channel": null,
+    "feedback_contact": "feedback@hercircle.org",
+    "note": "Team to choose a channel that collects no personal data."
+  },
+  "offline": {
+    "cache_services": true,
+    "cache_demo_files": false,
+    "cache_user_choices": false
+  },
+  "version": "1.0.0"
+}

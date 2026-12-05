@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "purpose": "Fictional records for the CONCEPT admin-approval demo only. Never shown in the public directory.",
+    "label": "CONCEPT DEMONSTRATION"
+  },
+  "services": [
+    {
+      "id": "demo_001",
+      "name": {
+        "en": "DEMO: Example Center (not a real service)",
+        "am": ""
+      },
+      "type": "other",
+      "category": "psychosocial",
+      "coverage": "regional",
+      "region": "Demo region",
+      "city": null,
+      "description": {
+        "en": "DEMO record used to show how a provider update is reviewed.",
+        "am": ""
+      },
+      "description_status": "demo",
+      "services": [
+        "DEMO service"
+      ],
+      "languages": [],
+      "phone": null,
+      "phone_type": null,
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "demo",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Fictional."
+      },
+      "is_published": false
+    }
+  ]
+}
