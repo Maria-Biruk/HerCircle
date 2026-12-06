@@ -83,7 +83,7 @@ This is not a typical app. Our users may be in danger. Every design decision ref
 
 ## USSD Simulator (*123#)
 
-![USSD Demo](docs/images/ussd-demo1.png)
+![USSD Demo](docs/images/usseddemo.png)
 
 ### Why USSD?
 
@@ -95,7 +95,7 @@ Her Circle includes a **USSD prototype simulator** that demonstrates how the pla
 *123# → HER CIRCLE
 1. Know Your Rights
 2. Support Options  
-3. Find Services (Hawassa)
+3. Find Services
 4. Language: አማርኛ
 5. Exit
 ```
