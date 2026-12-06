@@ -2,15 +2,91 @@
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  padding: 1.1rem 1.05rem;
   background: var(--color-white);
   border: 1px solid var(--color-card-border);
   border-radius: 20px;
   box-shadow: 0 6px 18px rgba(31, 31, 31, 0.06);
+  overflow: hidden;
+}
+
+/* ── Hero gradient banner (fallback when no image) ── */
+
+.resource-card__hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  overflow: hidden;
+}
+
+.resource-card__hero-icon {
+  font-size: 2.8rem;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.15));
+}
+
+.resource-card__hero-tag {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #15803D;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
+}
+
+/* ── Actual image ── */
+
+.resource-card__image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+  overflow: hidden;
+  background: #F5F3F0;
+  padding: 1rem;
+}
+
+.resource-card__image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ── Card body content (padded) ── */
+
+.resource-card__concept,
+.resource-card__top,
+.resource-card__name,
+.resource-card__provider,
+.resource-card__location,
+.resource-card__description,
+.resource-card__skills,
+.resource-card__block,
+.resource-card__meta,
+.resource-card__boundary,
+.resource-card__actions,
+.resource-card__website,
+.resource-card__pending {
+  margin-left: 1.05rem;
+  margin-right: 1.05rem;
 }
 
 .resource-card__concept {
-  margin: 0;
+  margin-top: 0.55rem;
+}
+
+.resource-card > :last-child {
+  margin-bottom: 1.1rem;
+}
+
+.resource-card__concept {
   padding: 0.55rem 0.7rem;
   border-radius: 12px;
   background: var(--color-draft-bg);
@@ -54,7 +130,8 @@
 }
 
 .resource-card__name {
-  margin: 0;
+  margin-top: 0;
+  margin-bottom: 0;
   font-size: 1.08rem;
   line-height: 1.35;
   color: var(--color-charcoal);
@@ -66,10 +143,31 @@
 .resource-card__boundary,
 .resource-card__pending,
 .resource-card__call-note {
-  margin: 0;
+  margin-top: 0;
+  margin-bottom: 0;
   color: var(--color-slate);
   line-height: 1.5;
   font-size: 0.95rem;
+}
+
+/* ── Skill chips (Opportunity Alerts inspired) ── */
+
+.resource-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.resource-card__skill-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--color-peach);
+  color: #9A3412;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .resource-card__block h4 {
@@ -85,8 +183,9 @@
 }
 
 .resource-card__meta {
-  margin: 0.25rem 0 0;
+  margin-top: 0.25rem;
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
 }
 

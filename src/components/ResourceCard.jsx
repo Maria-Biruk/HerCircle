@@ -8,6 +8,30 @@ function formatDate(value) {
   return value
 }
 
+const CATEGORY_GRADIENTS = {
+  vocational:
+    'linear-gradient(135deg, #E85D04 0%, #F4845F 50%, #FDBA74 100%)',
+  beauty_personal_care:
+    'linear-gradient(135deg, #DB2777 0%, #F472B6 50%, #FBCFE8 100%)',
+  handcrafts:
+    'linear-gradient(135deg, #9333EA 0%, #C084FC 50%, #E9D5FF 100%)',
+  construction_trades:
+    'linear-gradient(135deg, #0369A1 0%, #38BDF8 50%, #BAE6FD 100%)',
+  financial_literacy:
+    'linear-gradient(135deg, #15803D 0%, #4ADE80 50%, #BBF7D0 100%)',
+  digital_skills:
+    'linear-gradient(135deg, #1D4ED8 0%, #60A5FA 50%, #BFDBFE 100%)',
+}
+
+const CATEGORY_ICONS = {
+  vocational: '🔧',
+  beauty_personal_care: '✨',
+  handcrafts: '🎨',
+  construction_trades: '🏗️',
+  financial_literacy: '💰',
+  digital_skills: '💻',
+}
+
 export function ResourceCard({ resource, categoryLabel }) {
   const { language, t } = useLanguage()
   const name = localize(resource.name, language)
@@ -30,6 +54,10 @@ export function ResourceCard({ resource, categoryLabel }) {
   const showConcept =
     isDemo || resource.is_published === false
   const isVerified = resource.status === 'verified'
+  const image =
+    typeof resource.image === 'string' && resource.image.trim() !== ''
+      ? resource.image.trim()
+      : null
 
   let statusLabel = t('future_details_pending').text
   let statusClass = 'resource-card__badge resource-card__badge--pending'
@@ -57,12 +85,36 @@ export function ResourceCard({ resource, categoryLabel }) {
     if (resource.region) locationParts.push(resource.region)
   }
 
+  const gradient =
+    CATEGORY_GRADIENTS[resource.category] || CATEGORY_GRADIENTS.vocational
+  const icon = CATEGORY_ICONS[resource.category] || '📋'
+  const isFree =
+    typeof resource.cost === 'string' &&
+    resource.cost.toLowerCase().startsWith('free')
+
   return (
     <article
       className="resource-card"
       lang={language === 'am' ? 'am' : undefined}
       aria-label={name.text}
     >
+      {image ? (
+        <div className="resource-card__image">
+          <img src={image} alt="" loading="lazy" />
+        </div>
+      ) : (
+        <div
+          className="resource-card__hero"
+          style={{ background: gradient }}
+          aria-hidden="true"
+        >
+          <span className="resource-card__hero-icon">{icon}</span>
+          {isFree ? (
+            <span className="resource-card__hero-tag">Free</span>
+          ) : null}
+        </div>
+      )}
+
       {showConcept ? (
         <p className="resource-card__concept" role="status">
           {t('concept_demo_banner').text}
@@ -93,13 +145,12 @@ export function ResourceCard({ resource, categoryLabel }) {
       ) : null}
 
       {skills.length > 0 ? (
-        <div className="resource-card__block">
-          <h4>{t('future_skills_offered').text}</h4>
-          <ul>
-            {skills.map((skill) => (
-              <li key={skill}>{skill}</li>
-            ))}
-          </ul>
+        <div className="resource-card__skills">
+          {skills.map((skill) => (
+            <span key={skill} className="resource-card__skill-chip">
+              {skill}
+            </span>
+          ))}
         </div>
       ) : null}
 
