@@ -36,25 +36,25 @@ export function RightsPage() {
   }, [cards, categoryFilter])
 
   return (
-    <div className="space-y-4">
-      <header className="space-y-1">
+    <div className="space-y-4 fade-in">
+      <header className="space-y-1.5">
         <h1
-          className="text-xl font-black text-[#1F1F1F]"
+          className="text-[22px] font-black text-[#1F1F1F]"
           lang={language === 'am' ? 'am' : undefined}
         >
           {t('pillar_rights').text}
         </h1>
       </header>
 
-      <div className="-mx-4 px-4 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+      <div className="-mx-4 px-4 lg:mx-0 lg:px-0 flex items-center gap-2 overflow-x-auto lg:flex-wrap lg:overflow-visible no-scrollbar pb-1">
         {FILTER_CHIPS.map((chip) => (
           <button
             key={chip.id}
             type="button"
             onClick={() => setCategoryFilter(chip.id)}
-            className={`min-h-11 px-3.5 py-2 rounded-full text-xs font-bold shrink-0 whitespace-nowrap transition-colors ${
+            className={`chip-press min-h-11 px-3.5 py-2 rounded-full text-xs font-bold shrink-0 whitespace-nowrap ${
               categoryFilter === chip.id
-                ? 'bg-[#E85D04] text-white'
+                ? 'bg-[#E85D04] text-white shadow-sm'
                 : 'bg-white text-[#5C524B] border border-[#F3DFD1]'
             }`}
           >
@@ -64,20 +64,24 @@ export function RightsPage() {
       </div>
 
       {loading ? (
-        <p className="text-xs text-[#5C524B]">{t('loading').text}</p>
+        <div className="space-y-3">
+          <div className="shimmer h-24 w-full" />
+          <div className="shimmer h-24 w-full" />
+          <div className="shimmer h-24 w-full" />
+        </div>
       ) : null}
       {error ? (
-        <p className="text-xs text-[#5C524B]">{t('data_load_error').text}</p>
+        <p className="text-[13px] text-[#5C524B]">{t('data_load_error').text}</p>
       ) : null}
 
       {!loading && !error && filtered.length === 0 ? (
-        <p className="text-xs text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
+        <p className="text-[13px] text-[#5C524B] bg-white border border-[#F3DFD1] rounded-2xl p-4">
           {t('no_cards_yet').text}
         </p>
       ) : null}
 
       {!loading && !error && filtered.length > 0 ? (
-        <ul className="space-y-3 list-none p-0 m-0">
+        <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-3 lg:space-y-0 list-none p-0 m-0">
           {filtered.map((card) => (
             <li key={card.id}>
               <RightsTopicCard

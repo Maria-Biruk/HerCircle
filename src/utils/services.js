@@ -69,6 +69,33 @@ export function filterServices(services, category, regionKey) {
 /**
  * Shelter / protection listings never show street address; city is also withheld.
  */
+const REGION_IDS = [
+  ['national', (service) => service.coverage === 'national'],
+  ['sidama', (service) => service.region === 'Sidama' || service.city === 'Hawassa'],
+  ['addis', (service) => service.city === 'Addis Ababa' || service.region === 'Addis Ababa'],
+  ['oromia', (service) => service.region === 'Oromia' || service.city === 'Adama'],
+]
+
+/** Stable region chip id for the directory and guided discovery. */
+export function serviceRegionId(service) {
+  if (!service) return 'all'
+  for (const [id, match] of REGION_IDS) {
+    if (match(service)) return id
+  }
+  if (typeof service.region === 'string' && service.region.trim()) {
+    return service.region
+  }
+  return 'all'
+}
+
+export const REGION_LABEL_KEYS = {
+  all: 'filter_all_regions',
+  national: 'region_national',
+  sidama: 'region_sidama',
+  addis: 'region_addis',
+  oromia: 'region_oromia',
+}
+
 export function isShelterLike(service) {
   return service?.type === 'shelter' || service?.category === 'protection'
 }

@@ -21,7 +21,7 @@ export function EmergencyBanner({ config }) {
   const entry = verifiedEntry ?? pendingEntry
   const isVerified = Boolean(verifiedEntry?.phone)
 
-  if (!entry?.phone) {
+  if (!isVerified || !entry?.phone) {
     return (
       <aside
         className="rounded-2xl bg-[#FDECE0] p-4 space-y-1"

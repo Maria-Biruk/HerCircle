@@ -65,10 +65,13 @@ export function InfoCardDetailPage({
       : null
   const durationLabel =
     typeof card.audio_duration === 'string' ? card.audio_duration : null
+  const reportInfo = config?.report_incorrect_info
   const feedbackMailto =
-    config?.report_incorrect_info?.enabled &&
-    typeof config?.report_incorrect_info?.feedback_contact === 'string'
-      ? config.report_incorrect_info.feedback_contact
+    reportInfo?.enabled &&
+    typeof reportInfo.channel === 'string' &&
+    reportInfo.channel.trim() !== '' &&
+    typeof reportInfo.feedback_contact === 'string'
+      ? reportInfo.feedback_contact
       : null
   const reportHref = feedbackMailto
     ? `mailto:${feedbackMailto}?subject=${encodeURIComponent(
@@ -90,7 +93,7 @@ export function InfoCardDetailPage({
       : null
 
   return (
-    <article className="space-y-4" lang={language === 'am' ? 'am' : undefined}>
+    <article className="space-y-4 lg:max-w-3xl" lang={language === 'am' ? 'am' : undefined}>
       <div className="flex items-center justify-between gap-2">
         <Link
           to={backTo}
@@ -205,7 +208,7 @@ export function InfoCardDetailPage({
           </p>
           <Link
             to={relatedHref}
-            className="flex items-center justify-center min-h-11 w-full py-3 rounded-xl bg-[#E85D04] text-white font-bold text-xs"
+            className="flex items-center justify-center min-h-11 w-full py-3 rounded-xl bg-[#E85D04] text-[#1F1F1F] font-bold text-xs"
           >
             {t('related_support').text}
           </Link>
@@ -214,7 +217,7 @@ export function InfoCardDetailPage({
 
       {reportHref ? (
         <a
-          className="block text-center text-xs font-bold text-[#E85D04] underline min-h-11 py-3"
+          className="block text-center text-xs font-bold text-[#9A3412] underline min-h-11 py-3"
           href={reportHref}
           aria-label={reportLabel}
         >

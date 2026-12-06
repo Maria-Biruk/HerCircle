@@ -93,3 +93,41 @@ video {
   max-width: 100%;
   height: auto;
 }
+
+/* Smooth content transitions */
+.fade-in {
+  animation: fadeIn 0.2s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Skeleton shimmer for loading */
+.shimmer {
+  background: linear-gradient(90deg, #f3ece6 25%, #fdf7f2 50%, #f3ece6 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 12px;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Gentle pulse for Quick Exit first appearance */
+@keyframes gentlePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200, 30, 30, 0.3); }
+  50% { box-shadow: 0 0 0 6px rgba(200, 30, 30, 0); }
+}
+.exit-pulse {
+  animation: gentlePulse 2s ease-in-out 1;
+}
+
+/* Chip press transition */
+.chip-press {
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+.chip-press:active {
+  transform: scale(0.96);
+}

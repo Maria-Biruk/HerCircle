@@ -18,9 +18,9 @@ export function BottomNav() {
   return (
     <nav
       aria-label={t('primary_nav').text}
-      className="bg-white/95 backdrop-blur-md border-t border-[#F3DFD1] px-1 min-[380px]:px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:pb-3 shrink-0 z-30 w-full"
+      className="bg-white/95 backdrop-blur-md border-t border-[#F3DFD1] px-1 min-[380px]:px-2 lg:px-8 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:pb-3 lg:pb-[max(0.75rem,env(safe-area-inset-bottom))] shrink-0 z-30 w-full"
     >
-      <div className="grid grid-cols-4 gap-0.5 min-[380px]:gap-1 w-full max-w-lg mx-auto">
+      <div className="grid grid-cols-4 gap-0.5 min-[380px]:gap-1 w-full max-w-lg lg:max-w-3xl mx-auto">
         {TABS.map((tab) => {
           const Icon = tab.icon
           return (
@@ -49,7 +49,7 @@ export function BottomNav() {
                       />
                     ) : null}
                   </div>
-                  <span className="text-[9px] min-[380px]:text-[10px] font-extrabold mt-0.5 tracking-tight truncate max-w-full px-0.5">
+                  <span className="text-[10px] min-[380px]:text-[11px] lg:text-xs font-bold mt-0.5 tracking-tight truncate max-w-full px-0.5">
                     {t(tab.labelKey).text}
                   </span>
                 </>
@@ -58,7 +58,7 @@ export function BottomNav() {
           )
         })}
       </div>
-      <div className="hidden sm:block w-32 h-1 bg-[#1F1F1F]/25 rounded-full mx-auto mt-2" />
+      <div className="hidden sm:block lg:hidden w-32 h-1 bg-[#1F1F1F]/25 rounded-full mx-auto mt-2" />
     </nav>
   )
 }

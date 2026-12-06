@@ -5,7 +5,7 @@ export function LanguageToggle() {
 
   return (
     <div
-      className="inline-flex items-center rounded-full bg-[#FDECE0] p-0.5 border border-[#E85D04]/20 h-11"
+      className="inline-flex items-center gap-1.5"
       role="group"
       aria-label={t('language').text}
     >
@@ -13,19 +13,26 @@ export function LanguageToggle() {
         type="button"
         onClick={() => setLanguage('en')}
         aria-pressed={language === 'en'}
-        className={`h-10 min-h-10 min-w-9 px-1.5 rounded-full text-[10px] font-extrabold transition-all ${
-          language === 'en' ? 'bg-[#1F1F1F] text-white' : 'text-[#5C524B]'
+        className={`bg-transparent px-0.5 text-xs ${
+          language === 'en'
+            ? 'font-extrabold text-[#1F1F1F] underline underline-offset-4'
+            : 'font-medium text-[#5C524B]'
         }`}
       >
         EN
       </button>
+      <span className="text-[#5C524B]" aria-hidden="true">
+        ·
+      </span>
       <button
         type="button"
         onClick={() => setLanguage('am')}
         aria-pressed={language === 'am'}
         lang="am"
-        className={`h-10 min-h-10 min-w-9 px-1.5 rounded-full text-[10px] font-extrabold transition-all ${
-          language === 'am' ? 'bg-[#1F1F1F] text-white' : 'text-[#5C524B]'
+        className={`bg-transparent px-0.5 text-xs ${
+          language === 'am'
+            ? 'font-extrabold text-[#1F1F1F] underline underline-offset-4'
+            : 'font-medium text-[#5C524B]'
         }`}
       >
         አማ

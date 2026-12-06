@@ -51,7 +51,7 @@ export function SupportDetailPage() {
       : '/services'
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 lg:max-w-3xl">
       <Link
         to="/options"
         className="inline-flex items-center gap-1.5 min-h-11 px-3 py-2 rounded-xl bg-white border border-[#F3DFD1] text-xs font-bold text-[#1F1F1F]"
@@ -139,7 +139,7 @@ export function SupportDetailPage() {
 
         <Link
           to={findHref}
-          className="flex items-center justify-center gap-2 w-full min-h-12 py-3.5 rounded-2xl bg-[#E85D04] text-white font-bold text-xs"
+          className="flex items-center justify-center gap-2 w-full min-h-12 py-3.5 rounded-2xl bg-[#E85D04] text-[#1F1F1F] font-bold text-xs"
         >
           <MapPin className="w-4 h-4" aria-hidden="true" />
           <span>

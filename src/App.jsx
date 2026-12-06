@@ -6,6 +6,7 @@ import { LanguageProvider } from './context/LanguageContext.jsx'
 import { OfflineMarksProvider } from './context/OfflineMarksContext.jsx'
 import { useAppConfig, useUiStrings } from './hooks/useAppData.js'
 import { EmpowerPage } from './pages/EmpowerPage.jsx'
+import { GuidePage } from './pages/GuidePage.jsx'
 import { InfoCardDetailPage } from './pages/InfoCardDetailPage.jsx'
 import { LandingPage } from './pages/LandingPage.jsx'
 import { MorePage } from './pages/MorePage.jsx'
@@ -13,11 +14,13 @@ import { OptionsPage } from './pages/OptionsPage.jsx'
 import { RightsPage } from './pages/RightsPage.jsx'
 import { ServicesPage } from './pages/ServicesPage.jsx'
 import { SupportDetailPage } from './pages/SupportDetailPage.jsx'
+import { UssdPage } from './pages/UssdPage.jsx'
 
 function AppRoutes({ config }) {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+      <Route path="/guide" element={<GuidePage />} />
       <Route path="/rights" element={<RightsPage />} />
       <Route
         path="/rights/:cardId"
@@ -32,6 +35,7 @@ function AppRoutes({ config }) {
       <Route path="/options/:pathwayId" element={<SupportDetailPage />} />
       <Route path="/services" element={<ServicesPage config={config} />} />
       <Route path="/more" element={<MorePage />} />
+      <Route path="/ussd" element={<UssdPage />} />
       <Route path="/empower" element={<EmpowerPage />} />
       <Route
         path="/empower/:cardId"

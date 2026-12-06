@@ -101,7 +101,7 @@
   gap: 0.9rem;
 }
 
-@media (min-width: 640px) {
+@media (min-width: 1024px) {
   .empower-page__interests {
     display: grid;
     grid-template-columns: 1fr 1fr;

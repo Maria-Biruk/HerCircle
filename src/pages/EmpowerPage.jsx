@@ -80,17 +80,17 @@ export function EmpowerPage() {
   }
 
   return (
-    <div className="empower-page">
+    <div className="empower-page fade-in">
       <BackLink to="/" label={t('back_home').text} />
 
-      <header className="space-y-1 mb-4">
+      <header className="space-y-1.5 mb-4">
         <h1
-          className="text-xl font-black text-[#1F1F1F]"
+          className="text-[22px] font-black text-[#1F1F1F]"
           lang={language === 'am' ? 'am' : undefined}
         >
           {t('pillar_future').text}
         </h1>
-        <p className="text-xs text-[#5C524B] leading-relaxed">
+        <p className="text-[13px] text-[#5C524B] leading-relaxed">
           {t('future_intro').text}
         </p>
       </header>
@@ -197,7 +197,14 @@ export function EmpowerPage() {
           </p>
         ) : null}
 
-        {selectedInterests.length === 0 ? (
+        {!demoMode && publishedResources.length === 0 ? (
+          <p className="pillar-list-page__status">
+            {t('future_no_published').text}
+          </p>
+        ) : null}
+
+        {selectedInterests.length === 0 &&
+        (demoMode || publishedResources.length > 0) ? (
           <p className="pillar-list-page__status">
             {t('future_select_to_see').text}
           </p>

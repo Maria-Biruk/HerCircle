@@ -114,33 +114,37 @@ export function AudioPlayer({ clip, durationLabel = null }) {
         />
       ) : null}
 
-      <div className="flex items-center gap-3">
-        <button
-          type="button"
-          onClick={togglePlay}
-          disabled={!playable || failed}
-          aria-label={playing ? pauseLabel : playLabel}
-          className="w-12 h-12 rounded-2xl bg-[#E85D04] text-white flex items-center justify-center shrink-0 shadow-xs active:scale-95 disabled:opacity-50"
-        >
-          {playing ? (
-            <Pause className="w-5 h-5" aria-hidden="true" />
-          ) : (
-            <Play className="w-5 h-5 ml-0.5" aria-hidden="true" />
-          )}
-        </button>
-        <div className="flex-1 min-w-0">
-          <div className="text-xs font-extrabold text-[#1F1F1F]">
-            {t('listen_audio').text}
-          </div>
-          <div className="text-[11px] text-[#5C524B]">
-            {!playable || failed
-              ? t('audio_unavailable').text
-              : displayDuration
-                ? t('audio_tap_play').text.replace('{duration}', displayDuration)
-                : t('audio_note').text}
+      {playable ? (
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={togglePlay}
+            disabled={failed}
+            aria-label={playing ? pauseLabel : playLabel}
+            className="w-12 h-12 rounded-2xl bg-[#E85D04] text-[#1F1F1F] flex items-center justify-center shrink-0 shadow-xs active:scale-95 disabled:opacity-50"
+          >
+            {playing ? (
+              <Pause className="w-5 h-5" aria-hidden="true" />
+            ) : (
+              <Play className="w-5 h-5 ml-0.5" aria-hidden="true" />
+            )}
+          </button>
+          <div className="flex-1 min-w-0">
+            <div className="text-xs font-extrabold text-[#1F1F1F]">
+              {t('listen_audio').text}
+            </div>
+            <div className="text-[11px] text-[#5C524B]">
+              {failed
+                ? t('audio_unavailable').text
+                : displayDuration
+                  ? t('audio_tap_play').text.replace('{duration}', displayDuration)
+                  : t('audio_note').text}
+            </div>
           </div>
         </div>
-      </div>
+      ) : (
+        <p className="text-[11px] text-[#5C524B]">{t('audio_unavailable').text}</p>
+      )}
 
       {playable && !failed ? (
         <div className="space-y-1.5">

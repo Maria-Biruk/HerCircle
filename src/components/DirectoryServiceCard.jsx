@@ -2,31 +2,15 @@ import { ArrowRight, MapPin } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext.jsx'
 import { localize } from '../utils/localize.js'
 import {
-  getServiceLocationLabel,
+  REGION_LABEL_KEYS,
   isShelterLike,
+  serviceRegionId,
 } from '../utils/services.js'
 import { VerificationBadge } from './VerificationBadge.jsx'
 
 function formatDate(value) {
   if (typeof value !== 'string' || value.trim() === '') return null
   return value
-}
-
-function regionChipLabel(service, nationalLabel) {
-  if (service.coverage === 'national') return nationalLabel
-  if (service.region === 'Sidama' || service.city === 'Hawassa') {
-    return 'Sidama / Hawassa'
-  }
-  if (service.city === 'Addis Ababa' || service.region === 'Addis Ababa') {
-    return 'Addis Ababa'
-  }
-  if (service.region === 'Oromia' || service.city === 'Adama') {
-    return 'Oromia'
-  }
-  if (typeof service.region === 'string' && service.region.trim()) {
-    return service.region
-  }
-  return getServiceLocationLabel(service, nationalLabel) || 'Ethiopia'
 }
 
 /**
@@ -36,9 +20,10 @@ export function DirectoryServiceCard({ service, onDetails }) {
   const { language, t } = useLanguage()
   const name = localize(service.name, language)
   const description = localize(service.description, language)
-  const nationalLabel = t('national_services').text
   const shelter = isShelterLike(service)
-  const regionLabel = regionChipLabel(service, nationalLabel)
+  const regionId = serviceRegionId(service)
+  const regionKey = REGION_LABEL_KEYS[regionId]
+  const regionLabel = regionKey ? t(regionKey).text : regionId
   const contactDate = formatDate(service.verification?.contact_confirmed_on)
   const docsDate = formatDate(service.verification?.documents_checked_on)
   const verifiedDate = contactDate || docsDate
@@ -82,7 +67,7 @@ export function DirectoryServiceCard({ service, onDetails }) {
         <button
           type="button"
           onClick={() => onDetails?.(service)}
-          className="inline-flex items-center gap-1 min-h-10 px-3 rounded-xl bg-[#E85D04] text-white text-xs font-bold active:scale-95"
+          className="inline-flex items-center gap-1 min-h-11 px-3 rounded-xl bg-[#E85D04] text-[#1F1F1F] text-xs font-bold active:scale-95"
         >
           <span>{t('details').text}</span>
           <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />

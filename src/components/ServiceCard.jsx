@@ -152,10 +152,12 @@ export function ServiceCard({ service, feedbackMailto }) {
           <strong className="text-[#1F1F1F]">{t('languages_label').text}:</strong>{' '}
           {languages.length > 0 ? languages.join(', ') : t('not_confirmed').text}
         </div>
-        <div>
-          <strong className="text-[#1F1F1F]">{t('documents_checked').text}:</strong>{' '}
-          {docsDate || t('not_confirmed').text}
-        </div>
+        {docsDate ? (
+          <div>
+            <strong className="text-[#1F1F1F]">{t('documents_checked').text}:</strong>{' '}
+            {docsDate}
+          </div>
+        ) : null}
         <div>
           <strong className="text-[#1F1F1F]">{t('contact_confirmed').text}:</strong>{' '}
           {contactDate || t('not_confirmed').text}
@@ -193,7 +195,7 @@ export function ServiceCard({ service, feedbackMailto }) {
 
       {reportHref ? (
         <a
-          className="block text-center text-xs font-bold text-[#E85D04] underline min-h-11 py-3"
+          className="block text-center text-xs font-bold text-[#9A3412] underline min-h-11 py-3"
           href={reportHref}
           aria-label={reportLabel}
         >
