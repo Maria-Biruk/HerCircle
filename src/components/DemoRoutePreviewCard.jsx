@@ -1,11 +1,19 @@
 import { useRef, useState } from 'react'
-import { Hand, Minus, Navigation, Plus, RotateCcw, X } from 'lucide-react'
+import {
+  ExternalLink,
+  Hand,
+  Minus,
+  Navigation,
+  Plus,
+  RotateCcw,
+  X,
+} from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext.jsx'
 import { localize } from '../utils/localize.js'
 
-const MIN_ZOOM = 1
-const MAX_ZOOM = 2.2
-const ZOOM_STEP = 0.3
+const MIN_ZOOM = 0.85
+const MAX_ZOOM = 2.6
+const ZOOM_STEP = 0.25
 
 function clamp(value, min, max) {
   return Math.min(max, Math.max(min, value))
@@ -21,7 +29,6 @@ function GandhiSchematicMap() {
     >
       <rect width="420" height="260" fill="#ECEAE3" />
 
-      {/* City blocks */}
       <path d="M10 10H108L88 70H10Z" fill="#DFDDD4" />
       <path d="M122 10H236L208 78H102Z" fill="#DFDDD4" />
       <path d="M250 10H365L332 80H228Z" fill="#DFDDD4" />
@@ -29,7 +36,6 @@ function GandhiSchematicMap() {
       <path d="M62 162L134 152L164 198L108 238L44 218Z" fill="#EFE8D2" />
       <path d="M120 245L176 208L216 250Z" fill="#DFDDD4" />
 
-      {/* Park / Stadium green zone */}
       <path
         d="M348 84C374 56 410 38 420 35V166C386 154 344 128 348 84Z"
         fill="#CFE8CB"
@@ -39,7 +45,6 @@ function GandhiSchematicMap() {
         fill="#D5E7CE"
       />
 
-      {/* Hospital campus footprint */}
       <path
         d="M174 146L278 96L318 156L218 214Z"
         fill="#F4D7D0"
@@ -56,7 +61,6 @@ function GandhiSchematicMap() {
         fill="#EFC2B8"
       />
 
-      {/* Main avenue + side streets */}
       <path
         d="M-10 172L344 -8"
         stroke="#A4B7C9"
@@ -89,7 +93,6 @@ function GandhiSchematicMap() {
         strokeLinejoin="round"
       />
 
-      {/* Street label */}
       <g transform="translate(202 68) rotate(-26.5)">
         <text
           x="0"
@@ -103,7 +106,6 @@ function GandhiSchematicMap() {
         </text>
       </g>
 
-      {/* Ethiopian Red Cross Society H/Q landmark */}
       <g transform="translate(154 24)">
         <circle cx="0" cy="0" r="6.5" fill="#6E737B" />
         <circle cx="0" cy="0" r="2.2" fill="#FFFFFF" />
@@ -115,12 +117,10 @@ function GandhiSchematicMap() {
         </text>
       </g>
 
-      {/* Stadium label */}
       <text x="342" y="232" fill="#466942" fontSize="11" fontWeight="700">
         Stadium
       </text>
 
-      {/* Route path */}
       <path
         d="M150 118L182 174L244 148"
         fill="none"
@@ -139,7 +139,6 @@ function GandhiSchematicMap() {
         strokeLinejoin="round"
       />
 
-      {/* Start point */}
       <circle
         cx="150"
         cy="118"
@@ -168,7 +167,6 @@ function GandhiSchematicMap() {
         Ras Desta Damtew St
       </text>
 
-      {/* Route distance annotations */}
       <g transform="translate(142 162) rotate(60)">
         <text x="0" y="0" fill="#1E40AF" fontSize="9.5" fontWeight="800">
           320 m
@@ -196,7 +194,6 @@ function GandhiSchematicMap() {
         4 min • 320 m
       </text>
 
-      {/* Secondary clinic icon */}
       <g transform="translate(284 106)">
         <circle
           cx="0"
@@ -210,7 +207,6 @@ function GandhiSchematicMap() {
         <rect x="-4" y="-1.2" width="8" height="2.4" fill="#FFFFFF" />
       </g>
 
-      {/* Destination pin: Gandhi Memorial Hospital (OSC) */}
       <g transform="translate(244 146)">
         <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
         <path
@@ -241,7 +237,6 @@ function EwlaSchematicMap() {
     >
       <rect width="420" height="260" fill="#ECEAE3" />
 
-      {/* City block grid */}
       <path d="M12 10H108L72 56H12Z" fill="#DFDDD4" />
       <path d="M122 10H220L178 66H90Z" fill="#DFDDD4" />
       <path d="M12 72H76L144 144L82 214L12 146Z" fill="#DFDDD4" />
@@ -251,7 +246,6 @@ function EwlaSchematicMap() {
       <path d="M316 164L408 214V250H262Z" fill="#DFDDD4" />
       <path d="M276 74L336 114L312 142L252 102Z" fill="#EFE8D2" />
 
-      {/* Diagonal avenue & cross streets */}
       <path
         d="M150 264L306 -12"
         stroke="#A4B7C9"
@@ -283,17 +277,14 @@ function EwlaSchematicMap() {
         strokeLinecap="round"
       />
 
-      {/* Apartments label */}
       <text x="16" y="16" fill="#5C524B" fontSize="9.5" fontWeight="600">
         Apartments
       </text>
 
-      {/* Mesay Electronics */}
       <text x="292" y="42" fill="#2563EB" fontSize="9.5" fontWeight="600">
         Mesay Electronics
       </text>
 
-      {/* Fitawrari Damtew St landmark pin */}
       <g transform="translate(186 104)">
         <circle cx="0" cy="0" r="6.5" fill="#6E737B" />
         <circle cx="0" cy="0" r="2.2" fill="#FFFFFF" />
@@ -309,7 +300,6 @@ function EwlaSchematicMap() {
         </text>
       </g>
 
-      {/* Nathan Tech landmark pin */}
       <g transform="translate(46 238)">
         <circle cx="0" cy="0" r="6" fill="#6E737B" />
         <circle cx="0" cy="0" r="2" fill="#FFFFFF" />
@@ -318,7 +308,6 @@ function EwlaSchematicMap() {
         </text>
       </g>
 
-      {/* Route path along avenue turning toward EWLA */}
       <path
         d="M274 24L236 86L136 226L112 204"
         fill="none"
@@ -337,7 +326,6 @@ function EwlaSchematicMap() {
         strokeLinejoin="round"
       />
 
-      {/* Start / waypoint blue circle */}
       <circle
         cx="236"
         cy="86"
@@ -347,7 +335,6 @@ function EwlaSchematicMap() {
         strokeWidth="2.5"
       />
 
-      {/* EWLA destination pin */}
       <g transform="translate(90 176)">
         <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
         <path
@@ -381,6 +368,299 @@ function EwlaSchematicMap() {
   )
 }
 
+function NewaSchematicMap() {
+  return (
+    <svg
+      viewBox="0 0 420 260"
+      className="w-full h-full select-none"
+      role="img"
+      aria-label="Network of Ethiopian Women's Associations (NEWA) schematic location in Kebele 24, Addis Ababa"
+    >
+      <rect width="420" height="260" fill="#ECEAE3" />
+
+      <rect x="16" y="14" width="136" height="90" rx="8" fill="#DFDDD4" />
+      <rect x="196" y="14" width="150" height="90" rx="8" fill="#EFE8D2" />
+      <rect x="16" y="148" width="136" height="94" rx="8" fill="#DFDDD4" />
+      <rect x="196" y="148" width="160" height="94" rx="8" fill="#F4D7D0" />
+
+      {/* Main avenue + cross street */}
+      <path d="M-8 126H428" stroke="#A4B7C9" strokeWidth="20" />
+      <path d="M-8 126H428" stroke="#F7F5EE" strokeWidth="1.5" strokeOpacity="0.65" />
+      <path d="M172 -8V268" stroke="#FFFFFF" strokeWidth="14" />
+
+      {/* Kebele 24 pill */}
+      <rect x="24" y="24" width="112" height="22" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="80" y="38" fill="#373430" fontSize="10" fontWeight="700" textAnchor="middle">
+        Kebele 24 • Addis Ababa
+      </text>
+
+      {/* Gibson Academy landmark */}
+      <g transform="translate(262 66)">
+        <circle cx="0" cy="0" r="6.5" fill="#6E737B" />
+        <circle cx="0" cy="0" r="2.2" fill="#FFFFFF" />
+        <rect x="-54" y="-30" width="108" height="20" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+        <text x="0" y="-17" fill="#1F1F1F" fontSize="9.5" fontWeight="700" textAnchor="middle">
+          Gibson Academy
+        </text>
+      </g>
+
+      {/* Dashed connector ("in front of Gibson Academy") */}
+      <path
+        d="M262 76V174"
+        fill="none"
+        stroke="#1D4ED8"
+        strokeWidth="5.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M262 76V174"
+        fill="none"
+        stroke="#DBEAFE"
+        strokeWidth="2.2"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+      />
+      <circle cx="262" cy="126" r="6" fill="#2563EB" stroke="#FFFFFF" strokeWidth="2.2" />
+
+      {/* NEWA destination pin */}
+      <g transform="translate(262 182)">
+        <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
+        <path
+          d="M0 -30C-9.5 -30 -17 -22.5 -17 -13C-17 -3 0 2 0 2C0 2 17 -3 17 -13C17 -22.5 9.5 -30 0 -30Z"
+          fill="#DC2626"
+          stroke="#FFFFFF"
+          strokeWidth="2"
+        />
+        <circle cx="0" cy="-13" r="5.5" fill="#7F1D1D" />
+      </g>
+
+      <rect x="198" y="196" width="136" height="32" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="266" y="210" fill="#7F1D1D" fontSize="10" fontWeight="800" textAnchor="middle">
+        NEWA Office
+      </text>
+      <text x="266" y="222" fill="#5C524B" fontSize="8.8" fontWeight="600" textAnchor="middle">
+        In front of Gibson Academy
+      </text>
+    </svg>
+  )
+}
+
+function SetaweetSchematicMap() {
+  return (
+    <svg
+      viewBox="0 0 420 260"
+      className="w-full h-full select-none"
+      role="img"
+      aria-label="Setaweet Movement schematic location at Hayahulet (22), Comet Building, Addis Ababa"
+    >
+      <rect width="420" height="260" fill="#ECEAE3" />
+
+      <path d="M12 12H150L128 96H12Z" fill="#DFDDD4" />
+      <path d="M180 12H352L326 96H164Z" fill="#EFE8D2" />
+      <path d="M12 146H126L106 246H12Z" fill="#DFDDD4" />
+      <path d="M168 144H342L320 246H146Z" fill="#F4D7D0" />
+
+      {/* Hayahulet avenue & crossroad */}
+      <path d="M-10 120H428" stroke="#A4B7C9" strokeWidth="20" />
+      <path d="M-10 120H428" stroke="#F7F5EE" strokeWidth="1.5" strokeOpacity="0.65" />
+      <path d="M164 -8L116 268" stroke="#A4B7C9" strokeWidth="16" />
+
+      {/* Area label */}
+      <rect x="20" y="22" width="118" height="22" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="79" y="36" fill="#373430" fontSize="9.8" fontWeight="700" textAnchor="middle">
+        Hayahulet (22) Area
+      </text>
+
+      {/* Route connector */}
+      <path
+        d="M142 120H234V176"
+        fill="none"
+        stroke="#1D4ED8"
+        strokeWidth="5.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M142 120H234V176"
+        fill="none"
+        stroke="#DBEAFE"
+        strokeWidth="2.2"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="142" cy="120" r="6.5" fill="#2563EB" stroke="#FFFFFF" strokeWidth="2.5" />
+
+      {/* Setaweet destination pin */}
+      <g transform="translate(234 176)">
+        <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
+        <path
+          d="M0 -30C-9.5 -30 -17 -22.5 -17 -13C-17 -3 0 2 0 2C0 2 17 -3 17 -13C17 -22.5 9.5 -30 0 -30Z"
+          fill="#DC2626"
+          stroke="#FFFFFF"
+          strokeWidth="2"
+        />
+        <circle cx="0" cy="-13" r="5.5" fill="#7F1D1D" />
+      </g>
+
+      <rect x="172" y="190" width="144" height="34" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="244" y="205" fill="#7F1D1D" fontSize="10" fontWeight="800" textAnchor="middle">
+        Setaweet Movement
+      </text>
+      <text x="244" y="218" fill="#5C524B" fontSize="8.8" fontWeight="600" textAnchor="middle">
+        Comet Building, 3rd Floor
+      </text>
+    </svg>
+  )
+}
+
+function CenterOfConcernSchematicMap() {
+  return (
+    <svg
+      viewBox="0 0 420 260"
+      className="w-full h-full select-none"
+      role="img"
+      aria-label="Center of Concern (CoC) schematic location in Hawassa"
+    >
+      <rect width="420" height="260" fill="#ECEAE3" />
+
+      <rect x="18" y="16" width="134" height="84" rx="8" fill="#DFDDD4" />
+      <rect x="196" y="16" width="148" height="84" rx="8" fill="#EFE8D2" />
+      <rect x="18" y="146" width="134" height="94" rx="8" fill="#CFE8CB" />
+      <rect x="196" y="146" width="154" height="94" rx="8" fill="#F4D7D0" />
+
+      <path d="M-8 122H428" stroke="#A4B7C9" strokeWidth="18" />
+      <path d="M174 -8V268" stroke="#FFFFFF" strokeWidth="14" />
+
+      <rect x="24" y="24" width="120" height="22" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="84" y="38" fill="#373430" fontSize="9.8" fontWeight="700" textAnchor="middle">
+        Hawassa • Sidama
+      </text>
+
+      <path
+        d="M174 122H254V174"
+        fill="none"
+        stroke="#1D4ED8"
+        strokeWidth="5.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M174 122H254V174"
+        fill="none"
+        stroke="#DBEAFE"
+        strokeWidth="2.2"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="174" cy="122" r="6.5" fill="#2563EB" stroke="#FFFFFF" strokeWidth="2.5" />
+
+      <g transform="translate(254 176)">
+        <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
+        <path
+          d="M0 -30C-9.5 -30 -17 -22.5 -17 -13C-17 -3 0 2 0 2C0 2 17 -3 17 -13C17 -22.5 9.5 -30 0 -30Z"
+          fill="#DC2626"
+          stroke="#FFFFFF"
+          strokeWidth="2"
+        />
+        <circle cx="0" cy="-13" r="5.5" fill="#7F1D1D" />
+      </g>
+
+      <rect x="184" y="190" width="156" height="34" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="262" y="205" fill="#7F1D1D" fontSize="10" fontWeight="800" textAnchor="middle">
+        Center of Concern (CoC)
+      </text>
+      <text x="262" y="218" fill="#5C524B" fontSize="8.6" fontWeight="600" textAnchor="middle">
+        Hawassa HQ • Addis Liaison
+      </text>
+    </svg>
+  )
+}
+
+function MumsForMumsSchematicMap() {
+  return (
+    <svg
+      viewBox="0 0 420 260"
+      className="w-full h-full select-none"
+      role="img"
+      aria-label="Mums for Mums schematic location in Mekelle, Tigray"
+    >
+      <rect width="420" height="260" fill="#ECEAE3" />
+
+      <path d="M16 14H152L134 94H16Z" fill="#DFDDD4" />
+      <path d="M190 14H350L334 94H172Z" fill="#EFE8D2" />
+      <path d="M16 144H136L116 244H16Z" fill="#DFDDD4" />
+      <path d="M174 144H344L324 244H154Z" fill="#F4D7D0" />
+
+      <path d="M-8 118H428" stroke="#A4B7C9" strokeWidth="18" />
+      <path d="M162 -8L130 268" stroke="#FFFFFF" strokeWidth="14" />
+
+      <rect x="24" y="24" width="112" height="22" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="80" y="38" fill="#373430" fontSize="9.8" fontWeight="700" textAnchor="middle">
+        Mekelle • Tigray
+      </text>
+
+      <path
+        d="M148 118H246V174"
+        fill="none"
+        stroke="#1D4ED8"
+        strokeWidth="5.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M148 118H246V174"
+        fill="none"
+        stroke="#DBEAFE"
+        strokeWidth="2.2"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="148" cy="118" r="6.5" fill="#2563EB" stroke="#FFFFFF" strokeWidth="2.5" />
+
+      <g transform="translate(246 176)">
+        <ellipse cx="0" cy="4" rx="11" ry="5" fill="#B91C1C" fillOpacity="0.25" />
+        <path
+          d="M0 -30C-9.5 -30 -17 -22.5 -17 -13C-17 -3 0 2 0 2C0 2 17 -3 17 -13C17 -22.5 9.5 -30 0 -30Z"
+          fill="#DC2626"
+          stroke="#FFFFFF"
+          strokeWidth="2"
+        />
+        <circle cx="0" cy="-13" r="5.5" fill="#7F1D1D" />
+      </g>
+
+      <rect x="184" y="190" width="136" height="32" rx="6" fill="#FFFFFF" fillOpacity="0.92" />
+      <text x="252" y="205" fill="#7F1D1D" fontSize="10" fontWeight="800" textAnchor="middle">
+        Mums for Mums
+      </text>
+      <text x="252" y="217" fill="#5C524B" fontSize="8.8" fontWeight="600" textAnchor="middle">
+        Mekelle, Tigray
+      </text>
+    </svg>
+  )
+}
+
+function SchematicMap({ variant }) {
+  switch (variant) {
+    case 'gandhi':
+      return <GandhiSchematicMap />
+    case 'ewla':
+      return <EwlaSchematicMap />
+    case 'newa':
+      return <NewaSchematicMap />
+    case 'setaweet':
+      return <SetaweetSchematicMap />
+    case 'coc':
+      return <CenterOfConcernSchematicMap />
+    case 'mums':
+      return <MumsForMumsSchematicMap />
+    default:
+      return null
+  }
+}
+
 /**
  * Inline Demo Route Preview card shown directly after contact information
  * for eligible non-shelter services (no live GPS, no external map tiles).
@@ -391,6 +671,7 @@ export function DemoRoutePreviewCard({ preview }) {
   const [zoom, setZoom] = useState(1)
   const [pan, setPan] = useState({ x: 0, y: 0 })
   const [panMode, setPanMode] = useState(false)
+  const [isDragging, setIsDragging] = useState(false)
   const dragRef = useRef(null)
 
   if (!preview) return null
@@ -426,22 +707,31 @@ export function DemoRoutePreviewCard({ preview }) {
   function handleZoomOut() {
     setZoom((z) => {
       const next = clamp(Number((z - ZOOM_STEP).toFixed(2)), MIN_ZOOM, MAX_ZOOM)
-      if (next === MIN_ZOOM) {
-        setPan({ x: 0, y: 0 })
+      if (next <= 1) {
+        setPan((current) => ({
+          x: clamp(current.x, -30, 30),
+          y: clamp(current.y, -30, 30),
+        }))
       }
       return next
     })
   }
 
   function handleReset() {
-    setZoom(MIN_ZOOM)
+    setZoom(1)
     setPan({ x: 0, y: 0 })
     setPanMode(false)
+    setIsDragging(false)
+  }
+
+  function handleDoubleClick() {
+    setZoom((z) => (z >= MAX_ZOOM ? 1 : clamp(Number((z + 0.5).toFixed(2)), MIN_ZOOM, MAX_ZOOM)))
   }
 
   function handlePointerDown(event) {
-    if (!panMode && zoom <= MIN_ZOOM) return
+    if (event.target.closest('button')) return
     event.currentTarget.setPointerCapture?.(event.pointerId)
+    setIsDragging(true)
     dragRef.current = {
       startX: event.clientX,
       startY: event.clientY,
@@ -454,7 +744,7 @@ export function DemoRoutePreviewCard({ preview }) {
     if (!dragRef.current) return
     const dx = event.clientX - dragRef.current.startX
     const dy = event.clientY - dragRef.current.startY
-    const limit = 70 * zoom
+    const limit = Math.max(45, 85 * zoom)
     setPan({
       x: clamp(dragRef.current.originX + dx, -limit, limit),
       y: clamp(dragRef.current.originY + dy, -limit, limit),
@@ -463,6 +753,30 @@ export function DemoRoutePreviewCard({ preview }) {
 
   function handlePointerUp() {
     dragRef.current = null
+    setIsDragging(false)
+  }
+
+  function handleKeyDown(event) {
+    const step = 18
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault()
+      setPan((p) => ({ ...p, x: clamp(p.x + step, -120, 120) }))
+    } else if (event.key === 'ArrowRight') {
+      event.preventDefault()
+      setPan((p) => ({ ...p, x: clamp(p.x - step, -120, 120) }))
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault()
+      setPan((p) => ({ ...p, y: clamp(p.y + step, -120, 120) }))
+    } else if (event.key === 'ArrowDown') {
+      event.preventDefault()
+      setPan((p) => ({ ...p, y: clamp(p.y - step, -120, 120) }))
+    } else if (event.key === '+' || event.key === '=') {
+      event.preventDefault()
+      handleZoomIn()
+    } else if (event.key === '-') {
+      event.preventDefault()
+      handleZoomOut()
+    }
   }
 
   return (
@@ -493,28 +807,37 @@ export function DemoRoutePreviewCard({ preview }) {
       </div>
 
       {/* Interactive Schematic Map Viewport */}
-      <div className="px-4 pb-3">
+      <div className="px-4 pb-3 space-y-2.5">
         <div
-          className={`relative h-56 rounded-2xl overflow-hidden border border-[#E5D4C6] bg-[#ECEAE3] touch-none ${
-            panMode || zoom > MIN_ZOOM ? 'cursor-grab active:cursor-grabbing' : ''
-          }`}
+          tabIndex={0}
+          onKeyDown={handleKeyDown}
+          onDoubleClick={handleDoubleClick}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
+          className={`relative h-56 rounded-2xl overflow-hidden border border-[#E5D4C6] bg-[#ECEAE3] touch-none focus:outline-none focus:ring-2 focus:ring-[#E85D04]/40 ${
+            isDragging ? 'cursor-grabbing' : 'cursor-grab'
+          }`}
         >
           <div
-            className="w-full h-full transition-transform duration-150 ease-out origin-center"
+            className={`w-full h-full origin-center ${
+              isDragging ? 'transition-none' : 'transition-transform duration-150 ease-out'
+            }`}
             style={{
               transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
             }}
           >
-            {preview.variant === 'gandhi' ? (
-              <GandhiSchematicMap />
-            ) : (
-              <EwlaSchematicMap />
-            )}
+            <SchematicMap variant={preview.variant} />
           </div>
+
+          {/* Live zoom indicator */}
+          <span
+            className="absolute left-2.5 bottom-2.5 px-2 py-0.5 rounded-lg bg-[#FDF2E9]/95 border border-[#E5C9B3] text-[10px] font-bold text-[#5C524B] pointer-events-none"
+            aria-live="polite"
+          >
+            {Math.round(zoom * 100)}%
+          </span>
 
           {/* Map Controls */}
           <div className="absolute right-2.5 top-2.5 flex flex-col gap-1.5">
@@ -559,6 +882,18 @@ export function DemoRoutePreviewCard({ preview }) {
             </button>
           </div>
         </div>
+
+        {preview.mapUrl ? (
+          <a
+            href={preview.mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-xl bg-white border border-[#E5C9B3] text-xs font-bold text-[#9A3412] hover:border-[#E85D04] hover:bg-[#FFF9F4] active:scale-[0.99] transition-all"
+          >
+            <span>{t('open_in_google_maps').text}</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+          </a>
+        ) : null}
       </div>
 
       {/* Footer */}

@@ -515,7 +515,8 @@
       "phone_type": "short_code",
       "contacts": [
         {"kind": "phone", "label": "Short code", "value": "6388"},
-        {"kind": "web", "label": "Web", "value": "setaweet.com"}
+        {"kind": "web", "label": "Web", "value": "setaweet.com"},
+        {"kind": "address", "label": "Address", "value": "Hayahulet (22) area, Comet Building, 3rd Floor, Addis Ababa"}
       ],
       "hours": null,
       "free_of_charge": null,
@@ -530,7 +531,7 @@
         "source_urls": [
           "https://setaweet.com"
         ],
-        "source_note": "Supplied by the team on 2026-12-06. Not verified. Short code 6388 was supplied for the Alegnta helpline, with a note to check active hours. Hours are not confirmed, so they are null."
+        "source_note": "Supplied by the team on 2026-12-06. Not verified. Short code 6388 was supplied for the Alegnta helpline, with a note to check active hours. Hours are not confirmed, so they are null. Address supplied, not shown as verified until confirmed: Hayahulet (22) area, Comet Building, 3rd Floor, Addis Ababa."
       },
       "team_todo": "Confirm whether 6388 still answers, and the hours, before the number is shown.",
       "is_published": true
