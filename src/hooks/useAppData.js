@@ -37,6 +37,11 @@ export function useEmpowermentResources() {
   return useJsonData('/data/empowerment_resources.json')
 }
 
+/** Build Your Future structured skill sections & categories. */
+export function useEmpowermentSkills() {
+  return useJsonData('/data/empowerment_skills.json')
+}
+
 /** Audio clip metadata. */
 export function useAudioCatalog() {
   return useJsonData('/data/audio.json')

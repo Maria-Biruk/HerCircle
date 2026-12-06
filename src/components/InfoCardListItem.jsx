@@ -9,7 +9,6 @@ export function InfoCardListItem({ card, detailBasePath }) {
   const title = localize(card.title, language)
   const body = localize(card.body, language)
   const preview = previewFromBody(body.text)
-  const isDraft = card.status === 'draft'
   const readMore = t('read_more').text
 
   return (
@@ -19,9 +18,6 @@ export function InfoCardListItem({ card, detailBasePath }) {
       aria-label={`${title.text}. ${readMore}`}
       lang={language === 'am' ? 'am' : undefined}
     >
-      {isDraft ? (
-        <span className="info-card-item__draft">{t('draft_label').text}</span>
-      ) : null}
       <span className="info-card-item__title">{title.text}</span>
       {preview ? <span className="info-card-item__preview">{preview}</span> : null}
       <span className="info-card-item__cta">{readMore}</span>

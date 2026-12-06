@@ -73,15 +73,6 @@ export function SupportDetailPage() {
           </h1>
         </div>
 
-        {pathway.status === 'draft' ? (
-          <p
-            className="text-[10px] font-bold uppercase tracking-wide text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2"
-            role="status"
-          >
-            {t('draft_label').text}
-          </p>
-        ) : null}
-
         {pathway.pepCallout ? (
           <div className="p-3.5 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950 text-xs leading-relaxed space-y-1">
             <div className="font-extrabold flex items-center gap-1.5">

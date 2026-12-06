@@ -1,0 +1,858 @@
+{
+  "_meta": {
+    "purpose": "Structured skill areas and categories for Build Your Future (Skills & Financial Independence). Informational only; Her Circle does not deliver training or enroll users.",
+    "last_edited": "2026-12-06"
+  },
+  "sections": [
+    {
+      "id": "vocational",
+      "route": "/empower/vocational",
+      "title": {
+        "en": "Vocational & Trade Skills",
+        "am": "የሙያ እና የንግድ ክህሎቶች"
+      },
+      "description": {
+        "en": "Practical skills and hands-on training that help women build careers, start businesses, and become financially independent.",
+        "am": "ሴቶች ሥራ እንዲጀምሩ፣ ንግድ እንዲመሠርቱ እና በገንዘብ ራሳቸውን እንዲችሉ የሚረዱ ተግባራዊ ክህሎቶች እና ሥልጠናዎች።"
+      },
+      "categories": [
+        {
+          "id": "tailoring-fashion",
+          "title": {
+            "en": "Tailoring & Fashion",
+            "am": "ልብስ ስፌት እና ፋሽን"
+          },
+          "description": {
+            "en": "Learn clothing design, sewing, embroidery, and clothing repair.",
+            "am": "የልብስ ዲዛይን፣ ስፌት፣ ጥልፍ እና የልብስ ጥገና ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "clothing-design",
+              "title": {
+                "en": "Clothing Design",
+                "am": "የልብስ ዲዛይን"
+              },
+              "description": {
+                "en": "Learn how to measure, sketch patterns, and plan garments for everyday and special wear.",
+                "am": "ለዕለታዊ እና ለልዩ አጋጣሚዎች ልብሶችን መለካት፣ ቅርፅ ማውጣት እና ማቀድን ይማሩ።"
+              }
+            },
+            {
+              "id": "sewing",
+              "title": {
+                "en": "Sewing",
+                "am": "ልብስ ስፌት"
+              },
+              "description": {
+                "en": "Practice operating sewing machines and stitching durable seams by hand or machine.",
+                "am": "የስፌት ማሽን አጠቃቀምን እና በእጅ ወይም በማሽን ጠንካራ ስፌት መስፋትን ይለማመዱ።"
+              }
+            },
+            {
+              "id": "embroidery",
+              "title": {
+                "en": "Embroidery",
+                "am": "ጥልፍ ሥራ"
+              },
+              "description": {
+                "en": "Develop decorative stitching techniques to customize traditional and modern clothing.",
+                "am": "ባህላዊ እና ዘመናዊ ልብሶችን ለማስዋብ የጥልፍ ቴክኒኮችን ያዳብሩ።"
+              }
+            },
+            {
+              "id": "clothing-repair",
+              "title": {
+                "en": "Clothing Repair",
+                "am": "የልብስ ጥገና እና ማስተካከል"
+              },
+              "description": {
+                "en": "Build practical alteration and mending skills to offer reliable local tailoring services.",
+                "am": "አስተማማኝ የአካባቢ የልብስ ስፌት አገልግሎት ለመስጠት ልብሶችን የማስተካከልና የመጠገን ክህሎት ይገንቡ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "food-preparation",
+          "title": {
+            "en": "Food Preparation",
+            "am": "የምግብ ዝግጅት"
+          },
+          "description": {
+            "en": "Learn cooking, baking, food processing, and catering skills.",
+            "am": "ምግብ ማብሰል፣ መጋገር፣ የምግብ ማቀነባበር እና የኬተሪንግ ክህሎቶችን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "cooking",
+              "title": {
+                "en": "Cooking",
+                "am": "ምግብ ማብሰል"
+              },
+              "description": {
+                "en": "Prepare nutritious local and everyday meals safely while managing kitchen hygiene.",
+                "am": "የወጥ ቤት ንፅህናን በመጠበቅ ጤናማ እና ጣፋጭ ዕለታዊ ምግቦችን ማዘጋጀት ይማሩ።"
+              }
+            },
+            {
+              "id": "baking",
+              "title": {
+                "en": "Baking",
+                "am": "ዳቦ እና ኬክ መጋገር"
+              },
+              "description": {
+                "en": "Learn dough preparation, oven temperature control, and baking bread or pastries for sale.",
+                "am": "ሊጥ ማዘጋጀት፣ የምድጃ ሙቀት መቆጣጠር እና ለሽያጭ የሚሆን ዳቦና ኬክ መጋገርን ይማሩ።"
+              }
+            },
+            {
+              "id": "food-processing",
+              "title": {
+                "en": "Food Processing",
+                "am": "የምግብ ማቀነባበር"
+              },
+              "description": {
+                "en": "Practice preserving, packaging, and safely storing dry or prepared food items.",
+                "am": "ምግቦችን በንፅህና ማዘጋጀት፣ ማሸግ እና ለረጅም ጊዜ ማቆየትን ይለማመዱ።"
+              }
+            },
+            {
+              "id": "catering-skills",
+              "title": {
+                "en": "Catering Skills",
+                "am": "የኬተሪንግ አገልግሎት"
+              },
+              "description": {
+                "en": "Plan portions, price menus, and organize food service for community events and workplaces.",
+                "am": "ለዝግጅቶችና ለሥራ ቦታዎች የምግብ መጠን ማቀድ፣ ዋጋ መተመን እና አገልግሎት ማደራጀትን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "title": {
+            "en": "Beauty & Personal Care",
+            "am": "ውበት እና የግል እንክብካቤ"
+          },
+          "description": {
+            "en": "Learn hairdressing, makeup, nail care, and skincare.",
+            "am": "ፀጉር ማስዋብ፣ ሜካፕ፣ የጥፍር እና የቆዳ እንክብካቤን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "hairdressing",
+              "title": {
+                "en": "Hairdressing",
+                "am": "የፀጉር ሥራ"
+              },
+              "description": {
+                "en": "Learn hair washing, braiding, styling, and safe tool sanitation for salon work.",
+                "am": "ለሳሎን ሥራ የፀጉር እጥበት፣ ሹሩባ፣ አሰራር እና የመሳሪያዎች ንፅህና አጠባበቅን ይማሩ።"
+              }
+            },
+            {
+              "id": "makeup",
+              "title": {
+                "en": "Makeup",
+                "am": "ሜካፕ"
+              },
+              "description": {
+                "en": "Practice color matching, hygienic application, and styling for weddings and special events.",
+                "am": "ለሠርግ እና ለልዩ ዝግጅቶች የቀለም ምርጫ እና ንፁህ የሜካፕ አጠቃቀምን ይለማመዱ።"
+              }
+            },
+            {
+              "id": "nail-care",
+              "title": {
+                "en": "Nail Care",
+                "am": "የጥፍር እንክብካቤ"
+              },
+              "description": {
+                "en": "Build manicure, pedicure, and nail hygiene skills to serve individual clients.",
+                "am": "ደንበኞችን ለማገልገል የእጅ እና የእግር ጥፍር እንክብካቤና ንፅህና ክህሎቶችን ይገንቡ።"
+              }
+            },
+            {
+              "id": "skincare",
+              "title": {
+                "en": "Skincare",
+                "am": "የቆዳ እንክብካቤ"
+              },
+              "description": {
+                "en": "Understand basic skin types, gentle cleansing routines, and safe cosmetic practices.",
+                "am": "መሠረታዊ የቆዳ ዓይነቶችን፣ የጽዳት ዘዴዎችን እና ደህንነቱ የተጠበቀ የቆዳ እንክብካቤን ይረዱ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "handcrafts-creative",
+          "title": {
+            "en": "Handcrafts & Creative Skills",
+            "am": "የእጅ ጥበብ እና የፈጠራ ክህሎቶች"
+          },
+          "description": {
+            "en": "Learn beadwork, jewelry making, basket weaving, pottery, and soap making.",
+            "am": "የዶቃ ሥራ፣ ጌጣጌጥ መሥራት፣ ቅርጫት መጎንጎን፣ ሸክላ እና ሳሙና መሥራትን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "beadwork",
+              "title": {
+                "en": "Beadwork",
+                "am": "የዶቃ ሥራ"
+              },
+              "description": {
+                "en": "Create decorative patterns using beads for accessories, clothing accents, and home items.",
+                "am": "ለጌጣጌጥ፣ ለልብስ ማስዋቢያ እና ለቤት ዕቃዎች በዶቃ የሚሠሩ ንድፎችን ይፍጠሩ።"
+              }
+            },
+            {
+              "id": "jewelry-making",
+              "title": {
+                "en": "Jewelry Making",
+                "am": "ጌጣጌጥ መሥራት"
+              },
+              "description": {
+                "en": "Assemble earrings, necklaces, and bracelets using locally sourced wires and beads.",
+                "am": "በአካባቢው በሚገኙ ቁሳቁሶች የጆሮ ጌጥ፣ የአንገት ሐብል እና አምባር መሥራትን ይማሩ።"
+              }
+            },
+            {
+              "id": "basket-weaving",
+              "title": {
+                "en": "Basket Weaving",
+                "am": "ቅርጫት እና ስፌት መጎንጎን"
+              },
+              "description": {
+                "en": "Weave traditional and practical baskets using natural fibers for household and market sale.",
+                "am": "ለቤት አገልግሎት እና ለገበያ የሚሆኑ ባህላዊ ቅርጫቶችን ከተፈጥሮ ክሮች መጎንጎንን ይለማመዱ።"
+              }
+            },
+            {
+              "id": "pottery",
+              "title": {
+                "en": "Pottery",
+                "am": "የሸክላ ሥራ"
+              },
+              "description": {
+                "en": "Shape, finish, and fire clay into durable cooking pots, vessels, and decorative crafts.",
+                "am": "ሸክላን በመቅረፅ እና በማቃጠል ጠንካራ የማብሰያ ድስቶችንና የማስዋቢያ ዕቃዎችን መሥራትን ይማሩ።"
+              }
+            },
+            {
+              "id": "soap-making",
+              "title": {
+                "en": "Soap Making",
+                "am": "ሳሙና መሥራት"
+              },
+              "description": {
+                "en": "Learn safe ingredient measurement and molding techniques to produce household or bath soap.",
+                "am": "የቤትና የገላ ሳሙና ለማምረት የግብዓቶችን ልኬት እና ጥንቃቄ የተሞላበት አዘገጃጀት ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "construction-technical",
+          "title": {
+            "en": "Construction & Technical Trades",
+            "am": "ግንባታ እና ቴክኒካል ሙያዎች"
+          },
+          "description": {
+            "en": "Learn electrical installation, plumbing, carpentry, and welding.",
+            "am": "የኤሌክትሪክ ዝርጋታ፣ ቧንቧ ሥራ፣ አናጢነት እና ብየዳ ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "electrical-installation",
+              "title": {
+                "en": "Electrical Installation",
+                "am": "የኤሌክትሪክ ዝርጋታ"
+              },
+              "description": {
+                "en": "Understand basic wiring, switches, safety gear, and fault checks for homes and shops.",
+                "am": "ለቤቶችና ለሱቆች መሠረታዊ የኤሌክትሪክ ሽቦ ዝርጋታ እና የደህንነት ጥንቃቄዎችን ይማሩ።"
+              }
+            },
+            {
+              "id": "plumbing",
+              "title": {
+                "en": "Plumbing",
+                "am": "የቧንቧ ሥራ"
+              },
+              "description": {
+                "en": "Learn pipe fitting, leak repair, and basic water fixture installation.",
+                "am": "የውሃ ቧንቧ ማገጣጠም፣ መፍሰስን መጠገን እና መሠረታዊ የውሃ ዕቃዎችን መግጠም ይማሩ።"
+              }
+            },
+            {
+              "id": "carpentry",
+              "title": {
+                "en": "Carpentry",
+                "am": "የአናጢነት ሥራ"
+              },
+              "description": {
+                "en": "Measure, cut, and join wood safely to build or repair furniture and household fixtures.",
+                "am": "የቤት ዕቃዎችን ለመሥራትና ለመጠገን እንጨትን መለካት፣ መቁረጥ እና ማገጣጠምን ይማሩ።"
+              }
+            },
+            {
+              "id": "welding",
+              "title": {
+                "en": "Welding",
+                "am": "ብየዳ"
+              },
+              "description": {
+                "en": "Practice joining metal pieces with protective equipment to fabricate gates, frames, and tools.",
+                "am": "የመከላከያ መሳሪያዎችን በመጠቀም በሮችን፣ ፍሬሞችንና መሣሪያዎችን ለመሥራት ብረት መበየድን ይለማመዱ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "digital-office-skills",
+          "title": {
+            "en": "Digital & Office Skills",
+            "am": "ዲጂታል እና የቢሮ ክህሎቶች"
+          },
+          "description": {
+            "en": "Learn computer basics, graphic design, digital marketing, and data entry.",
+            "am": "መሠረታዊ የኮምፒውተር ክህሎት፣ ግራፊክ ዲዛይን፣ ዲጂታል ማርኬቲንግ እና ዳታ ኢንትሪ ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "vocational-computer-basics",
+              "title": {
+                "en": "Computer Basics",
+                "am": "መሠረታዊ የኮምፒውተር አጠቃቀም"
+              },
+              "description": {
+                "en": "Build comfort with typing, organizing folders, and writing everyday workplace documents.",
+                "am": "በኮምፒውተር መጻፍን፣ ፋይሎችን ማደራጀትን እና የሥራ ሰነዶችን ማዘጋጀትን ይለማመዱ።"
+              }
+            },
+            {
+              "id": "vocational-graphic-design",
+              "title": {
+                "en": "Graphic Design",
+                "am": "ግራፊክ ዲዛይን"
+              },
+              "description": {
+                "en": "Design clear flyers, business cards, and promotional visuals for small businesses.",
+                "am": "ለአነስተኛ ንግዶች ግልጽ የሆኑ ፖስተሮችን፣ የንግድ ካርዶችን እና የማስታወቂያ ምስሎችን ይንደፉ።"
+              }
+            },
+            {
+              "id": "vocational-digital-marketing",
+              "title": {
+                "en": "Digital Marketing",
+                "am": "ዲጂታል ማርኬቲንግ"
+              },
+              "description": {
+                "en": "Showcase products and services online so local customers can find and contact your business.",
+                "am": "የአካባቢ ደንበኞች ንግድዎን እንዲያገኙ ምርቶችን እና አገልግሎቶችን በመስመር ላይ ማስተዋወቅን ይማሩ።"
+              }
+            },
+            {
+              "id": "vocational-data-entry",
+              "title": {
+                "en": "Data Entry",
+                "am": "ዳታ ኢንትሪ"
+              },
+              "description": {
+                "en": "Enter, verify, and keep accurate records in spreadsheets and office forms.",
+                "am": "መረጃዎችን በስፕሬድሺት እና በቢሮ ቅጾች ውስጥ በትክክል መመዝገብና መጠበቅን ይማሩ።"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial_literacy",
+      "route": "/empower/financial-literacy",
+      "title": {
+        "en": "Financial Literacy",
+        "am": "የፋይናንስ እውቀት"
+      },
+      "description": {
+        "en": "Learn about saving, budgeting, mobile banking, and accessing microfinance.",
+        "am": "ስለ ቁጠባ፣ በጀት አያያዝ፣ የሞባይል ባንክ እና የማይክሮ ፋይናንስ አገልግሎቶችን ማግኘት ይማሩ።"
+      },
+      "categories": []
+    },
+    {
+      "id": "digital_skills",
+      "route": "/empower/digital-skills",
+      "title": {
+        "en": "Digital Skills",
+        "am": "ዲጂታል ክህሎቶች"
+      },
+      "description": {
+        "en": "Learn basic computer use, smartphone skills, and opportunities for online work.",
+        "am": "መሠረታዊ የኮምፒውተር አጠቃቀም፣ የስማርትፎን ክህሎቶች እና የመስመር ላይ የሥራ እድሎችን ይማሩ።"
+      },
+      "categories": [
+        {
+          "id": "computer-basics",
+          "title": {
+            "en": "Computer Basics",
+            "am": "መሠረታዊ የኮምፒውተር አጠቃቀም"
+          },
+          "description": {
+            "en": "Learn to use computers, manage files, type documents, and work with common applications.",
+            "am": "ኮምፒውተር መጠቀምን፣ ፋይሎችን ማደራጀትን፣ ሰነዶችን መጻፍን እና የተለመዱ መተግበሪያዎችን መሥራትን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "using-computers",
+              "title": {
+                "en": "Operating a Computer",
+                "am": "ኮምፒውተርን መጠቀም"
+              },
+              "description": {
+                "en": "Learn essential mouse, keyboard, and desktop navigation skills with confidence.",
+                "am": "የማውስ፣ የቁልፍ ሰሌዳ እና የዴስክቶፕ አጠቃቀም መሠረታዊ ክህሎቶችን በራስ መተማመን ይማሩ።"
+              }
+            },
+            {
+              "id": "managing-files",
+              "title": {
+                "en": "File & Folder Management",
+                "am": "ፋይሎችን እና አቃፊዎችን ማደራጀት"
+              },
+              "description": {
+                "en": "Create folders, name files clearly, and back up important documents safely.",
+                "am": "አቃፊዎችን መፍጠር፣ ፋይሎችን በግልጽ መሰየም እና አስፈላጊ ሰነዶችን በደህና ማስቀመጥን ይማሩ።"
+              }
+            },
+            {
+              "id": "typing-documents",
+              "title": {
+                "en": "Document Typing & Formatting",
+                "am": "ሰነዶችን መጻፍ እና ማስተካከል"
+              },
+              "description": {
+                "en": "Write, format, and save letters, resumes, and basic reports in word processors.",
+                "am": "ደብዳቤዎችን፣ የሥራ ማመልከቻዎችን (CV) እና ሪፖርቶችን መጻፍና ማስተካከልን ይማሩ።"
+              }
+            },
+            {
+              "id": "common-applications",
+              "title": {
+                "en": "Common Workplace Applications",
+                "am": "የተለመዱ የሥራ መተግበሪያዎች"
+              },
+              "description": {
+                "en": "Use web browsers, email, and everyday office tools needed in modern workplaces.",
+                "am": "በዘመናዊ የሥራ ቦታዎች የሚያስፈልጉ የኢንተርኔት አሳሾችን፣ ኢሜይልን እና የቢሮ መሣሪያዎችን ይጠቀሙ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "graphic-design",
+          "title": {
+            "en": "Graphic Design",
+            "am": "ግራፊክ ዲዛይን"
+          },
+          "description": {
+            "en": "Learn to create posters, logos, social media designs, and other visual content.",
+            "am": "ፖስተሮችን፣ አርማዎችን፣ የማኅበራዊ ሚዲያ ዲዛይኖችን እና ሌሎች ምስሎችን መፍጠርን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "posters-flyers",
+              "title": {
+                "en": "Posters & Flyers",
+                "am": "ፖስተሮች እና በራሪ ወረቀቶች"
+              },
+              "description": {
+                "en": "Combine readable typography and layout balance to announce events or products.",
+                "am": "ዝግጅቶችን ወይም ምርቶችን ለማስተዋወቅ ግልጽ ጽሑፎችን እና ሚዛናዊ አቀማመጥን ያጣምሩ።"
+              }
+            },
+            {
+              "id": "logo-design",
+              "title": {
+                "en": "Logo & Brand Visuals",
+                "am": "አርማ እና የንግድ መለያ ዲዛይን"
+              },
+              "description": {
+                "en": "Choose colors and simple shapes that give small businesses a recognizable identity.",
+                "am": "ለአነስተኛ ንግዶች የሚታወቅ መለያ የሚሰጡ ቀለሞችን እና ቀላል ቅርጾችን ይምረጡ።"
+              }
+            },
+            {
+              "id": "social-media-designs",
+              "title": {
+                "en": "Social Media Graphics",
+                "am": "የማኅበራዊ ሚዲያ ምስሎች"
+              },
+              "description": {
+                "en": "Format engaging image posts sized for phones and online platforms.",
+                "am": "ለስልኮች እና ለማኅበራዊ ሚዲያ መድረኮች ተስማሚ የሆኑ ማራኪ ምስሎችን ያዘጋጁ።"
+              }
+            },
+            {
+              "id": "visual-content-tools",
+              "title": {
+                "en": "Visual Content Creation",
+                "am": "የእይታ ይዘት ፈጠራ"
+              },
+              "description": {
+                "en": "Edit photos cleanly and prepare graphics for print or digital sharing.",
+                "am": "ፎቶዎችን በንፅህና ማስተካከል እና ምስሎችን ለህትመት ወይም ለመስመር ላይ ማጋራት ማዘጋጀትን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "digital-marketing",
+          "title": {
+            "en": "Digital Marketing",
+            "am": "ዲጂታል ማርኬቲንግ"
+          },
+          "description": {
+            "en": "Learn to promote products and services through social media and online platforms.",
+            "am": "ምርቶችን እና አገልግሎቶችን በማኅበራዊ ሚዲያ እና በመስመር ላይ መድረኮች ማስተዋወቅን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "social-media-promotion",
+              "title": {
+                "en": "Social Media Promotion",
+                "am": "በማኅበራዊ ሚዲያ ማስተዋወቅ"
+              },
+              "description": {
+                "en": "Share clear product photos, prices, and contact details on popular social channels.",
+                "am": "ግልጽ የምርት ፎቶዎችን፣ ዋጋዎችን እና የመገናኛ መረጃዎችን በማኅበራዊ ሚዲያ ያጋሩ።"
+              }
+            },
+            {
+              "id": "online-platforms",
+              "title": {
+                "en": "Online Storefronts & Pages",
+                "am": "የመስመር ላይ ገጾች እና መድረኮች"
+              },
+              "description": {
+                "en": "Set up organized business profiles that help customers understand what you offer.",
+                "am": "ደንበኞች የሚሰጡትን አገልግሎት በቀላሉ እንዲረዱ የተደራጀ የንግድ ገጽ ይፍጠሩ።"
+              }
+            },
+            {
+              "id": "product-messaging",
+              "title": {
+                "en": "Clear Product Messaging",
+                "am": "ግልጽ የምርት መልዕክት"
+              },
+              "description": {
+                "en": "Write short, honest descriptions that highlight the quality and value of your work.",
+                "am": "የሥራዎን ጥራት እና ዋጋ የሚያሳዩ አጫጭር እና እውነተኛ መግለጫዎችን ይጻፉ።"
+              }
+            },
+            {
+              "id": "customer-engagement",
+              "title": {
+                "en": "Customer Inquiries & Follow-up",
+                "am": "የደንበኞች ምላሽ እና ክትትል"
+              },
+              "description": {
+                "en": "Respond politely and promptly to messages from interested buyers.",
+                "am": "ፍላጎት ካላቸው ደንበኞች ለሚመጡ መልዕክቶች በትህትና እና በፍጥነት ምላሽ መስጠትን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "data-entry-office",
+          "title": {
+            "en": "Data Entry & Office Skills",
+            "am": "ዳታ ኢንትሪ እና የቢሮ ክህሎቶች"
+          },
+          "description": {
+            "en": "Learn to organize information, use spreadsheets, prepare documents, and manage digital records.",
+            "am": "መረጃን ማደራጀትን፣ ስፕሬድሺት መጠቀምን፣ ሰነዶችን ማዘጋጀትን እና ዲጂታል መዝገቦችን ማስተዳደርን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "information-organization",
+              "title": {
+                "en": "Organizing Information",
+                "am": "መረጃን ማደራጀት"
+              },
+              "description": {
+                "en": "Sort lists, check spelling and numbers, and keep data clean and easy to search.",
+                "am": "ዝርዝሮችን ማደራጀት፣ የፊደልና የቁጥር ትክክለኛነትን ማረጋገጥ እና መረጃን በንፅህና መያዝን ይማሩ።"
+              }
+            },
+            {
+              "id": "spreadsheets",
+              "title": {
+                "en": "Using Spreadsheets",
+                "am": "ስፕሬድሺት (Excel/Sheets) መጠቀም"
+              },
+              "description": {
+                "en": "Create tables, track expenses or inventory, and use simple sum formulas.",
+                "am": "ሰንጠረዦችን መፍጠር፣ ወጪዎችንና ዕቃዎችን መከታተል እና ቀላል የስሌት ቀመሮችን መጠቀምን ይማሩ።"
+              }
+            },
+            {
+              "id": "document-preparation",
+              "title": {
+                "en": "Preparing Office Documents",
+                "am": "የቢሮ ሰነዶችን ማዘጋጀት"
+              },
+              "description": {
+                "en": "Draft clean invoices, meeting notes, and structured letters for organizations.",
+                "am": "ለድርጅቶች ንፁህ ደረሰኞችን፣ የስብሰባ ቃለ ጉባኤዎችን እና ደብዳቤዎችን ማዘጋጀትን ይማሩ።"
+              }
+            },
+            {
+              "id": "digital-records",
+              "title": {
+                "en": "Digital Record Management",
+                "am": "ዲጂታል መዝገቦችን ማስተዳደር"
+              },
+              "description": {
+                "en": "Scan, label, and archive files systematically so teams can find records quickly.",
+                "am": "ቡድኖች መረጃዎችን በፍጥነት እንዲያገኙ ፋይሎችን በሥርዓት መመዝገብና ማስቀመጥን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "coding-web-development",
+          "title": {
+            "en": "Coding & Web Development",
+            "am": "ኮዲንግ እና የድረ-ገጽ ልማት"
+          },
+          "description": {
+            "en": "Learn programming fundamentals and how to build websites and simple applications.",
+            "am": "የፕሮግራሚንግ መሠረታዊ ሐሳቦችን እና ድረ-ገጾችን እንዲሁም ቀላል መተግበሪያዎችን መገንባትን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "programming-fundamentals",
+              "title": {
+                "en": "Programming Fundamentals",
+                "am": "የፕሮግራሚንግ መሠረቶች"
+              },
+              "description": {
+                "en": "Understand logic, variables, and step-by-step problem solving used in software.",
+                "am": "በሶፍትዌር ሥራ የሚያገለግሉ አመክንዮ፣ ተለዋዋጮች እና ደረጃ በደረጃ ችግር የመፍታት ክህሎትን ይረዱ።"
+              }
+            },
+            {
+              "id": "web-structure",
+              "title": {
+                "en": "Building Web Pages (HTML)",
+                "am": "ድረ-ገጾችን መገንባት (HTML)"
+              },
+              "description": {
+                "en": "Structure headings, text, links, and accessible pages for the web.",
+                "am": "ለድረ-ገጽ ርዕሶችን፣ ጽሑፎችን፣ አገናኞችን እና ተደራሽ ገጾችን ማዋቀርን ይማሩ።"
+              }
+            },
+            {
+              "id": "styling-layouts",
+              "title": {
+                "en": "Styling & Mobile Layouts (CSS)",
+                "am": "ውበት እና ለስልክ ተስማሚ ገጽ (CSS)"
+              },
+              "description": {
+                "en": "Style colors, fonts, and responsive layouts that look clear on both phones and computers.",
+                "am": "በስልኮችና በኮምፒውተሮች ላይ በግልጽ የሚታዩ ቀለሞችን እና ቅርጾችን ማስተካከልን ይማሩ።"
+              }
+            },
+            {
+              "id": "simple-applications",
+              "title": {
+                "en": "Simple Interactive Apps",
+                "am": "ቀላል መተግበሪያዎችን መሥራት"
+              },
+              "description": {
+                "en": "Use beginner scripting to make buttons, forms, and small tools respond to user actions.",
+                "am": "ቁልፎች እና ቅጾች ምላሽ እንዲሰጡ ቀላል የፕሮግራሚንግ ኮዶችን መጻፍን ይለማመዱ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "online-freelancing",
+          "title": {
+            "en": "Online Freelancing",
+            "am": "የመስመር ላይ ነፃ ሥራ (Freelancing)"
+          },
+          "description": {
+            "en": "Learn how to find remote work, create professional profiles, communicate with clients, and offer services online.",
+            "am": "የርቀት ሥራ ማግኘትን፣ ሙያዊ መገለጫ መፍጠርን፣ ከደንበኞች ጋር መነጋገርን እና አገልግሎቶችን በመስመር ላይ መስጠትን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "finding-remote-work",
+              "title": {
+                "en": "Finding Remote Work",
+                "am": "የርቀት ሥራዎችን ማግኘት"
+              },
+              "description": {
+                "en": "Identify legitimate online job boards and tasks that match your skills.",
+                "am": "ከክህሎትዎ ጋር የሚስማሙ ታማኝ የመስመር ላይ የሥራ መድረኮችን መለየትን ይማሩ።"
+              }
+            },
+            {
+              "id": "professional-profiles",
+              "title": {
+                "en": "Creating Professional Profiles",
+                "am": "ሙያዊ መገለጫ (Profile) መፍጠር"
+              },
+              "description": {
+                "en": "Present your skills, sample work, and experience clearly to potential clients.",
+                "am": "ክህሎትዎን፣ የሥራ ናሙናዎችዎን እና ልምድዎን ለደንበኞች በግልጽ ማቅረብን ይማሩ።"
+              }
+            },
+            {
+              "id": "client-communication",
+              "title": {
+                "en": "Client Communication",
+                "am": "ከደንበኞች ጋር መነጋገር"
+              },
+              "description": {
+                "en": "Confirm project expectations, deadlines, and fair payment terms before starting work.",
+                "am": "ሥራ ከመጀመርዎ በፊት የሥራውን ዝርዝር፣ የጊዜ ገደብ እና የክፍያ ሁኔታን በግልጽ መስማማትን ይማሩ።"
+              }
+            },
+            {
+              "id": "delivering-online-services",
+              "title": {
+                "en": "Offering Services Online",
+                "am": "አገልግሎቶችን በመስመር ላይ መስጠት"
+              },
+              "description": {
+                "en": "Package services such as writing, design, or data entry and deliver finished work on time.",
+                "am": "እንደ ጽሑፍ፣ ዲዛይን ወይም ዳታ ኢንትሪ ያሉ አገልግሎቶችን አዘጋጅቶ በሰዓቱ ማቅረብን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "digital-safety",
+          "title": {
+            "en": "Digital Safety",
+            "am": "ዲጂታል ደህንነት"
+          },
+          "description": {
+            "en": "Learn how to protect personal information, create secure passwords, recognize online scams, and use the internet safely.",
+            "am": "የግል መረጃን መጠበቅን፣ ጠንካራ የይለፍ ቃል መፍጠርን፣ የመስመር ላይ ማጭበርበሮችን መለየትን እና ኢንተርኔትን በደህና መጠቀምን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "protect-personal-info",
+              "title": {
+                "en": "Protecting Personal Information",
+                "am": "የግል መረጃን መጠበቅ"
+              },
+              "description": {
+                "en": "Manage privacy settings and avoid sharing sensitive IDs, locations, or photos publicly.",
+                "am": "የግላዊነት ቅንብሮችን ማስተካከል እና ሚስጥራዊ መረጃዎችን ወይም ቦታዎን በይፋ አለማጋራትን ይማሩ።"
+              }
+            },
+            {
+              "id": "secure-passwords",
+              "title": {
+                "en": "Creating Secure Passwords",
+                "am": "ጠንካራ የይለፍ ቃል መፍጠር"
+              },
+              "description": {
+                "en": "Build strong, unique passwords and enable two-step verification on important accounts.",
+                "am": "ጠንካራ እና ለየት ያሉ የይለፍ ቃሎችን መፍጠር እና ባለሁለት-ደረጃ ማረጋገጫን መጠቀምን ይማሩ።"
+              }
+            },
+            {
+              "id": "recognizing-scams",
+              "title": {
+                "en": "Recognizing Online Scams",
+                "am": "የመስመር ላይ ማጭበርበሮችን መለየት"
+              },
+              "description": {
+                "en": "Spot fake job offers, phishing links, and requests asking for your PIN or verification codes.",
+                "am": "ሐሰተኛ የሥራ ማስታወቂያዎችን፣ አጠራጣሪ ሊንኮችን እና የይለፍ ቁጥር የሚጠይቁ ማጭበርበሮችን ይለዩ።"
+              }
+            },
+            {
+              "id": "safe-internet-use",
+              "title": {
+                "en": "Safe Internet Habits",
+                "am": "ደህንነቱ የተጠበቀ የኢንተርኔት አጠቃቀም"
+              },
+              "description": {
+                "en": "Use private browsing on shared devices, sign out after sessions, and report online harassment.",
+                "am": "በጋራ ስልኮች ላይ ግላዊ አሰሳ መጠቀምን፣ ሲጨርሱ መውጣትን እና የመስመር ላይ ትንኮሳን መከላከልን ይማሩ።"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mobile-smartphone-skills",
+          "title": {
+            "en": "Mobile & Smartphone Skills",
+            "am": "የሞባይል እና የስማርትፎን ክህሎቶች"
+          },
+          "description": {
+            "en": "Learn to use smartphones for communication, online services, digital payments, and accessing learning resources.",
+            "am": "ስማርትፎንን ለግንኙነት፣ ለመስመር ላይ አገልግሎቶች፣ ለዲጂታል ክፍያዎች እና ለትምህርት መርጃዎች መጠቀምን ይማሩ።"
+          },
+          "skills": [
+            {
+              "id": "smartphone-communication",
+              "title": {
+                "en": "Mobile Communication Tools",
+                "am": "የስልክ መገናኛ መተግበሪያዎች"
+              },
+              "description": {
+                "en": "Use messaging, email, and voice or video calls effectively while managing mobile data.",
+                "am": "የሞባይል ዳታን በመቆጠብ መልዕክቶችን፣ ኢሜይልን እና የድምፅ ወይም የቪዲዮ ጥሪዎችን መጠቀምን ይማሩ።"
+              }
+            },
+            {
+              "id": "online-services-phone",
+              "title": {
+                "en": "Accessing Online Services",
+                "am": "የመስመር ላይ አገልግሎቶችን ማግኘት"
+              },
+              "description": {
+                "en": "Fill out trusted forms, check verified directories, and look up public information on a phone.",
+                "am": "በስልክዎ ላይ የታመኑ ቅጾችን መሙላት፣ የተረጋገጡ አድራሻዎችን መፈለግ እና መረጃ ማግኘትን ይማሩ።"
+              }
+            },
+            {
+              "id": "digital-payments",
+              "title": {
+                "en": "Safe Digital Payments",
+                "am": "ደህንነቱ የተጠበቀ ዲጂታል ክፍያ"
+              },
+              "description": {
+                "en": "Send and receive mobile money carefully while keeping your PIN and receipts private.",
+                "am": "የይለፍ ቁጥርዎን በሚስጥር በመጠበቅ በሞባይል ገንዘብ መላክና መቀበልን በጥንቃቄ ይለማመዱ።"
+              }
+            },
+            {
+              "id": "mobile-learning",
+              "title": {
+                "en": "Mobile Learning Resources",
+                "am": "በስልክ የመማሪያ መርጃዎች"
+              },
+              "description": {
+                "en": "Download offline guides, watch free tutorials, and practice new skills directly from your phone.",
+                "am": "ያለ ኢንተርኔት የሚነበቡ መመሪያዎችን ማውረድ እና በስልክዎ አዳዲስ ክህሎቶችን መማርን ይለማመዱ።"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

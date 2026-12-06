@@ -100,6 +100,20 @@ export function isShelterLike(service) {
   return service?.type === 'shelter' || service?.category === 'protection'
 }
 
+/**
+ * Team-supplied contact lines. Shelters never expose an address line.
+ * These are not a verified call button.
+ */
+export function getSuppliedContacts(service) {
+  const rows = Array.isArray(service?.contacts) ? service.contacts : []
+  const shelter = isShelterLike(service)
+  return rows.filter((row) => {
+    if (!row || typeof row.value !== 'string' || row.value.trim() === '') return false
+    if (shelter && row.kind === 'address') return false
+    return true
+  })
+}
+
 export function getServiceLocationLabel(service, nationalLabel) {
   if (!service) return ''
   if (service.coverage === 'national') {

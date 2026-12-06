@@ -23,16 +23,6 @@
   box-shadow: 0 10px 24px rgba(232, 93, 4, 0.12);
 }
 
-.info-card-item__draft {
-  display: inline-block;
-  padding: 0.2rem 0.55rem;
-  border-radius: 999px;
-  background: var(--color-draft-bg);
-  color: var(--color-draft);
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-
 .info-card-item__title {
   font-weight: 700;
   font-size: 1.05rem;

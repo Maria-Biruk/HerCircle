@@ -2,17 +2,6 @@
   color: var(--color-slate);
 }
 
-.info-detail__draft {
-  display: inline-block;
-  margin: 0 0 0.75rem;
-  padding: 0.25rem 0.6rem;
-  border-radius: 999px;
-  background: var(--color-draft-bg);
-  color: var(--color-draft);
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-
 .info-detail__title {
   margin: 0 0 1rem;
   font-size: clamp(1.35rem, 5vw, 1.7rem);

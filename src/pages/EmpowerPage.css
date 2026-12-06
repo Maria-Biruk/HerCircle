@@ -44,9 +44,10 @@
   display: flex;
   gap: 0.75rem;
   align-items: flex-start;
+  justify-content: space-between;
   text-align: left;
   appearance: none;
-  border: 1px solid var(--color-card-border);
+  border: 1.5px solid #f3dfd1;
   background: var(--color-white);
   border-radius: 18px;
   box-shadow: 0 6px 18px rgba(31, 31, 31, 0.06);
@@ -55,12 +56,73 @@
   cursor: pointer;
   min-height: var(--tap-min);
   color: inherit;
+  text-decoration: none;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease,
+    background-color 180ms ease;
+}
+
+.empower-page__interest--link:hover,
+.empower-page__interest--link:focus-visible {
+  border-color: var(--color-accent);
+  background: #fffaf6;
+  box-shadow: 0 10px 24px rgba(232, 93, 4, 0.12);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.empower-page__interest--link:active {
+  transform: scale(0.99);
 }
 
 .empower-page__interest--selected {
   border-color: var(--color-accent);
   background: #fff8f3;
   box-shadow: 0 10px 24px rgba(232, 93, 4, 0.12);
+  cursor: default;
+}
+
+.empower-page__interest-chevron {
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  transition: transform 180ms ease;
+}
+
+.empower-page__interest--link:hover .empower-page__interest-chevron {
+  transform: translateX(2px);
+}
+
+.empower-page__skill-card {
+  border: 1.5px solid #f3dfd1;
+  background: var(--color-white);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(31, 31, 31, 0.05);
+  padding: 1rem 1.05rem;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.empower-page__skill-card:hover {
+  border-color: rgba(232, 93, 4, 0.55);
+  box-shadow: 0 8px 20px rgba(232, 93, 4, 0.09);
+}
+
+.empower-page__skill-title {
+  margin: 0 0 0.3rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.empower-page__skill-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.48;
+  color: var(--color-slate);
 }
 
 .empower-page__interest-icon {

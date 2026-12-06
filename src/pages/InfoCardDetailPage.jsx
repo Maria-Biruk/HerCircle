@@ -55,7 +55,6 @@ export function InfoCardDetailPage({
     ? card.links_to_categories
     : []
   const keyPoints = localizeKeyPoints(card.key_points, language)
-  const isDraft = card.status === 'draft'
   const backLabel = t(backLabelKey).text
   const reportLabel = t('report_incorrect').text
   const saved = isSaved(card.id)
@@ -127,15 +126,6 @@ export function InfoCardDetailPage({
           <span className="inline-flex px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FDECE0] text-[#9A3412]">
             {topicCategory}
           </span>
-        ) : null}
-
-        {isDraft ? (
-          <p
-            className="text-[10px] font-bold uppercase tracking-wide text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2"
-            role="status"
-          >
-            {t('draft_label').text}
-          </p>
         ) : null}
 
         <h1 className="text-xl font-black text-[#1F1F1F] leading-snug break-words">

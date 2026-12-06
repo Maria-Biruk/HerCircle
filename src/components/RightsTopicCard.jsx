@@ -18,7 +18,6 @@ export function RightsTopicCard({
   const short = card.short_desc
     ? localize(card.short_desc, language)
     : { text: previewFromBody(localize(card.body, language).text) }
-  const isDraft = card.status === 'draft'
   const category =
     typeof card.category === 'string' && card.category.trim()
       ? card.category
@@ -44,12 +43,6 @@ export function RightsTopicCard({
           </span>
         ) : null}
       </div>
-
-      {isDraft ? (
-        <p className="text-[10px] font-bold uppercase tracking-wide text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1">
-          {t('draft_label').text}
-        </p>
-      ) : null}
 
       <div className="space-y-1">
         <h3 className="font-bold text-base text-[#1F1F1F] leading-snug break-words">

@@ -7,15 +7,20 @@ import {
 import { canShowCallButton } from '../utils/canShowCallButton.js'
 import { useLanguage } from '../context/LanguageContext.jsx'
 import { localize } from '../utils/localize.js'
+import { getDemoRoutePreview } from '../utils/routePreviews.js'
 import {
   getServiceLocationLabel,
+  getSuppliedContacts,
   isShelterLike,
 } from '../utils/services.js'
+import { DemoRoutePreviewCard } from './DemoRoutePreviewCard.jsx'
 import { VerificationBadge } from './VerificationBadge.jsx'
 
 const TYPE_KEYS = {
   legal_hotline: 'service_type_legal_hotline',
+  legal_aid: 'service_type_legal_aid',
   one_stop_center: 'service_type_one_stop_center',
+  psychosocial: 'service_type_psychosocial',
   shelter: 'service_type_shelter',
   hospital: 'service_type_hospital',
   other: 'service_type_other',
@@ -24,6 +29,12 @@ const TYPE_KEYS = {
 function formatDate(value) {
   if (typeof value !== 'string' || value.trim() === '') return null
   return value
+}
+
+function websiteHref(value) {
+  const trimmed = value.trim()
+  if (/^https?:\/\//i.test(trimmed)) return trimmed
+  return `https://${trimmed}`
 }
 
 /**
@@ -54,13 +65,15 @@ export function ServiceCard({ service, feedbackMailto }) {
   const isDemo = service.status === 'demo'
   const isVerified = service.status === 'verified'
   const shelter = isShelterLike(service)
+  const suppliedContacts = getSuppliedContacts(service)
+  const routePreview = shelter ? null : getDemoRoutePreview(service)
   const badgeStatus = isDemo ? 'demo' : isVerified ? 'verified' : 'pending'
 
   const reportLabel = t('report_incorrect').text
   const reportHref = feedbackMailto
     ? `mailto:${feedbackMailto}?subject=${encodeURIComponent(
-        `Incorrect information: ${service.id}`,
-      )}`
+      `Incorrect information: ${service.id}`,
+    )}`
     : null
 
   let approachNote = t('contact_pending').text
@@ -170,6 +183,30 @@ export function ServiceCard({ service, feedbackMailto }) {
         </div>
         <p className="text-xs text-[#5C524B] leading-relaxed">{approachNote}</p>
 
+        {suppliedContacts.length > 0 ? (
+          <ul className="space-y-1.5 list-none p-0 m-0">
+            {suppliedContacts.map((row) => (
+              <li
+                key={`${row.kind}-${row.label}-${row.value}`}
+                className="text-xs text-[#1F1F1F] break-words"
+              >
+                <strong>{row.label}: </strong>
+                {row.kind === 'web' ? (
+                  <a className="underline" href={websiteHref(row.value)}>
+                    {row.value}
+                  </a>
+                ) : row.kind === 'email' ? (
+                  <a className="underline" href={`mailto:${row.value}`}>
+                    {row.value}
+                  </a>
+                ) : (
+                  <span>{row.value}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        ) : null}
+
         {showCall ? (
           <a
             className="flex items-center justify-center gap-2 min-h-12 p-3 rounded-xl bg-[#1F1F1F] text-white text-xs font-bold"
@@ -181,13 +218,17 @@ export function ServiceCard({ service, feedbackMailto }) {
               {t('call_button').text} {service.phone}
             </span>
           </a>
-        ) : (
+        ) : suppliedContacts.length === 0 ? (
           <div className="p-2.5 rounded-xl bg-white border border-[#F3DFD1] text-[11px] font-semibold text-[#5C524B] flex items-center gap-2">
             <PhoneOff className="w-4 h-4 text-[#E85D04] shrink-0" aria-hidden="true" />
             <span>{t('no_unverified_phone').text}</span>
           </div>
-        )}
+        ) : null}
       </div>
+
+      {routePreview ? (
+        <DemoRoutePreviewCard key={routePreview.id} preview={routePreview} />
+      ) : null}
 
       <p className="text-[10px] text-[#5C524B] leading-relaxed">
         {t('availability_disclaimer').text}

@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext.jsx'
 import { localize } from '../utils/localize.js'
 import {
   REGION_LABEL_KEYS,
+  getSuppliedContacts,
   isShelterLike,
   serviceRegionId,
 } from '../utils/services.js'
@@ -30,6 +31,7 @@ export function DirectoryServiceCard({ service, onDetails }) {
   const isDemo = service.status === 'demo'
   const isVerified = service.status === 'verified'
   const badgeStatus = isDemo ? 'demo' : isVerified ? 'verified' : 'pending'
+  const suppliedContacts = getSuppliedContacts(service)
 
   return (
     <article
@@ -56,6 +58,20 @@ export function DirectoryServiceCard({ service, onDetails }) {
         <p className="text-xs text-[#5C524B] leading-relaxed line-clamp-3 break-words">
           {description.text}
         </p>
+      ) : null}
+
+      {suppliedContacts.length > 0 ? (
+        <ul className="space-y-0.5 list-none p-0 m-0">
+          {suppliedContacts.map((row) => (
+            <li
+              key={`${row.kind}-${row.label}-${row.value}`}
+              className="text-[11px] text-[#1F1F1F] break-words"
+            >
+              <strong>{row.label}: </strong>
+              <span>{row.value}</span>
+            </li>
+          ))}
+        </ul>
       ) : null}
 
       <div className="pt-2 border-t border-stone-100 flex items-center justify-between gap-2">

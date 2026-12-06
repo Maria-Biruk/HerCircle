@@ -7,55 +7,9 @@
       "Shelters have no address field.",
       "A call button needs status verified + contact_verified + phone + is_published."
     ],
-    "last_edited": "2026-12-05"
+    "last_edited": "2026-12-06"
   },
   "services": [
-    {
-      "id": "ewla-hotline-7711",
-      "name": {
-        "en": "Ethiopian Women Lawyers Association (EWLA): free legal aid hotline",
-        "am": ""
-      },
-      "type": "legal_hotline",
-      "category": "legal",
-      "coverage": "national",
-      "region": null,
-      "city": null,
-      "description": {
-        "en": "Free legal advice by phone for women and girls, in Amharic, Afaan Oromo and Tigrigna.",
-        "am": ""
-      },
-      "description_status": "draft_from_sources",
-      "services": [
-        "Legal advice by phone"
-      ],
-      "languages": [
-        "Amharic",
-        "Afaan Oromo",
-        "Tigrigna"
-      ],
-      "phone": "7711",
-      "phone_type": "toll_free_short_code",
-      "hours": null,
-      "free_of_charge": true,
-      "direct_access_allowed": null,
-      "status": "unverified",
-      "verification": {
-        "existence_verified": false,
-        "contact_verified": false,
-        "verification_method": null,
-        "documents_checked_on": null,
-        "contact_confirmed_on": null,
-        "source_urls": [
-          "https://ethiopia.unfpa.org/en/node/136391",
-          "https://ethiopia.unfpa.org/en/node/57553",
-          "https://ewla-et.org/author/ewlait2020gmail-com/page/9/"
-        ],
-        "source_note": "Sources found 2026-12-04 by research. Not verified by the team."
-      },
-      "team_todo": "Test-call 7711, confirm who answers and the languages, then the team sets status verified and fills the dates.",
-      "is_published": true
-    },
     {
       "id": "hawassa-one-stop-center",
       "name": {
@@ -260,6 +214,482 @@
       },
       "team_todo": "Confirm if this shelter accepts GBV survivors. Do not publish until authorization and safety review. Never add an address.",
       "is_published": false
+    },
+    {
+      "id": "awsad",
+      "name": {
+        "en": "Association for Women's Sanctuary and Development (AWSAD)",
+        "am": ""
+      },
+      "type": "shelter",
+      "category": "protection",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Network of safe houses. Emergency shelter, psychological counseling, medical care, legal follow-up, and vocational and economic empowerment training.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Emergency shelter",
+        "Psychological counseling",
+        "Medical care",
+        "Legal follow-up",
+        "Vocational and economic empowerment training"
+      ],
+      "languages": [],
+      "phone": "+251116672290",
+      "phone_type": "direct_line",
+      "contacts": [
+        {"kind": "phone", "label": "Phone", "value": "+251 11 667 2290"},
+        {"kind": "phone", "label": "Phone", "value": "+251 95 593 8466"},
+        {"kind": "web", "label": "Web", "value": "awsadethiopia.org.et"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://awsadethiopia.org.et"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified by a call, visit, or document check. Second phone supplied: +251955938466. Places named: Addis Ababa, Adama, Hawassa, Dessie, Debre Birhan, Woldiya, Semera. No address is stored."
+      },
+      "listing_authorization": {
+        "obtained": false,
+        "obtained_on": null,
+        "authorized_by_role": null,
+        "in_writing": false
+      },
+      "safety_review": {
+        "completed": false,
+        "reviewed_by": null,
+        "reviewed_on": null,
+        "approved_public_contact_route": null
+      },
+      "team_todo": "Do not publish until listing authorization and a safety review. Never add an address. Test-call both numbers before any contact is shown.",
+      "is_published": false
+    },
+    {
+      "id": "ewla-legal-services",
+      "name": {
+        "en": "Ethiopian Women Lawyers Association (EWLA)",
+        "am": ""
+      },
+      "type": "legal_aid",
+      "category": "legal",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Free legal counseling, drafting of court papers, court representation in gender-based violence and family law cases, and legal rights advocacy. Headquarters in Addis Ababa, with regional branches in Adama, Hawassa, Bahir Dar, Gambella, Assosa, Jigjiga, and Semera.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Free legal counseling",
+        "Legal advice by phone",
+        "Drafting court papers",
+        "Court representation",
+        "Legal rights advocacy"
+      ],
+      "languages": [
+        "Amharic",
+        "Afaan Oromo",
+        "Tigrigna"
+      ],
+      "phone": "+251115508783",
+      "phone_type": "direct_line",
+      "contacts": [
+        {"kind": "phone", "label": "Phone", "value": "+251 11 550 8783"},
+        {"kind": "phone", "label": "Toll-free hotline", "value": "7711"},
+        {"kind": "web", "label": "Web", "value": "ewla-et.org"},
+        {"kind": "address", "label": "Address", "value": "Kirkos Sub-city (in front of Genet Hotel, Temama Bldg, 4th Flr) and Yeka Sub-city, Addis Ababa"}
+      ],
+      "hours": null,
+      "free_of_charge": true,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://ewla-et.org",
+          "https://ethiopia.unfpa.org/en/node/136391",
+          "https://ethiopia.unfpa.org/en/node/57553",
+          "https://ewla-et.org/author/ewlait2020gmail-com/page/9/"
+        ],
+        "source_note": "Office details supplied by the team on 2026-12-06; 7711 hotline sources found 2026-12-04 by research (Amharic, Afaan Oromo, Tigrigna). Not verified by a call, visit, or document check. Office address supplied, not shown as verified until confirmed: Kirkos Sub-city (in front of Genet Hotel, Temama Bldg, 4th Flr) and Yeka Sub-city, Addis Ababa."
+      },
+      "team_todo": "Test-call +251115508783 and 7711, confirm who answers, languages, and the office address before either is shown as verified.",
+      "is_published": true
+    },
+    {
+      "id": "hospital-one-stop-centers",
+      "name": {
+        "en": "Hospital-Based One-Stop Centers (Ministry of Health / MoWSA)",
+        "am": ""
+      },
+      "type": "one_stop_center",
+      "category": "medical",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Integrated medical treatment, emergency contraception and HIV PEP, forensic evidence collection, a police reporting desk, and psychosocial counseling. Described as available in major public hospitals in Addis Ababa and regional capitals.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Medical treatment",
+        "Emergency contraception",
+        "HIV PEP",
+        "Forensic evidence collection",
+        "Police reporting desk",
+        "Psychosocial counseling"
+      ],
+      "languages": [],
+      "phone": null,
+      "phone_type": null,
+      "contacts": [
+        {"kind": "phone", "label": "Gandhi Memorial Hospital (Addis Ababa)", "value": "+251 91 972 1145"},
+        {"kind": "phone", "label": "Ministry office", "value": "+251 11 552 8394"},
+        {"kind": "phone", "label": "Ministry office", "value": "+251 11 551 2545"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified. This is a network record, so no single phone is stored. Numbers supplied: Gandhi Memorial Hospital (Addis Ababa) +251919721145; Ministry office +251115528394 and +251115512545."
+      },
+      "team_todo": "Do not attach one hospital or ministry number to this national record until the team confirms which number reaches which center.",
+      "is_published": true
+    },
+    {
+      "id": "newa",
+      "name": {
+        "en": "Network of Ethiopian Women's Associations (NEWA)",
+        "am": ""
+      },
+      "type": "other",
+      "category": "psychosocial",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Umbrella network of local women's organizations, described as more than 40. Policy advocacy, support for grassroots women's rights groups, gender-based violence prevention campaigns, and referral coordination.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Policy advocacy",
+        "Support for grassroots groups",
+        "Gender-based violence prevention",
+        "Referral coordination"
+      ],
+      "languages": [],
+      "phone": "+251952048277",
+      "phone_type": "direct_line",
+      "contacts": [
+        {"kind": "phone", "label": "Phone", "value": "+251 95 204 8277"},
+        {"kind": "email", "label": "Email", "value": "newaethiopia@gmail.com"},
+        {"kind": "address", "label": "Address", "value": "Kebele 24 (in front of Gibson Academy), Addis Ababa"},
+        {"kind": "web", "label": "Web", "value": "newaethiopia.org"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://newaethiopia.org"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified by a call, visit, or document check. Email supplied: newaethiopia@gmail.com. Address supplied, not shown until verified: Kebele 24 (in front of Gibson Academy), Addis Ababa."
+      },
+      "team_todo": "Test-call +251952048277 and confirm the email and address before any contact is shown.",
+      "is_published": true
+    },
+    {
+      "id": "enws",
+      "name": {
+        "en": "Ethiopian Network of Women Shelters (ENWS)",
+        "am": ""
+      },
+      "type": "shelter",
+      "category": "protection",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Coordinates shelter standards and transitional safe houses, described as about 16 safe houses. Rehabilitation, counseling, and reintegration support.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Shelter coordination",
+        "Transitional safe house",
+        "Rehabilitation",
+        "Counseling",
+        "Reintegration support"
+      ],
+      "languages": [],
+      "phone": null,
+      "phone_type": null,
+      "contacts": [
+        {"kind": "email", "label": "Email", "value": "ethiopiannetworkwomen@gmail.com"},
+        {"kind": "place", "label": "Headquarters", "value": "Addis Ababa"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified. Email supplied: ethiopiannetworkwomen@gmail.com. Headquarters named as Addis Ababa. No street address is stored."
+      },
+      "listing_authorization": {
+        "obtained": false,
+        "obtained_on": null,
+        "authorized_by_role": null,
+        "in_writing": false
+      },
+      "safety_review": {
+        "completed": false,
+        "reviewed_by": null,
+        "reviewed_on": null,
+        "approved_public_contact_route": null
+      },
+      "team_todo": "Do not publish until listing authorization and a safety review. Never add an address. Confirm the email before it is shown.",
+      "is_published": false
+    },
+    {
+      "id": "setaweet",
+      "name": {
+        "en": "Setaweet Movement",
+        "am": ""
+      },
+      "type": "psychosocial",
+      "category": "psychosocial",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Feminist research, workplace anti-harassment training, community dialogues, and psychosocial counseling. Based in Addis Ababa, with nationwide outreach.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Feminist research",
+        "Workplace anti-harassment training",
+        "Community dialogues",
+        "Psychosocial counseling"
+      ],
+      "languages": [],
+      "phone": "6388",
+      "phone_type": "short_code",
+      "contacts": [
+        {"kind": "phone", "label": "Short code", "value": "6388"},
+        {"kind": "web", "label": "Web", "value": "setaweet.com"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://setaweet.com"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified. Short code 6388 was supplied for the Alegnta helpline, with a note to check active hours. Hours are not confirmed, so they are null."
+      },
+      "team_todo": "Confirm whether 6388 still answers, and the hours, before the number is shown.",
+      "is_published": true
+    },
+    {
+      "id": "oprifs",
+      "name": {
+        "en": "Organization for Prevention, Rehabilitation and Integration of Female Street Children (OPRIFS)",
+        "am": ""
+      },
+      "type": "shelter",
+      "category": "protection",
+      "coverage": "national",
+      "region": null,
+      "city": null,
+      "description": {
+        "en": "Safe shelter, rehabilitation, family reunification, and protection for girls, street-connected youth, and trafficking returnees.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Safe shelter",
+        "Rehabilitation",
+        "Family reunification",
+        "Protection for girls and youth"
+      ],
+      "languages": [],
+      "phone": null,
+      "phone_type": null,
+      "contacts": [
+        {"kind": "email", "label": "Email", "value": "info@oprifs.org.et"},
+        {"kind": "web", "label": "Web", "value": "oprifs.org.et"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://oprifs.org.et"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified. Email supplied: info@oprifs.org.et. Places named: Addis Ababa and regional outreach. No street address is stored."
+      },
+      "listing_authorization": {
+        "obtained": false,
+        "obtained_on": null,
+        "authorized_by_role": null,
+        "in_writing": false
+      },
+      "safety_review": {
+        "completed": false,
+        "reviewed_by": null,
+        "reviewed_on": null,
+        "approved_public_contact_route": null
+      },
+      "team_todo": "Do not publish until listing authorization and a safety review. Never add an address. Confirm the email before it is shown.",
+      "is_published": false
+    },
+    {
+      "id": "center-of-concern",
+      "name": {
+        "en": "Center of Concern (CoC)",
+        "am": ""
+      },
+      "type": "psychosocial",
+      "category": "psychosocial",
+      "coverage": "regional",
+      "region": "Sidama",
+      "city": "Hawassa",
+      "description": {
+        "en": "Survivor-centered gender-based violence response, mental health and psychosocial support, medical supplies, and cash assistance. Headquarters in Hawassa. Also works in Sidama, Amhara (North Wollo and Debre Birhan), and Addis Ababa.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Gender-based violence response",
+        "Mental health and psychosocial support",
+        "Medical supplies",
+        "Cash assistance"
+      ],
+      "languages": [],
+      "phone": "+251462205011",
+      "phone_type": "direct_line",
+      "contacts": [
+        {"kind": "phone", "label": "Phone", "value": "+251 46 220 5011"},
+        {"kind": "email", "label": "Email", "value": "info@coceth.org"},
+        {"kind": "web", "label": "Web", "value": "coceth.org"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://coceth.org"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified by a call, visit, or document check. Email supplied: info@coceth.org."
+      },
+      "team_todo": "Test-call +251462205011 and confirm the email. Confirm which sites are open before listing more than the Hawassa headquarters on the region filter.",
+      "is_published": true
+    },
+    {
+      "id": "mums-for-mums",
+      "name": {
+        "en": "Mums for Mums",
+        "am": ""
+      },
+      "type": "psychosocial",
+      "category": "psychosocial",
+      "coverage": "regional",
+      "region": "Tigray",
+      "city": "Mekelle",
+      "description": {
+        "en": "Gender-based violence response, maternal healthcare, trauma healing, safe spaces, and livelihood recovery for women and girls. Headquarters in Mekelle, Tigray.",
+        "am": ""
+      },
+      "description_status": "team_draft",
+      "services": [
+        "Gender-based violence response",
+        "Maternal healthcare",
+        "Trauma healing",
+        "Safe spaces",
+        "Livelihood recovery"
+      ],
+      "languages": [],
+      "phone": "+251914720866",
+      "phone_type": "direct_line",
+      "contacts": [
+        {"kind": "phone", "label": "Phone", "value": "+251 91 472 0866"},
+        {"kind": "email", "label": "Email", "value": "info@mumsformums.org.et"},
+        {"kind": "web", "label": "Web", "value": "mumsformums.org.et"}
+      ],
+      "hours": null,
+      "free_of_charge": null,
+      "direct_access_allowed": null,
+      "status": "unverified",
+      "verification": {
+        "existence_verified": false,
+        "contact_verified": false,
+        "verification_method": null,
+        "documents_checked_on": null,
+        "contact_confirmed_on": null,
+        "source_urls": [
+          "https://mumsformums.org.et"
+        ],
+        "source_note": "Supplied by the team on 2026-12-06. Not verified by a call, visit, or document check. Email supplied: info@mumsformums.org.et."
+      },
+      "team_todo": "Test-call +251914720866 and confirm the email before either is shown.",
+      "is_published": true
     }
   ]
 }

@@ -5,7 +5,9 @@ import { DemoModeProvider } from './context/DemoModeContext.jsx'
 import { LanguageProvider } from './context/LanguageContext.jsx'
 import { OfflineMarksProvider } from './context/OfflineMarksContext.jsx'
 import { useAppConfig, useUiStrings } from './hooks/useAppData.js'
+import { EmpowerCategoryPage } from './pages/EmpowerCategoryPage.jsx'
 import { EmpowerPage } from './pages/EmpowerPage.jsx'
+import { EmpowerSectionPage } from './pages/EmpowerSectionPage.jsx'
 import { GuidePage } from './pages/GuidePage.jsx'
 import { InfoCardDetailPage } from './pages/InfoCardDetailPage.jsx'
 import { LandingPage } from './pages/LandingPage.jsx'
@@ -37,6 +39,26 @@ function AppRoutes({ config }) {
       <Route path="/more" element={<MorePage />} />
       <Route path="/ussd" element={<UssdPage />} />
       <Route path="/empower" element={<EmpowerPage />} />
+      <Route
+        path="/empower/vocational"
+        element={<EmpowerSectionPage sectionId="vocational" />}
+      />
+      <Route
+        path="/empower/vocational/:categoryId"
+        element={<EmpowerCategoryPage sectionId="vocational" />}
+      />
+      <Route
+        path="/empower/financial-literacy"
+        element={<EmpowerSectionPage sectionId="financial_literacy" />}
+      />
+      <Route
+        path="/empower/digital-skills"
+        element={<EmpowerSectionPage sectionId="digital_skills" />}
+      />
+      <Route
+        path="/empower/digital-skills/:categoryId"
+        element={<EmpowerCategoryPage sectionId="digital_skills" />}
+      />
       <Route
         path="/empower/:cardId"
         element={

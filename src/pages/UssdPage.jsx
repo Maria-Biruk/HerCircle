@@ -24,7 +24,7 @@ const DIAL_KEYS = [
 
 const MENUS = {
   EN: {
-    MAIN: 'HER CIRCLE\n1. Know Your Rights\n2. Support Options\n3. Find Services (Hawassa)\n4. Language: አማርኛ\n5. Exit',
+    MAIN: 'HER CIRCLE\n1. Know Your Rights\n2. Support Options\n3. Find Services\n4. Language: አማርኛ\n5. Exit',
     RIGHTS:
       '1. What is GBV\n2. Time-sensitive care\n3. Legal rights\n0. Back',
     RIGHTS_1: 'What is GBV\nIt is never your fault.\n0. Back',
